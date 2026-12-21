@@ -25,8 +25,11 @@ Full-cohort structured validation of all 3,699 candidate days evaluated predefin
 - `outputs/audit/`: aggregate source-data and measurement audits.
 - `outputs/integrity/`: deterministic manuscript integrity audit.
 - `literature/`: bibliographic and claim-verification registers.
-- `manuscript/CLINIC_V3/`: locked V3 source text and diagnostics.
-- `manuscript/CLINIC_V4/`: revised English manuscript source and supplementary-methods source.
+- `manuscript/CLINIC_V3/`: palette and R diagnostics.
+- `manuscript/CLINIC_V4/figures/`: Figure 1 and Figure 4 source files.
+
+The complete manuscript text and supplementary Word documents are intentionally
+excluded from this public repository.
 
 ## Data access boundary
 
