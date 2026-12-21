@@ -1,0 +1,55 @@
+{
+  "generated_at_utc": "2026-12-21T10:46:37.212881+00:00",
+  "status": "COMPLETE_FULL_TWO_STAGE_REWEIGHTED_PATIENT_CLUSTER_BOOTSTRAP",
+  "bootstrap_unit": "stay_id",
+  "bootstrap_replicates": 1000,
+  "partition_seeds": [
+    20261221,
+    20261222,
+    20261223,
+    20261224
+  ],
+  "weights_reestimated": true,
+  "truncation_reestimated": true,
+  "adherence_model_reestimated": true,
+  "linear_ccw": {
+    "bootstrap_mean_days": 12.55598557099564,
+    "bootstrap_sd_days": 2.068566471484719,
+    "ci_95": [
+      8.247485877530499,
+      16.496920382657596
+    ]
+  },
+  "two_part": {
+    "difference_ci_95": [
+      8.657234429364687,
+      16.92075114692519
+    ],
+    "nonzero_prevalence_component_ci_95": [
+      4.132903809214429,
+      9.285798990926413
+    ],
+    "conditional_intensity_component_ci_95": [
+      3.416680492723445,
+      8.49474588669463
+    ]
+  },
+  "sequential_trial_corroboration": {
+    "strategy_a_risk_ci_95": [
+      0.8592577380920968,
+      0.9504815020853828
+    ],
+    "strategy_b_risk_ci_95": [
+      0.7767950794965686,
+      0.8223676420509843
+    ],
+    "risk_difference_ci_95": [
+      0.0664614334128694,
+      0.14834710360756093
+    ],
+    "risk_ratio_ci_95": [
+      1.082253270989161,
+      1.1834269350239515
+    ]
+  }
+}

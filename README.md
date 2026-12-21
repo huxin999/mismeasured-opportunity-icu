@@ -2,25 +2,28 @@
 
 This repository contains the analysis code, R figure-generation scripts, aggregate outputs, locked analysis rules, and reviewer audits for:
 
-**Mismeasured Opportunity: How Exposure Definition Shapes Estimates of Underused ICU Rehabilitation**
+**Mismeasured Opportunity: How Exposure Definition Shapes Estimates of Documented ICU Rehabilitation and Days Outside Acute Care**
 
 ## Study summary
 
-The analysis uses MIMIC-IV v3.1 under its credentialed PhysioNet data-use agreement. The primary exposure construct is the TEAM threshold plus an eight-hour availability layer. The main day rule requires four consecutive eligible hours wholly within one 24-hour ICU bin. The exposure separates TEAM-ineligible days, recorded bed-level days, unrecorded days, and recorded out-of-bed days.
+The analysis uses MIMIC-IV v3.1 under its credentialed PhysioNet data-use agreement. The primary exposure construct is an **algorithm-defined TEAM-threshold candidate opportunity**: the TEAM physiology threshold plus an eight-hour clock-and-availability layer. It is not a clinician-confirmed treatment session. The main day rule requires four consecutive candidate hours wholly within one 24-hour ICU bin. The exposure separates algorithm-ineligible days, recorded bed-level days, unrecorded days, and recorded out-of-bed days.
 
-The final TEAM-eligible cohort contains 5,363 stays. The record-complete main subgroup contains 2,706 stays and 3,699 eligible days. The strict every-eligible-day target-trial emulation yields a 13.05-day difference in observed acute-system-free days. A one-day grace strategy yields 2.01 days with substantially greater effective support.
+The final TEAM-candidate cohort contains 5,363 stays. The record-complete main subgroup contains 2,706 stays and 3,699 candidate days. The strict every-candidate-day documentation strategy yields a 13.05-day difference in observed acute-system-free days (full two-stage bootstrap 95% CI 8.25–16.50), but Strategy-A effective support is limited (n=157.8). A one-day grace strategy yields 2.01 days with substantially greater effective support.
 
 ## Repository contents
 
 - `analysis/`: Python analysis, sensitivity, correction, and audit scripts.
 - `analysis/*.R` and `analysis/build_clinic_v3_figures.R`: base-R figure generation.
+- `analysis/full_two_stage_bootstrap_v4.py`: 1,000-replicate bootstrap that refits the adherence model, regenerates clone weights and truncation limits, and refits the outcome models.
+- `analysis/combine_full_two_stage_bootstrap_v4.py`: deterministic combination of the four bootstrap partitions.
 - `protocol/`: locked analysis rule JSON.
 - `outputs/analysis/`: aggregate CSV/JSON results only.
 - `outputs/tables/`: manuscript table source data.
 - `outputs/audit/`: aggregate source-data and measurement audits.
 - `outputs/integrity/`: deterministic manuscript integrity audit.
 - `literature/`: bibliographic and claim-verification registers.
-- `manuscript/CLINIC_V3/`: extracted palette and R session diagnostics.
+- `manuscript/CLINIC_V3/`: locked V3 source text and diagnostics.
+- `manuscript/CLINIC_V4/`: revised English manuscript source and supplementary-methods source.
 
 ## Data access boundary
 
@@ -71,7 +74,7 @@ The exact aggregate outputs used for the manuscript are included. Reproduction o
 
 ## Interpretation boundary
 
-The largest and most consistent finding is the documented opportunity burden. The strict every-eligible-day strategy estimate is policy-specific. The grace-strategy and care-documentation-adjusted analyses produce smaller estimates and should not be interpreted as equivalent treatment effects. The study does not support a general claim that typical rehabilitation practice independently adds 13 acute-system-free days.
+The largest and most consistent finding is the bed-level documentation gap within algorithm-defined candidate windows. The strict every-candidate-day strategy estimate is policy-specific and has limited support. The grace-strategy and care-documentation-adjusted analyses produce smaller estimates and should not be interpreted as equivalent treatment effects. Documentation cannot establish delivered care. DAOOH90 represents days outside the observed acute hospital system, not days at home. The study does not support a general claim that typical rehabilitation practice independently adds 13 acute-system-free days.
 
 ## Citation
 
