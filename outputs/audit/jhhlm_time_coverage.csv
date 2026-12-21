@@ -1,0 +1,3 @@
+﻿itemid,n_events,n_stays,n_subjects,n_unmatched_stay,n_outside_icu,n_inside_icu,min_charttime,max_charttime
+229319,29352,1015,909,0,84,29268,2110-03-03 02:39:00,2206-05-30 10:04:00
+229321,1976134,50436,36672,0,7787,1967370,2109-07-25 00:00:00,2214-07-26 14:00:00

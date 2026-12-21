@@ -1,0 +1,6 @@
+﻿value_band,valueuom,n
+20-100_percent,,1140287
+>1-<20_invalid_or_flow,,2573
+<0.20_fraction,,1238
+0.20-1.00_fraction,,153
+>100_invalid,,38

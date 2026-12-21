@@ -1,0 +1,12 @@
+﻿patel_flag,team_flag,all_green_no_red,any_yellow_or_green_no_red,n_hours
+True,True,True,True,194812
+False,True,False,False,36136
+True,False,False,True,32586
+True,True,False,True,32445
+False,False,False,False,15687
+True,False,False,False,10714
+False,True,True,True,7246
+False,True,False,True,3606
+False,False,False,True,2032
+True,True,False,False,2
+False,False,True,True,1

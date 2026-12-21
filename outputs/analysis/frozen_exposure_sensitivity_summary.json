@@ -1,0 +1,11 @@
+{
+  "generated_at_utc": "2026-12-20T06:19:27.497839+00:00",
+  "final_team_stays": 5363,
+  "final_main_stays": 2706,
+  "s1_days_final_main": 3336,
+  "s2_days_final_main": 3,
+  "s8_final_clinical_eligible_days": 87,
+  "s8_final_clinical_recorded_days": 81,
+  "s8_final_clinical_g1_pct": 93.10344827586206,
+  "assertions_passed": true
+}

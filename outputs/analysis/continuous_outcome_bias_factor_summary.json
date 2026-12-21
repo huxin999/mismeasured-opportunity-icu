@@ -1,0 +1,8 @@
+{
+  "generated_at_utc": "2026-12-20T06:18:22.903918+00:00",
+  "status": "ENGINE_VALIDATION_ESTIMATE_DO_NOT_CITE",
+  "observed_model_difference_days": 13.050322599289636,
+  "identity": "For binary unmeasured baseline function U with homogeneous day effect delta: observed_difference = true_difference + delta*(prevalence_high - prevalence_low).",
+  "rule": "To reduce the observed difference to zero, confounding bias must equal the absolute observed difference. The contour reports the required function-outcome day difference at each prevalence gap.",
+  "output": "continuous_outcome_bias_factor_contour.csv"
+}

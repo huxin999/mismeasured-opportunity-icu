@@ -1,0 +1,31 @@
+{
+  "generated_at_utc": "2026-12-20T07:50:27.985266+00:00",
+  "status": "POST_HOC_CARE_INTENSITY_ADJUSTED_SENSITIVITY",
+  "models": {
+    "primary": {
+      "estimate_days": 13.050322599289636,
+      "cluster_ci_low": 9.23226887771437,
+      "cluster_ci_high": 16.868376320864904,
+      "additional_terms": "none"
+    },
+    "care_documentation_intensity": {
+      "estimate_days": 7.383650959543586,
+      "cluster_ci_low": 3.649854892988948,
+      "cluster_ci_high": 11.117447026098224,
+      "additional_terms": "log_turning_records + log_oral_records"
+    },
+    "non_rehabilitation_missed_care": {
+      "estimate_days": 12.136974809295193,
+      "cluster_ci_low": 8.29792970128855,
+      "cluster_ci_high": 15.976019917301835,
+      "additional_terms": "turning_missed_days + oral_care_missed_days"
+    },
+    "all_non_rehabilitation_care_measures": {
+      "estimate_days": 7.375325774397064,
+      "cluster_ci_low": 3.63578830340305,
+      "cluster_ci_high": 11.114863245391078,
+      "additional_terms": "log_turning_records + log_oral_records + turning_missed_days + oral_care_missed_days"
+    }
+  },
+  "caveat": "Non-rehabilitation documentation measures are post-baseline proxies and may reflect care intensity, observation opportunity or illness trajectory. These models are diagnostic sensitivities rather than preferred causal estimators."
+}

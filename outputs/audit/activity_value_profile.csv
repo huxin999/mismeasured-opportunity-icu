@@ -1,0 +1,33 @@
+﻿itemid,value,valuenum,n
+224056,Bedfast,1.0,724665
+224056,Chairfast,2.0,215746
+224056,Walks Occasionally,3.0,108579
+224056,Walks Frequently,4.0,18505
+224057,Slight Limitations,3.0,459233
+224057,Very Limited,2.0,423071
+224057,Completely Immobile,1.0,115203
+224057,No Limitations,4.0,69986
+224084,Bedrest,,1196665
+224084,Chair,,105909
+224084,Commode,,20301
+224084,Ambulate,,12957
+224084,Dangle,,10188
+224084,Bed as Chair,,4661
+229319,1 - Bedrest - Only lying,1.0,13805
+229319,2 - Bed - Turn self / Bed activity,2.0,10025
+229319,4 - Chair - Transfer to chair,4.0,3164
+229319,5 - Stand - >/= One minute,5.0,909
+229319,3 - Bed - Sit at edge of bed,3.0,724
+229319,6 - Walk - 10+ Steps,6.0,287
+229319,8 - Walk - 250+ Feet,8.0,236
+229319,7 - Walk - 25+ Feet,7.0,202
+229321,2b - Turning in bed,2.0,1350689
+229321,2a - Passive or Active ROM,2.0,271987
+229321,4 - Chair - Transfer to chair/bed,4.0,106913
+229321,1 - Bedrest - Only lying,1.0,73038
+229321,2c - Lift to chair/bed,2.0,55721
+229321,5 - Stand - >/= One minute,5.0,45904
+229321,6 - Walk - 10+ Steps,6.0,25231
+229321,3 - Bed - Sit at edge of bed,3.0,19190
+229321,7 - Walk - 25+ Feet,7.0,15061
+229321,8 - Walk - 250+ Feet,8.0,12400

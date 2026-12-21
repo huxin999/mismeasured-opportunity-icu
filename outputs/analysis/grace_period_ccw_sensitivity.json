@@ -1,0 +1,18 @@
+{
+  "generated_at_utc": "2026-12-20T07:59:31.113050+00:00",
+  "status": "POST_HOC_ONE_DAY_GRACE_PERIOD_STRATEGY",
+  "strategy": "Allow at most one consecutive eligible ICU day without documented JH-HLM >=3; two consecutive failures censor the clone. The first eligible day may be the single allowed failure.",
+  "strategy_a_surviving_clones": 2798,
+  "strategy_b_clones": 3699,
+  "strategy_a_weighted_effective_n": 1044.849786124228,
+  "weight_q01": 1.0,
+  "weight_q99": 14.306839287014878,
+  "linear_difference_days": 2.010926470295278,
+  "model_cluster_ci_low": 0.5770325886501237,
+  "model_cluster_ci_high": 3.444820351940432,
+  "bootstrap_replicates": 1000,
+  "bootstrap_seed": 20261220,
+  "bootstrap_ci_low": 0.6366462744951518,
+  "bootstrap_ci_high": 3.3199935719074545,
+  "caveat": "This is a different, more permissive sustained strategy and does not replace the locked every-eligible-day estimand."
+}

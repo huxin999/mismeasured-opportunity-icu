@@ -1,0 +1,9 @@
+﻿section,analysis,estimate,ci_low,ci_high,metric,status
+primary,CCW weighted linear difference,13.050322599289636,8.409676006727501,16.46453712867467,days,fixed-weight stay-cluster bootstrap
+primary,Two-part standardized difference,13.49556708479927,8.7617385392227,16.752967659532974,days,models refitted within each bootstrap resample
+decomposition,Nonzero-outcome prevalence component,7.158205376951056,4.343874593045816,9.47764650658132,days,two-part component
+decomposition,Conditional positive-day intensity component,6.337361707848212,3.501462916142553,8.488009882992023,days,two-part component
+corroboration,"Sequential-trial standardized risk, strategy A",0.9110824042568882,0.8632782989231448,0.955034717475323,risk,person-time weighted
+corroboration,"Sequential-trial standardized risk, strategy B",0.7977434828840636,0.7769438731498994,0.8261231540078302,risk,person-time weighted
+corroboration,Sequential-trial risk difference,0.11333892137282464,0.06946582118419732,0.14930334827279315,proportion,person-time weighted
+corroboration,Sequential-trial risk ratio,1.1420743933414197,1.0858732352385203,1.187778561711906,ratio,person-time weighted

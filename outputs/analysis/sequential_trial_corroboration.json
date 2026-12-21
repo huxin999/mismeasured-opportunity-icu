@@ -1,0 +1,12 @@
+{
+  "generated_at_utc": "2026-12-20T06:35:49.446572+00:00",
+  "status": "PERSON_TIME_WEIGHTED_CORROBORATION_PENDING_BOOTSTRAP",
+  "outcome": "DAOOH90 greater than zero",
+  "strategy_a_standardized_risk": 0.9110824042568738,
+  "strategy_b_standardized_risk": 0.797743482883615,
+  "risk_difference": 0.11333892137325885,
+  "risk_ratio": 1.142074393342044,
+  "person_time_weighted": true,
+  "mean_person_time_days": 88.9210396039604,
+  "caveat": "Weighted logistic standardized risks using clone IPCW multiplied by person-time to day 90; cluster bootstrap remains."
+}

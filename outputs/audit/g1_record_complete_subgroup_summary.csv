@@ -1,0 +1,4 @@
+﻿population,n_stays,share_of_team_eligible_stays_pct,share_of_all_team_episodes_pct,eligible_days,recorded_days,g1_pct
+full_team_eligible,6135,100.0,42.468503391942406,8296,4226,50.940212150433936
+record_complete_subgroup_ge_40pct,3063,49.92665036674816,21.203101204485673,4229,4226,99.92906124379286
+below_40pct_excluded_from_main,3072,50.07334963325183,21.265402187456736,4067,0,0.0

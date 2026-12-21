@@ -1,0 +1,23 @@
+{
+  "generated_at_utc": "2026-12-20T06:35:59.469263+00:00",
+  "status": "SUPPORT_LIMITED_CATEGORICAL_DOSE_RESPONSE",
+  "spline_not_estimable_reason": "MRO-days is discrete, strongly concentrated at 0, 1 and 2, with sparse higher categories; a flexible spline would be support-driven and is not reported as a primary dose-response.",
+  "support": [
+    {
+      "category": "0",
+      "n": 266
+    },
+    {
+      "category": "1",
+      "n": 1689
+    },
+    {
+      "category": "2",
+      "n": 606
+    },
+    {
+      "category": "3",
+      "n": 145
+    }
+  ]
+}

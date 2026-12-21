@@ -1,0 +1,23 @@
+{
+  "generated_at_utc": "2026-12-20T07:50:46.967586+00:00",
+  "status": "POST_HOC_WITHIN_DATABASE_TEMPORAL_CONSISTENCY",
+  "models": {
+    "earlier_eras_2008_2013": {
+      "estimate_days": 10.660323810695413,
+      "cluster_ci_low": 3.4495699340011123,
+      "cluster_ci_high": 17.871077687389715,
+      "clone_rows": 580,
+      "strategy_a_surviving_clones": 44,
+      "strategy_b_clones": 536
+    },
+    "later_eras_2014_2022": {
+      "estimate_days": 12.939011702208997,
+      "cluster_ci_low": 8.927202981312046,
+      "cluster_ci_high": 16.95082042310595,
+      "clone_rows": 3460,
+      "strategy_a_surviving_clones": 297,
+      "strategy_b_clones": 3163
+    }
+  },
+  "caveat": "Calendar-era strata test within-database temporal consistency. They are not external validation; the earlier stratum has few surviving Strategy-A clones and imprecise estimates."
+}

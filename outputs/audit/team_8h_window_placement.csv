@@ -1,0 +1,4 @@
+﻿rule,window_hours,same_bin_windows,cross_bin_windows,outside_stay_windows,total_in_stay_windows,cross_bin_pct
+A_1h_upper,1,68139,2651,10,70790,3.744879220228846
+B_4h_primary,4,25157,4424,2,29581,14.955545789527061
+S2b_8h_lower,8,3317,1514,1,4831,31.339267232457047

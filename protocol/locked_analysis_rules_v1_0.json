@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "locked_at": "2026-12-20",
+  "database_scope": {
+    "decision_id": "D02",
+    "database": "MIMIC-IV v3.1",
+    "eicu_external_validation": false,
+    "reason": "eICU lacks longitudinal mortality follow-up and cross-hospital readmission fields required for DAOOH90"
+  },
+  "primary_eligibility": {
+    "decision_ids": ["D01", "D03"],
+    "label": "TEAM threshold + 8-hour availability layer",
+    "primary_physiology": "TEAM",
+    "continuous_component_max_carry_hours": 8,
+    "missing_recent_evidence_fails": true,
+    "icu_day_anchor": "ICU intime, in 24-hour bins",
+    "primary_day_rule": "at least four consecutive eligible hours wholly inside one ICU bin",
+    "opportunity_upper_bound": "at least one eligible hour",
+    "strict_lower_bound": "at least eight consecutive eligible hours wholly inside one ICU bin",
+    "cross_bin_four_hour_diagnostic_pct": 14.955545789527061,
+    "cross_bin_trigger_pct": 10.0,
+    "s2c_midpoint_rule_enabled": true
+  },
+  "activity_channel": {
+    "decision_id": "D05",
+    "primary_itemid": 229321,
+    "secondary_itemid": 229319,
+    "pooling_allowed": false,
+    "secondary_role": "S8 only-229319 recording-channel G1 audit"
+  },
+  "g1_downgrade": {
+    "full_g1_pct": 50.940212150433936,
+    "band": "40%-60%",
+    "main_analysis_population": "stays with at least 40% primary-channel documentation on their own TEAM-eligible days",
+    "set_completeness_threshold": 0.4,
+    "title_language": "underuse, not waste",
+    "abstract_requirement": "report record-complete subgroup share of the full cohort",
+    "preliminary_subgroup_stays": 3063,
+    "preliminary_share_of_team_eligible_stays_pct": 49.92665036674816,
+    "preliminary_share_of_all_team_episodes_pct": 21.203101204485673
+  },
+  "outcome_boundary": {
+    "decision_ids": ["D04", "D06"],
+    "primary_outcome": "alive days outside any observed in-system acute hospital during days 0-90",
+    "primary_switches_to_in_hospital_only": false,
+    "nursing_facility_boundary": "recording-anchored partial-identification envelope",
+    "dual_outcome_rule": {
+      "trigger_if_affected_pct_gte": 10.0,
+      "trigger_if_mean_days_removed_gte": 1.0,
+      "logic": "either threshold triggers dual main-table and abstract reporting"
+    },
+    "current_90_day_evaluation": {
+      "affected_pct": 22.507149972685497,
+      "mean_days_removed": 2.0228412799046196,
+      "dual_reporting_required": true
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "generated_at_utc": "2026-12-20T06:16:51.065688+00:00",
+  "cohort_n": 2706,
+  "window": "ICU entry minus 6 hours through ICU entry plus 24 hours",
+  "sofa_total_mean": 10.54249815225425,
+  "sofa_total_available_pct": 100.0,
+  "rass_available_pct": 99.96304508499631,
+  "gcs_available_pct": 99.96304508499631,
+  "uria_output_available_pct": 98.3739837398374,
+  "caveat": "SOFA cardiovascular component approximates any vasoactive infusion as score 3 because drug-specific grading was not reconstructed.",
+  "assertions_passed": true
+}

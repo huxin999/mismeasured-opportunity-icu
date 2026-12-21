@@ -1,0 +1,9 @@
+{
+  "generated_at_utc": "2026-12-20T06:12:19.032450+00:00",
+  "sample_n": 250,
+  "deterministic_seed": 20261220,
+  "local_note_module_available": false,
+  "status": "sampling frame ready; discharge-note text unavailable in installed MIMIC-IV release, so annotation and kappa cannot run locally",
+  "required_annotators": 2,
+  "required_kappa_to_activate_adjusted_sensitivity": 0.7
+}

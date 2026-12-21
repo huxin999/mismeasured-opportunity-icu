@@ -1,0 +1,6 @@
+﻿step,n
+all_icu_stays,94458
+adult_age_ge_18,94458
+first_icu_stay,65366
+first_icu_stay_ge_48h,31142
+administrative_audit_cohort,31119

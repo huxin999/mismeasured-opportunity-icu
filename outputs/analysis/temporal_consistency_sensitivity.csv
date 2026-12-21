@@ -1,0 +1,3 @@
+﻿stratum,estimate_days,cluster_ci_low,cluster_ci_high,clone_rows,strategy_a_surviving_clones,strategy_b_clones
+earlier_eras_2008_2013,10.660323810695413,3.4495699340011123,17.871077687389715,580,44,536
+later_eras_2014_2022,12.939011702208997,8.927202981312046,16.95082042310595,3460,297,3163

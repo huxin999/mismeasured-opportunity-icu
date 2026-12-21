@@ -1,0 +1,11 @@
+﻿itemid,label,abbreviation,linksto,category,unitname,param_type
+220339,PEEP set,PEEP set,chartevents,Respiratory,cmH2O,Numeric
+221906,Norepinephrine,Norepinephrine,inputevents,Medications,mg,Solution
+223835,Inspired O2 Fraction,FiO2,chartevents,Respiratory,None,Numeric
+224056,Braden Activity,Braden Activity,chartevents,Skin - Assessment,,Text
+224057,Braden Mobility,Braden Mobility,chartevents,Skin - Assessment,,Text
+224084,Activity,Activity ,chartevents,Treatments,,Text
+228096,Richmond-RAS Scale,Richmond-RAS Scale,chartevents,Pain/Sedation,,Text
+228299,Goal Richmond-RAS Scale,Goal Richmond-RAS Scale,chartevents,Pain/Sedation,,Text
+229319,Activity / Mobility (JH-HLM),Activity / Mobility (JH-HLM),chartevents,Treatments,,Text
+229321,Activity / Mobility (JH-HLM),Activity / Mobility (JH-HLM),chartevents,Treatments,,Text

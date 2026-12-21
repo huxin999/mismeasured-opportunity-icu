@@ -1,0 +1,5 @@
+﻿model,estimate_days,cluster_ci_low,cluster_ci_high,additional_terms
+primary,13.050322599289636,9.23226887771437,16.868376320864904,none
+care_documentation_intensity,7.383650959543586,3.649854892988948,11.117447026098224,log_turning_records + log_oral_records
+non_rehabilitation_missed_care,12.136974809295193,8.29792970128855,15.976019917301835,turning_missed_days + oral_care_missed_days
+all_non_rehabilitation_care_measures,7.375325774397064,3.63578830340305,11.114863245391078,log_turning_records + log_oral_records + turning_missed_days + oral_care_missed_days

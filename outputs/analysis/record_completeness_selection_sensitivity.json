@@ -1,0 +1,16 @@
+{
+  "generated_at_utc": "2026-12-20T07:59:51.073307+00:00",
+  "status": "POST_HOC_RECORD_COMPLETENESS_SELECTION_STANDARDIZATION",
+  "team_eligible_n": 5363,
+  "main_record_complete_n": 2706,
+  "selection_model_selected_fraction": 0.504568338616446,
+  "selection_probability_main_q01": 0.0603659351172715,
+  "selection_probability_main_q99": 0.99,
+  "selection_weight_q01": 0.5096649885014606,
+  "selection_weight_q99": 8.358498850106166,
+  "strategy_a_weighted_effective_n": 67.99648179050521,
+  "linear_difference_days": 13.573133829776197,
+  "model_cluster_ci_low": 8.96113508251246,
+  "model_cluster_ci_high": 18.185132577039933,
+  "caveat": "Selection weights use baseline and eligible-day-count variables available for all TEAM-eligible stays. They do not recover documentation processes that are unmeasured or absent from the eligibility construct; combined effective support is low."
+}

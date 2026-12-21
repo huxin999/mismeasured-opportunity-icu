@@ -1,0 +1,62 @@
+{
+  "generated_at_utc": "2026-12-20T07:31:38.113879+00:00",
+  "status": "COMPLETE_FIXED_WEIGHT_PATIENT_CLUSTER_BOOTSTRAP",
+  "bootstrap_unit": "stay_id",
+  "bootstrap_replicates": 1000,
+  "seed": 20261220,
+  "linear_ccw": {
+    "point_estimate_days": 13.050322599289865,
+    "bootstrap_mean_days": 12.768711911377316,
+    "bootstrap_sd_days": 2.063282468515666,
+    "ci_95": [
+      8.409676006727501,
+      16.46453712867467
+    ]
+  },
+  "two_part": {
+    "point_difference_days": 13.49556708479927,
+    "point_nonzero_prevalence_component_days": 7.158205376951056,
+    "point_conditional_intensity_component_days": 6.337361707848212,
+    "difference_ci_95": [
+      8.7617385392227,
+      16.752967659532974
+    ],
+    "nonzero_prevalence_component_ci_95": [
+      4.343874593045816,
+      9.47764650658132
+    ],
+    "conditional_intensity_component_ci_95": [
+      3.501462916142553,
+      8.488009882992023
+    ]
+  },
+  "sequential_trial_corroboration": {
+    "point_strategy_a_standardized_risk": 0.9110824042568882,
+    "point_strategy_b_standardized_risk": 0.7977434828840636,
+    "point_risk_difference": 0.11333892137282464,
+    "point_risk_ratio": 1.1420743933414197,
+    "strategy_a_risk_ci_95": [
+      0.8632782989231448,
+      0.955034717475323
+    ],
+    "strategy_b_risk_ci_95": [
+      0.7769438731498994,
+      0.8261231540078302
+    ],
+    "risk_difference_ci_95": [
+      0.06946582118419732,
+      0.14930334827279315
+    ],
+    "risk_ratio_ci_95": [
+      1.0858732352385203,
+      1.187778561711906
+    ]
+  },
+  "point_estimate_days": 13.050322599289865,
+  "bootstrap_mean_days": 12.768711911377316,
+  "bootstrap_sd_days": 2.063282468515666,
+  "percentile_ci_2_5": 8.409676006727501,
+  "percentile_ci_97_5": 16.46453712867467,
+  "weights_held_fixed": true,
+  "caveat": "Bootstrap resamples stays and clusters all clones; inverse-probability weights are held fixed rather than re-estimated. The two-part and sequential models are refitted within each bootstrap resample."
+}

@@ -1,0 +1,5 @@
+﻿criterion,eligible_hours,gated_hours,eligible_pct_of_gated,episodes_with_any_eligible_hour,episode_pct_with_any_eligible_hour
+patel_flag,270559,335267,80.7,14271,98.789
+team_flag,274247,335267,81.8,13584,94.033
+all_green_no_red,202059,335267,60.268,12570,87.014
+any_yellow_or_green_no_red,272728,335267,81.347,14101,97.612

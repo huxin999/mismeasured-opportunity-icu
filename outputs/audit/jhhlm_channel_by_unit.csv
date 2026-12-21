@@ -1,0 +1,29 @@
+﻿first_careunit,last_careunit,channel,n_stays,first_shifted_year,last_shifted_year
+Medical Intensive Care Unit (MICU),Medical Intensive Care Unit (MICU),both,16,2111,2176
+Surgical Intensive Care Unit (SICU),Surgical Intensive Care Unit (SICU),both,15,2113,2186
+Cardiac Vascular Intensive Care Unit (CVICU),Cardiac Vascular Intensive Care Unit (CVICU),both,10,2114,2187
+Trauma SICU (TSICU),Trauma SICU (TSICU),both,9,2113,2181
+Medical/Surgical Intensive Care Unit (MICU/SICU),Medical/Surgical Intensive Care Unit (MICU/SICU),both,7,2113,2145
+Coronary Care Unit (CCU),Coronary Care Unit (CCU),both,3,2153,2175
+Medical Intensive Care Unit (MICU),Medical Intensive Care Unit (MICU),only_229319,220,2111,2205
+Surgical Intensive Care Unit (SICU),Surgical Intensive Care Unit (SICU),only_229319,181,2110,2203
+Medical/Surgical Intensive Care Unit (MICU/SICU),Medical/Surgical Intensive Care Unit (MICU/SICU),only_229319,174,2111,2205
+Cardiac Vascular Intensive Care Unit (CVICU),Cardiac Vascular Intensive Care Unit (CVICU),only_229319,163,2110,2202
+Trauma SICU (TSICU),Trauma SICU (TSICU),only_229319,119,2110,2198
+Coronary Care Unit (CCU),Coronary Care Unit (CCU),only_229319,98,2117,2206
+Medical Intensive Care Unit (MICU),Medical Intensive Care Unit (MICU),only_229321,9596,2110,2212
+Cardiac Vascular Intensive Care Unit (CVICU),Cardiac Vascular Intensive Care Unit (CVICU),only_229321,8373,2110,2214
+Medical/Surgical Intensive Care Unit (MICU/SICU),Medical/Surgical Intensive Care Unit (MICU/SICU),only_229321,7597,2110,2214
+Neuro Intermediate,Neuro Intermediate,only_229321,5768,2109,2211
+Coronary Care Unit (CCU),Coronary Care Unit (CCU),only_229321,5584,2110,2211
+Trauma SICU (TSICU),Trauma SICU (TSICU),only_229321,5184,2109,2213
+Surgical Intensive Care Unit (SICU),Surgical Intensive Care Unit (SICU),only_229321,4802,2110,2213
+Neuro Surgical Intensive Care Unit (Neuro SICU),Neuro Surgical Intensive Care Unit (Neuro SICU),only_229321,1733,2110,2211
+Neuro Stepdown,Neuro Stepdown,only_229321,1419,2110,2207
+Surgery/Vascular/Intermediate,Surgery/Vascular/Intermediate,only_229321,145,2110,2201
+PACU,PACU,only_229321,115,2112,2199
+Intensive Care Unit (ICU),Intensive Care Unit (ICU),only_229321,32,2111,2189
+Medicine,Medicine,only_229321,16,2117,2184
+Surgery/Trauma,Surgery/Trauma,only_229321,10,2114,2172
+Medicine/Cardiology Intermediate,Medicine/Cardiology Intermediate,only_229321,1,2139,2139
+Neurology,Neurology,only_229321,1,2161,2161

@@ -1,0 +1,19 @@
+name,hex,role
+ink,#242424,Neutral text and axes
+orange,#E1762F,Primary warm accent
+crimson,#AC3940,Primary strategy or adverse estimate
+dark_red,#7A0000,Deep warm emphasis
+pale_yellow,#FBE184,Light emphasis
+yellow,#F2C81C,Area and midsection highlight
+teal,#008C8C,Cool accent and favorable comparison
+cyan,#28B6D1,Secondary cool accent
+lime,#C5E354,Light green emphasis
+green,#72BA28,Out-of-bed state and favorable sensitivity
+sage,#A7BB81,Muted green support
+purple,#8D4C89,Alternative strategy or diagnostic
+violet,#543F7A,Deep purple emphasis
+blue,#3283A6,Cohort or definition emphasis
+slate,#3E5B85,Deep blue comparison
+rose,#E73F62,High-contrast sensitivity
+pink,#E29099,Light rose emphasis
+light_gray,#E4E4E4,Background category

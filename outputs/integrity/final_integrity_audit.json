@@ -1,0 +1,219 @@
+{
+  "generated_at_utc": "2026-12-20T08:02:53.618231+00:00",
+  "manuscript": "D:\\1219ICU\\manuscript\\Mismeasured_Opportunity_Manuscript_v4_0.md",
+  "checks": [
+    {
+      "name": "final_team_n",
+      "passed": true,
+      "evidence": "5,363"
+    },
+    {
+      "name": "final_main_n",
+      "passed": true,
+      "evidence": "2,706"
+    },
+    {
+      "name": "final_g1",
+      "passed": true,
+      "evidence": "51.21%"
+    },
+    {
+      "name": "core_effect",
+      "passed": true,
+      "evidence": "13.05"
+    },
+    {
+      "name": "bootstrap_low",
+      "passed": true,
+      "evidence": "8.41"
+    },
+    {
+      "name": "bootstrap_high",
+      "passed": true,
+      "evidence": "16.46"
+    },
+    {
+      "name": "two_part",
+      "passed": true,
+      "evidence": "13.50"
+    },
+    {
+      "name": "two_part_low",
+      "passed": true,
+      "evidence": "8.76"
+    },
+    {
+      "name": "two_part_high",
+      "passed": true,
+      "evidence": "16.75"
+    },
+    {
+      "name": "index_only_mean",
+      "passed": true,
+      "evidence": "55.35"
+    },
+    {
+      "name": "dual_outcome_affected",
+      "passed": true,
+      "evidence": "22.51%"
+    },
+    {
+      "name": "envelope_width",
+      "passed": true,
+      "evidence": "25.49"
+    },
+    {
+      "name": "table_three",
+      "passed": true,
+      "evidence": "**Table 3."
+    },
+    {
+      "name": "figure_four",
+      "passed": true,
+      "evidence": "![Figure 4]"
+    },
+    {
+      "name": "figure_five",
+      "passed": true,
+      "evidence": "![Figure 5]"
+    },
+    {
+      "name": "time_varying_adherence",
+      "passed": true,
+      "evidence": "13.02 days"
+    },
+    {
+      "name": "care_intensity_attenuation",
+      "passed": true,
+      "evidence": "7.38 days"
+    },
+    {
+      "name": "temporal_early",
+      "passed": true,
+      "evidence": "10.66 days"
+    },
+    {
+      "name": "temporal_late",
+      "passed": true,
+      "evidence": "12.94 days"
+    },
+    {
+      "name": "one_day_grace",
+      "passed": true,
+      "evidence": "2.01 days"
+    },
+    {
+      "name": "selection_standardized",
+      "passed": true,
+      "evidence": "13.57 days"
+    },
+    {
+      "name": "no_unresolved_citation_keys",
+      "passed": true,
+      "evidence": "count=0"
+    },
+    {
+      "name": "ten_doi_references",
+      "passed": true,
+      "evidence": "unique=10"
+    },
+    {
+      "name": "abstract_le_250_words",
+      "passed": true,
+      "evidence": "words=250"
+    },
+    {
+      "name": "no_unresolved_draft_markers",
+      "passed": true,
+      "evidence": "TBD,TODO,PENDING,[@ref,FINAL AUTHOR,Draft status,remain pending"
+    },
+    {
+      "name": "artifact_exists::figure3_primary_and_sensitivity.png",
+      "passed": true,
+      "evidence": "134285"
+    },
+    {
+      "name": "artifact_exists::figure4_negative_controls_and_dilution.png",
+      "passed": true,
+      "evidence": "162449"
+    },
+    {
+      "name": "artifact_exists::figure5_post_hoc_robustness.png",
+      "passed": true,
+      "evidence": "116894"
+    },
+    {
+      "name": "artifact_exists::table1_baseline_by_mro_category.csv",
+      "passed": true,
+      "evidence": "959"
+    },
+    {
+      "name": "artifact_exists::table2_core_results.csv",
+      "passed": true,
+      "evidence": "1168"
+    },
+    {
+      "name": "artifact_exists::table3_sensitivity_analyses.csv",
+      "passed": true,
+      "evidence": "3175"
+    },
+    {
+      "name": "artifact_exists::time_varying_ccw_sensitivity.json",
+      "passed": true,
+      "evidence": "5772"
+    },
+    {
+      "name": "artifact_exists::care_intensity_adjusted_sensitivity.json",
+      "passed": true,
+      "evidence": "1386"
+    },
+    {
+      "name": "artifact_exists::temporal_consistency_sensitivity.json",
+      "passed": true,
+      "evidence": "889"
+    },
+    {
+      "name": "artifact_exists::grace_period_ccw_sensitivity.json",
+      "passed": true,
+      "evidence": "926"
+    },
+    {
+      "name": "artifact_exists::record_completeness_selection_sensitivity.json",
+      "passed": true,
+      "evidence": "907"
+    },
+    {
+      "name": "artifact_exists::Mismeasured_Opportunity_Manuscript_v4_0.docx",
+      "passed": true,
+      "evidence": "670529"
+    },
+    {
+      "name": "artifact_exists::Supplementary_Methods_v4_0.md",
+      "passed": true,
+      "evidence": "11584"
+    },
+    {
+      "name": "artifact_exists::Supplementary_Methods_v4_0.docx",
+      "passed": true,
+      "evidence": "44062"
+    },
+    {
+      "name": "three_native_table_blocks",
+      "passed": true,
+      "evidence": "count=3"
+    },
+    {
+      "name": "five_embedded_figure_links",
+      "passed": true,
+      "evidence": "count=5"
+    }
+  ],
+  "passed_all": true,
+  "remaining_external_fields": [
+    "author names and affiliations",
+    "corresponding author",
+    "institution-specific IRB wording",
+    "CRediT roles",
+    "funding and conflict-of-interest statements"
+  ]
+}

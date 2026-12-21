@@ -1,0 +1,84 @@
+{
+  "generated_at_utc": "2026-12-20T06:17:07.550789+00:00",
+  "status": "FINAL_LOCKED_D01_D07",
+  "n_stays": 2706,
+  "team_eligible_days": 3699,
+  "primary_recorded_eligible_days": 3696,
+  "s1_days": 3336,
+  "s2_days": 3,
+  "s3_days": 360,
+  "mro_days": {
+    "n": 2706,
+    "mean": 1.2328159645232817,
+    "sd": 0.6946656910418558,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 2.0,
+    "zero_n": 266,
+    "zero_pct": 9.830007390983
+  },
+  "mro_ratio": {
+    "n": 2706,
+    "mean": 0.8867331855136733,
+    "sd": 0.3042995446376578,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "zero_n": 266,
+    "zero_pct": 9.830007390983
+  },
+  "daooh30_acute": {
+    "n": 2706,
+    "mean": 11.086179794215871,
+    "sd": 9.442380947279018,
+    "median": 11.544658564814815,
+    "q1": 0.0,
+    "q3": 20.034244791666666,
+    "zero_n": 783,
+    "zero_pct": 28.93569844789357
+  },
+  "daooh90_acute": {
+    "n": 2706,
+    "mean": 53.17061641995839,
+    "sd": 32.20878842818386,
+    "median": 68.46721064814815,
+    "q1": 21.313541666666666,
+    "q3": 79.25659722222223,
+    "zero_n": 488,
+    "zero_pct": 18.033998521803397
+  },
+  "daooh90_index": {
+    "n": 2706,
+    "mean": 55.35378216446307,
+    "sd": 32.39680799011928,
+    "median": 71.63764467592593,
+    "q1": 29.27280381944444,
+    "q3": 80.5354513888889,
+    "zero_n": 488,
+    "zero_pct": 18.033998521803397
+  },
+  "nursing_envelope_width90": {
+    "n": 2706,
+    "mean": 25.4910751142865,
+    "sd": 32.795446186260754,
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 61.69230034722223,
+    "zero_n": 1509,
+    "zero_pct": 55.7649667405765
+  },
+  "admission_location_counts": {
+    "TRANSFER FROM HOSPITAL": 1128,
+    "PHYSICIAN REFERRAL": 686,
+    "EMERGENCY ROOM": 644,
+    "WALK-IN/SELF REFERRAL": 126,
+    "INFORMATION NOT AVAILABLE": 37,
+    "TRANSFER FROM SKILLED NURSING FACILITY": 35,
+    "CLINIC REFERRAL": 29,
+    "PROCEDURE SITE": 9,
+    "PACU": 8,
+    "AMBULATORY SURGERY TRANSFER": 4
+  },
+  "prior_snf_transfer_n": 35,
+  "prior_hospitalizations_6mo_mean": 0.1984478935698448
+}

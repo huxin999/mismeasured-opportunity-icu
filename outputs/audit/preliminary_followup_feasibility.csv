@@ -1,0 +1,3 @@
+﻿window_days,n_stays,any_later_indexed_admission_n,any_later_indexed_admission_pct,died_in_window_n,died_in_window_pct,death_date_precision_n,snf_or_rehab_discharge_n,snf_or_rehab_discharge_pct
+30,31119,3661,11.764516854654712,5128,16.478678620778304,1249,12330,39.622095825701344
+90,31119,7036,22.609981040521866,6819,21.912657861756482,2701,12330,39.622095825701344

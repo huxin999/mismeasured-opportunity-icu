@@ -1,0 +1,16 @@
+{
+  "generated_at_utc": "2026-12-20T06:12:03.545656+00:00",
+  "frozen": true,
+  "locked_decisions": "D01-D07",
+  "administrative_stays": 31119,
+  "after_clinical_exclusions_stays": 27975,
+  "final_team_eligible_stays": 5363,
+  "final_main_record_complete_stays": 2706,
+  "final_main_share_of_final_team_eligible_pct": 50.456833861644604,
+  "final_main_share_of_administrative_frame_pct": 8.695652173913043,
+  "final_team_eligible_days": 7217,
+  "final_team_recorded_days": 3696,
+  "final_full_g1_pct": 51.21241513094083,
+  "activity_missing80_postgate_sensitivity_stays": 2714,
+  "assertions_passed": true
+}

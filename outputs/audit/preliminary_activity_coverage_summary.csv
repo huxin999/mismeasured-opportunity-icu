@@ -1,0 +1,2 @@
+﻿n_stays,n_icu_days,n_primary_recorded_days,n_union_recorded_days,stays_any_primary_record,stays_any_union_record,stays_zero_union_records,stays_union_day_fraction_ge_20pct,stays_union_day_fraction_ge_40pct,stays_all_icu_days_union_recorded
+31119,207696,116143,118013,17260,17589,13530,17581,17571,14191

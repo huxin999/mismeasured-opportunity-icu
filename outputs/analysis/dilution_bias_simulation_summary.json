@@ -1,0 +1,9 @@
+{
+  "generated_at_utc": "2026-12-20T06:25:03.569339+00:00",
+  "status": "SCENARIO_SIMULATION_NOT_EMPIRICAL_EFFECT",
+  "n_stays": 2706,
+  "replicates_per_scenario": 1000,
+  "true_beta_days_per_missed_opportunity": 3.0,
+  "outcome_sd_from_frozen_cohort": 32.20878842818386,
+  "seed": 20261220
+}

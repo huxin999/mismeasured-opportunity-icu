@@ -1,0 +1,22 @@
+{
+  "generated_at_utc": "2026-12-20T06:18:18.196373+00:00",
+  "status": "CORE_ENGINE_FULL_COVARIATE_PROXY_SET_PENDING_BOOTSTRAP_SENSITIVITIES",
+  "cohort_stay_n": 2706,
+  "eligible_day_n": 3699,
+  "strategy_a_clones_surviving": 341,
+  "strategy_b_clones": 3699,
+  "weight_q01": 1.7298119500204199,
+  "weight_q99": 66.69820041726506,
+  "strategy_a_weighted_effective_n": 157.82978722793013,
+  "strategy_b_weighted_effective_n": 3699.0,
+  "max_absolute_weighted_smd": 0.1179787028214582,
+  "linear_ccw_strategy_a_minus_b_days": 13.050322599289636,
+  "linear_ci_low": 9.23226887771437,
+  "linear_ci_high": 16.868376320864904,
+  "two_part_mean_a": 63.63976666779312,
+  "two_part_mean_b": 50.144199582968696,
+  "two_part_difference": 13.495567084824422,
+  "two_part_prevalence_component": 7.158205376977923,
+  "two_part_intensity_component": 6.3373617078465,
+  "caveat": "Core engine on the frozen cohort with D07 proxies plus SOFA, RASS, lactate, FiO2, PEEP, vasoactive and IMV covariates. Clone-origin balance, bootstrap uncertainty, sequential trials, splines and sensitivity models remain before the estimate is final."
+}

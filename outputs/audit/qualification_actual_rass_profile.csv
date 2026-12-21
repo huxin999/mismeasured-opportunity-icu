@@ -1,0 +1,11 @@
+﻿value,valuenum,n
+"-5 Unarousable, no response to voice or physical stimulation",-5.0,90411
+"-4 Deep sedation, no response to voice, but movement or eye opening to physical stimulation",-4.0,95658
+"-3 Moderate sedation, movement or eye opening; No eye contact",-3.0,108251
+"-2 Light sedation, briefly awakens to voice (eye opening/contact) < 10 sec",-2.0,124113
+-1 Awakens to voice (eye opening/contact) > 10 sec,-1.0,279320
+ 0  Alert and calm,0.0,787684
+"+1 Anxious, apprehensive, but not aggressive",1.0,121062
+"+2 Frequent nonpurposeful movement, fights ventilator",2.0,33011
++3 Pulls or removes tube(s) or catheter(s); aggressive,3.0,14043
+"+4 Combative, violent, danger to staff",4.0,2448

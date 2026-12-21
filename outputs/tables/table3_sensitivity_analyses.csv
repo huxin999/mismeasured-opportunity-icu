@@ -1,0 +1,19 @@
+﻿domain,analysis,estimate,ci_low,ci_high,unit,note
+Exposure-definition gradient,S2a: one eligible hour (opportunity upper bound),15.378054669071153,12.265269180608406,18.4908401575339,days,Alternative exposure definition
+Exposure-definition gradient,S2b: eight consecutive eligible hours (lower bound),8.05973079201411,1.7053671062481106,14.414094477780107,days,Sparse surviving clones and rank-deficiency diagnostic
+Exposure-definition gradient,S2c: cross-bin four-hour midpoint rule,14.538979363895422,11.106444686703565,17.97151404108728,days,Alternative exposure definition
+Exposure-definition gradient,"S6: JH-HLM levels 3, 4, 7 and 8 only",10.594069383482072,6.501309249946305,14.686829517017838,days,Alternative exposure definition
+Negative control,Missed turning-days negative control,-3.049029663367332,-4.023591227884694,-2.0744680988499704,days,Unexpected inverse direction; specificity not cleanly met
+Negative control,Missed oral-care negative control,1.3217703318487588,-2.4372379319059023,5.08077859560342,days,Null association
+Categorical MRO support,One MRO-day versus zero,-8.77262575457334,-11.91500319706262,-5.630248312084062,days,Discrete support; flexible spline not identified
+Categorical MRO support,Two MRO-days versus zero,-12.510671052122461,-16.377273196300287,-8.644068907944636,days,Discrete support; flexible spline not identified
+Categorical MRO support,Three or more MRO-days versus zero,-19.351205072774007,-25.045134051000346,-13.657276094547669,days,Discrete support; flexible spline not identified
+Measurement boundary,Nursing-facility partial-identification envelope width,25.49,,,days,Recording-anchored mean width
+Re-admission rule,Stays affected by later in-system admissions,22.51,,,percent,Mean difference between dual outcomes: 2.02 days
+Post hoc adherence sensitivity,Post hoc time-varying adherence model: prior-day sedation,13.182651313847767,9.34700867023227,17.018293957463264,days,Effective Strategy-A n=140.5; max |SMD|=0.165
+Post hoc adherence sensitivity,Post hoc time-varying adherence model: prior-day sedation and documentation,13.019963342119702,9.142361546784462,16.89756513745494,days,Effective Strategy-A n=139.3; max |SMD|=0.165
+Care-intensity diagnostic,Additional adjustment for turning and oral-care documentation,7.383650959543586,3.649854892988948,11.117447026098224,days,Post-baseline proxy; estimate attenuated but remained positive
+Within-database temporal consistency,"Earlier calendar eras, 2008–2013",10.660323810695413,3.4495699340011123,17.871077687389715,days,Strategy-A surviving clones n=44; not external validation
+Within-database temporal consistency,"Later calendar eras, 2014–2022",12.939011702208997,8.927202981312046,16.95082042310595,days,Strategy-A surviving clones n=297; not external validation
+Alternative sustained strategy,One-day grace period between out-of-bed successes,2.010926470295278,0.6366462744951518,3.3199935719074545,days,Different estimand; effective Strategy-A n=1044.8
+Record-completeness selection,Standardized toward all TEAM-eligible stays,13.573133829776197,8.96113508251246,18.185132577039933,days,Low combined effective Strategy-A n=68.0

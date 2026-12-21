@@ -1,0 +1,7 @@
+﻿criterion_1,criterion_2,both_0,1_0,0_1,both_1,agreement_pct,cohen_kappa,observed_positive_agreement
+patel_flag,team_flag,17720,43300,46988,227259,73.07,0.1163,0.7157
+patel_flag,all_green_no_red,57461,75747,7247,194812,75.245,0.4335,0.7013
+patel_flag,any_yellow_or_green_no_red,51823,10716,12885,259843,92.961,0.7711,0.9167
+team_flag,all_green_no_red,61019,72189,1,202058,78.468,0.5047,0.7368
+team_flag,any_yellow_or_green_no_red,26401,36138,34619,238109,78.895,0.298,0.7709
+all_green_no_red,any_yellow_or_green_no_red,62539,0,70669,202059,78.922,0.5161,0.7409

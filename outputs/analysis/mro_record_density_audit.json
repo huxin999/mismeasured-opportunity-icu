@@ -1,0 +1,28 @@
+{
+  "cohort_n": 2706,
+  "overall_mean_records": 10.422456270017245,
+  "categories": {
+    "0": {
+      "n": 266,
+      "mean_records": 10.729323308270677,
+      "median_records": 11.0
+    },
+    "1": {
+      "n": 1689,
+      "mean_records": 10.44829287546872,
+      "median_records": 11.0
+    },
+    "2_or_more": {
+      "n": 751,
+      "mean_records": 10.255659121171771,
+      "median_records": 10.5
+    },
+    "3_or_more": {
+      "n": 145,
+      "mean_records": 10.085057471264367,
+      "median_records": 10.666666666666666
+    }
+  },
+  "spearman_rho": -0.09162532488024004,
+  "spearman_p": 1.8049358403085606e-06
+}
