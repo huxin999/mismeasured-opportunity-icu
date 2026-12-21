@@ -1,0 +1,64 @@
+{
+  "source": "D:\\1219ICU\\manuscript\\CLINIC_RULES_V3\\CLINIC_Manuscript_V3_Humanized_Reviewer1_Revised.docx",
+  "output": "D:\\1219ICU\\manuscript\\CLINIC_RULES_V3\\CLINIC_Manuscript_V3_Humanized_Reviewer2_Revised.docx",
+  "changes": [
+    {
+      "location": "Abstract, Methods",
+      "old": "unrecorded days were excluded.",
+      "new": "No-record days remained separate.",
+      "category": "logic-consistency"
+    },
+    {
+      "location": "Introduction, outcome rationale",
+      "old": "A national cohort supported DAOH90 for most ICU studies ",
+      "new": "A national ICU cohort supported DAOH90 over DAOH30 for outcome assessment ",
+      "category": "logic-consistency"
+    },
+    {
+      "location": "Methods, G1 gate",
+      "old": "Final full-cohort G1 was 3,696/7,217 (51.21%), within the prespecified 40%–60% band.",
+      "new": "Final full-cohort G1, the proportion of candidate days with a recorded JH-HLM, was 3,696/7,217 (51.21%), within the prespecified 40%–60% band.",
+      "category": "logic-consistency"
+    },
+    {
+      "location": "Results, outcome descriptions",
+      "old": "55.35 days for the index-only outcome.",
+      "new": "55.35 days for the index-discharge-only outcome.",
+      "category": "logic-consistency"
+    },
+    {
+      "location": "Discussion, outcome interpretation",
+      "old": "Both observed and index-only outcomes met the dual-reporting threshold and are reported together.",
+      "new": "Both observed and index-discharge-only outcomes met the dual-reporting threshold and are reported together.",
+      "category": "logic-consistency"
+    },
+    {
+      "location": "Results, balance diagnostics",
+      "old": "Maximum absolute weighted covariate imbalance was standardized mean difference (SMD) 0.12.",
+      "new": "Maximum absolute weighted baseline-covariate imbalance was standardized mean difference (SMD) 0.12.",
+      "category": "logic-consistency"
+    },
+    {
+      "location": "Table 1 note",
+      "old": "Maximum absolute standardized mean difference after weighting was 0.12.",
+      "new": "Maximum absolute weighted baseline-covariate standardized mean difference was 0.12.",
+      "category": "logic-consistency"
+    },
+    {
+      "location": "Table 2, row 3",
+      "old": "Index-admission-only DAOOH90",
+      "new": "Index-discharge-only DAOOH90",
+      "category": "logic-consistency"
+    }
+  ],
+  "media_sha256_preserved": {
+    "word/media/image2.png": "f96e5765600f09285581252d073b34fe008113ab199aa5cea6fa333726a53305",
+    "word/media/image1.png": "4cc204686535f4957e4bb0bd514187bad07e09aacce17f5a255a69259f551657",
+    "word/media/image8.png": "49174dea2ff942c148efc641584fd65f653ab974bdabaa6521bb38ee41a260b4",
+    "word/media/image7.png": "b41d106effb685e290f19af3baa921007686bbc5434eec22a6ddddf1186a9f5d",
+    "word/media/image6.png": "ab76e838a91d196b8cc61511c47a95860dbfac7b4a91c82dee1d25206931e7d0",
+    "word/media/image5.png": "92134d1c4449f7767c52aa8c25a95e596c76f7059460b78755d77e1d250935ad",
+    "word/media/image4.png": "2ef551e0d5b839a6c96045535a57dffb5b957099293d60406f0461c90770d55e",
+    "word/media/image3.png": "1305a5f313bab3aa3157d75691060e4576404ce8c667a95d38d392dc67563313"
+  }
+}

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-21T22:10:00.000Z" agent="CLINIC-V3-Manual" version="24.0.0" type="device">
+  <diagram id="clinic-v3-figure5-manual" name="Figure 5 Robustness dumbbell plot">
+    <mxGraphModel dx="1550" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1420" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="title" value="Robustness dumbbell plot" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=27;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="26" width="700" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="subtitle" value="Each dumbbell shows the point estimate and 95% confidence interval; the dashed line marks the primary estimate (13.05 days)." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="67" width="1200" height="28" as="geometry"/>
+        </mxCell>
+
+        <!-- Plot axes. -->
+        <mxCell id="axis-x" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#000000;strokeWidth=1.6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="420" y="700" as="sourcePoint"/><mxPoint x="1320" y="700" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="axis-y" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#000000;strokeWidth=1.6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="420" y="130" as="sourcePoint"/><mxPoint x="420" y="700" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="reference-primary" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#000000;strokeWidth=1.5;dashed=1;dashPattern=6 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="811.5" y="130" as="sourcePoint"/><mxPoint x="811.5" y="700" as="targetPoint"/></mxGeometry>
+        </mxCell>
+
+        <!-- X-axis ticks and labels. -->
+        <mxCell id="x-tick-0" value="0" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontFamily=Helvetica;fontSize=16;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="405" y="705" width="30" height="26" as="geometry"/></mxCell>
+        <mxCell id="x-tick-5" value="5" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontFamily=Helvetica;fontSize=16;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="555" y="705" width="30" height="26" as="geometry"/></mxCell>
+        <mxCell id="x-tick-10" value="10" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontFamily=Helvetica;fontSize=16;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="705" y="705" width="30" height="26" as="geometry"/></mxCell>
+        <mxCell id="x-tick-15" value="15" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontFamily=Helvetica;fontSize=16;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="855" y="705" width="30" height="26" as="geometry"/></mxCell>
+        <mxCell id="x-tick-20" value="20" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontFamily=Helvetica;fontSize=16;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="1005" y="705" width="30" height="26" as="geometry"/></mxCell>
+        <mxCell id="x-tick-25" value="25" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontFamily=Helvetica;fontSize=16;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="1155" y="705" width="30" height="26" as="geometry"/></mxCell>
+        <mxCell id="x-tick-30" value="30" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontFamily=Helvetica;fontSize=16;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="1305" y="705" width="30" height="26" as="geometry"/></mxCell>
+        <mxCell id="x-label" value="Difference in acute-system-free days" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=18;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="650" y="755" width="460" height="32" as="geometry"/>
+        </mxCell>
+
+        <!-- Subtle row guides. -->
+        <mxCell id="row-guide-1" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#D9CC97;strokeWidth=1;dashed=1;dashPattern=2 5;opacity=38;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="420" y="207.5" as="sourcePoint"/><mxPoint x="1320" y="207.5" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="row-guide-2" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#D9CC97;strokeWidth=1;dashed=1;dashPattern=2 5;opacity=38;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="420" y="272.5" as="sourcePoint"/><mxPoint x="1320" y="272.5" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="row-guide-3" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#D9CC97;strokeWidth=1;dashed=1;dashPattern=2 5;opacity=38;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="420" y="337.5" as="sourcePoint"/><mxPoint x="1320" y="337.5" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="row-guide-4" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#D9CC97;strokeWidth=1;dashed=1;dashPattern=2 5;opacity=38;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="420" y="402.5" as="sourcePoint"/><mxPoint x="1320" y="402.5" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="row-guide-5" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#D9CC97;strokeWidth=1;dashed=1;dashPattern=2 5;opacity=38;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="420" y="467.5" as="sourcePoint"/><mxPoint x="1320" y="467.5" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="row-guide-6" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#D9CC97;strokeWidth=1;dashed=1;dashPattern=2 5;opacity=38;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="420" y="532.5" as="sourcePoint"/><mxPoint x="1320" y="532.5" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="row-guide-7" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#D9CC97;strokeWidth=1;dashed=1;dashPattern=2 5;opacity=38;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="420" y="597.5" as="sourcePoint"/><mxPoint x="1320" y="597.5" as="targetPoint"/></mxGeometry></mxCell>
+
+        <!-- Row 1: Primary. -->
+        <mxCell id="label-0" value="Primary" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="45" y="156" width="345" height="38" as="geometry"/></mxCell>
+        <mxCell id="interval-0" value="" style="rounded=1;arcSize=50;html=1;fillColor=#AA3844;strokeColor=none;" vertex="1" parent="1"><mxGeometry x="667.5" y="169" width="247.5" height="12" as="geometry"/></mxCell>
+        <mxCell id="point-0" value="" style="ellipse;html=1;fillColor=#AA3844;strokeColor=#FFFFFF;strokeWidth=3;" vertex="1" parent="1"><mxGeometry x="798.5" y="162" width="26" height="26" as="geometry"/></mxCell>
+        <mxCell id="value-0" value="13.05 (8.25–16.50)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontStyle=1;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="927" y="156" width="230" height="38" as="geometry"/></mxCell>
+
+        <!-- Row 2: prior-day sedation. -->
+        <mxCell id="label-1" value="+ prior-day sedation" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Helvetica;fontSize=17;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="45" y="221" width="345" height="38" as="geometry"/></mxCell>
+        <mxCell id="interval-1" value="" style="rounded=1;arcSize=50;html=1;fillColor=#72BA28;strokeColor=none;" vertex="1" parent="1"><mxGeometry x="700.5" y="234" width="230.1" height="12" as="geometry"/></mxCell>
+        <mxCell id="point-1" value="" style="ellipse;html=1;fillColor=#72BA28;strokeColor=#FFFFFF;strokeWidth=3;" vertex="1" parent="1"><mxGeometry x="808.2" y="227" width="26" height="26" as="geometry"/></mxCell>
+        <mxCell id="value-1" value="13.18 (9.35–17.02)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="943" y="221" width="230" height="38" as="geometry"/></mxCell>
+
+        <!-- Row 3: sedation and documentation. -->
+        <mxCell id="label-2" value="+ sedation/documentation" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Helvetica;fontSize=17;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="45" y="286" width="345" height="38" as="geometry"/></mxCell>
+        <mxCell id="interval-2" value="" style="rounded=1;arcSize=50;html=1;fillColor=#0E8B88;strokeColor=none;" vertex="1" parent="1"><mxGeometry x="694.2" y="299" width="232.8" height="12" as="geometry"/></mxCell>
+        <mxCell id="point-2" value="" style="ellipse;html=1;fillColor=#0E8B88;strokeColor=#FFFFFF;strokeWidth=3;" vertex="1" parent="1"><mxGeometry x="803.6" y="292" width="26" height="26" as="geometry"/></mxCell>
+        <mxCell id="value-2" value="13.02 (9.14–16.90)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="939" y="286" width="230" height="38" as="geometry"/></mxCell>
+
+        <!-- Row 4: care-documentation adjusted. -->
+        <mxCell id="label-3" value="Care-documentation adjusted" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Helvetica;fontSize=17;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="45" y="351" width="345" height="38" as="geometry"/></mxCell>
+        <mxCell id="interval-3" value="" style="rounded=1;arcSize=50;html=1;fillColor=#E37632;strokeColor=none;" vertex="1" parent="1"><mxGeometry x="529.5" y="364" width="224.1" height="12" as="geometry"/></mxCell>
+        <mxCell id="point-3" value="" style="ellipse;html=1;fillColor=#E37632;strokeColor=#FFFFFF;strokeWidth=3;" vertex="1" parent="1"><mxGeometry x="628.4" y="357" width="26" height="26" as="geometry"/></mxCell>
+        <mxCell id="value-3" value="7.38 (3.65–11.12)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="766" y="351" width="230" height="38" as="geometry"/></mxCell>
+
+        <!-- Row 5: one-day grace. -->
+        <mxCell id="label-4" value="One-day grace" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Helvetica;fontSize=17;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="45" y="416" width="345" height="38" as="geometry"/></mxCell>
+        <mxCell id="interval-4" value="" style="rounded=1;arcSize=50;html=1;fillColor=#885287;strokeColor=none;" vertex="1" parent="1"><mxGeometry x="439.2" y="429" width="80.4" height="12" as="geometry"/></mxCell>
+        <mxCell id="point-4" value="" style="ellipse;html=1;fillColor=#885287;strokeColor=#FFFFFF;strokeWidth=3;" vertex="1" parent="1"><mxGeometry x="470.3" y="422" width="26" height="26" as="geometry"/></mxCell>
+        <mxCell id="value-4" value="2.01 (0.64–3.32)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="533" y="416" width="230" height="38" as="geometry"/></mxCell>
+
+        <!-- Row 6: selection standardized. -->
+        <mxCell id="label-5" value="Selection standardized" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Helvetica;fontSize=17;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="45" y="481" width="345" height="38" as="geometry"/></mxCell>
+        <mxCell id="interval-5" value="" style="rounded=1;arcSize=50;html=1;fillColor=#E73F62;strokeColor=none;" vertex="1" parent="1"><mxGeometry x="688.8" y="494" width="276.9" height="12" as="geometry"/></mxCell>
+        <mxCell id="point-5" value="" style="ellipse;html=1;fillColor=#E73F62;strokeColor=#FFFFFF;strokeWidth=3;" vertex="1" parent="1"><mxGeometry x="814.1" y="487" width="26" height="26" as="geometry"/></mxCell>
+        <mxCell id="value-5" value="13.57 (8.96–18.19)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="978" y="481" width="240" height="38" as="geometry"/></mxCell>
+
+        <!-- Row 7: earlier calendar eras. -->
+        <mxCell id="label-6" value="Earlier calendar eras" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Helvetica;fontSize=17;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="45" y="546" width="345" height="38" as="geometry"/></mxCell>
+        <mxCell id="interval-6" value="" style="rounded=1;arcSize=50;html=1;fillColor=#3E5B85;strokeColor=none;" vertex="1" parent="1"><mxGeometry x="523.5" y="559" width="432.6" height="12" as="geometry"/></mxCell>
+        <mxCell id="point-6" value="" style="ellipse;html=1;fillColor=#3E5B85;strokeColor=#FFFFFF;strokeWidth=3;" vertex="1" parent="1"><mxGeometry x="732.8" y="552" width="26" height="26" as="geometry"/></mxCell>
+        <mxCell id="value-6" value="10.66 (3.45–17.87)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="968" y="546" width="230" height="38" as="geometry"/></mxCell>
+
+        <!-- Row 8: later calendar eras. -->
+        <mxCell id="label-7" value="Later calendar eras" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Helvetica;fontSize=17;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="45" y="611" width="345" height="38" as="geometry"/></mxCell>
+        <mxCell id="interval-7" value="" style="rounded=1;arcSize=50;html=1;fillColor=#3283A6;strokeColor=none;" vertex="1" parent="1"><mxGeometry x="687.9" y="624" width="240.6" height="12" as="geometry"/></mxCell>
+        <mxCell id="point-7" value="" style="ellipse;html=1;fillColor=#3283A6;strokeColor=#FFFFFF;strokeWidth=3;" vertex="1" parent="1"><mxGeometry x="800.2" y="617" width="26" height="26" as="geometry"/></mxCell>
+        <mxCell id="value-7" value="12.94 (8.93–16.95)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="942" y="611" width="230" height="38" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

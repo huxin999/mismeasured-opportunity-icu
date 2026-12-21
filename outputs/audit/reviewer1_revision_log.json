@@ -1,0 +1,256 @@
+{
+  "source": "D:\\1219ICU\\manuscript\\CLINIC_RULES_V3\\CLINIC_Manuscript_V3_Humanized_F4Updated.docx",
+  "output": "D:\\1219ICU\\manuscript\\CLINIC_RULES_V3\\CLINIC_Manuscript_V3_Humanized_Reviewer1_Revised.docx",
+  "changes": [
+    {
+      "location": "Abstract, Methods",
+      "old": "A 51.21% documentation gate selected the record-complete cohort.",
+      "new": "Full-cohort documentation was 51.21%, triggering the record-complete restriction.",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Abstract, Results",
+      "old": "Among 3,699 candidate days",
+      "new": "Of 3,699 candidate days",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Introduction, paragraph 1",
+      "old": "Guidelines and systematic reviews describe heterogeneous evidence and incomplete dose reporting ",
+      "new": "Clinical practice guidelines synthesize evidence and recommendations for mobility and related ICU care ",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Introduction, paragraph 1",
+      "old": "Safety criteria and implementation studies support structured mobilization within defined limits ",
+      "new": "Systematic reviews support mobilization and rehabilitation while emphasizing safety and heterogeneous evidence ",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Introduction, paragraph 3",
+      "old": "Structured mobility programs show that ward-based practice can be standardized ",
+      "new": "Expert consensus recommendations define safety criteria for active mobilization of mechanically ventilated adults ",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Methods, reporting",
+      "old": "Reporting followed Strengthening the Reporting of Observational Studies in Epidemiology (STROBE), REporting of studies Conducted using Observational Routinely-collected health Data for PharmacoEpidemiology (RECORD-PE), and target-trial recommendations ",
+      "new": "Reporting followed Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement principles ",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Methods, reporting",
+      "old": ". The data extensions followed RECORD and RECORD-PE principles ",
+      "new": ". Data-extension reporting followed the REporting of studies Conducted using Observational Routinely-collected health Data (RECORD) statement and its pharmacoepidemiology extension (RECORD-PE) ",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Methods, exclusions",
+      "old": "ECMO cannulation represented extracorporeal membrane oxygenation exposure.",
+      "new": "Extracorporeal membrane oxygenation (ECMO) cannulation represented exposure.",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Methods, record completeness",
+      "old": "required a 229321 Johns Hopkins Highest Level of Mobility record on at least 40% of candidate ICU days",
+      "new": "required a Johns Hopkins Highest Level of Mobility (JH-HLM) record with code 229321 on at least 40% of candidate ICU days",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Methods, record completeness",
+      "old": "independent mobility fields and PT/OT orders",
+      "new": "independent mobility fields and physical therapy/occupational therapy (PT/OT) orders",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Methods, TEAM 8-hour construct",
+      "old": "heart rate ≤150, lactate ≤4 mmol/L and norepinephrine equivalent ≤0.2 mcg/kg/min.",
+      "new": "heart rate ≤150 beats/min, lactate ≤4 mmol/L and norepinephrine equivalent ≤0.2 mcg/kg/min.",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Methods, TEAM 8-hour construct",
+      "old": "They also required FiO2 ≤0.60, PEEP ≤16 cmH2O, respiratory rate ≤45 and SpO2 ≥90.",
+      "new": "They also required fraction of inspired oxygen (FiO2) ≤0.60, positive end-expiratory pressure (PEEP) ≤16 cmH2O, respiratory rate ≤45 breaths/min and peripheral oxygen saturation (SpO2) ≥90%.",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Methods, outcome",
+      "old": "from ICU entry through day 90.",
+      "new": "from ICU entry through day 90 (DAOOH90).",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Methods, nursing envelope",
+      "old": "unknown alive days after SNF, rehabilitation, or long-term care discharge",
+      "new": "unknown alive days after skilled nursing facility (SNF), rehabilitation, or long-term care discharge",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Methods, post hoc analyses",
+      "old": "We built ICU-day measures from hourly bins for RASS, GCS, MAP, lactate,",
+      "new": "We built ICU-day measures from hourly bins for the Richmond Agitation-Sedation Scale (RASS), Glasgow Coma Scale (GCS), mean arterial pressure (MAP), lactate,",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Methods, statistical analysis",
+      "old": "Target-trial and sustained-strategy methods guided clone construction ",
+      "new": "Target-trial design and specification principles guided clone construction ",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Methods citation 24-25",
+      "old": "24",
+      "new": "24–25",
+      "category": "citation-range"
+    },
+    {
+      "location": "Methods citation 24-25",
+      "old": "25",
+      "new": "",
+      "category": "citation-range"
+    },
+    {
+      "location": "Methods citation 26-27",
+      "old": "26",
+      "new": "26–27",
+      "category": "citation-range"
+    },
+    {
+      "location": "Methods citation 26-27",
+      "old": "27",
+      "new": "",
+      "category": "citation-range"
+    },
+    {
+      "location": "Methods citation 30-31",
+      "old": "30",
+      "new": "30–31",
+      "category": "citation-range"
+    },
+    {
+      "location": "Methods citation 30-31",
+      "old": "31",
+      "new": "",
+      "category": "citation-range"
+    },
+    {
+      "location": "Results, cohort",
+      "old": "The main cohort included 2,706 stays",
+      "new": "Figure 1 summarizes the analysis sequence. The main cohort included 2,706 stays",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Results, structured validation",
+      "old": "These patterns support state discrimination while exposing cross-field documentation discordance.",
+      "new": "These patterns support state discrimination while exposing cross-field documentation discordance (Table 4).",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Results, structured validation",
+      "old": "standing/walking RN goal",
+      "new": "standing/walking registered nurse (RN) goal",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Results, primary estimate",
+      "old": "The comparison was every-candidate-day documentation versus natural practice.",
+      "new": "The comparison was every-candidate-day documentation versus natural practice (Table 2).",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Results, balance",
+      "old": "Maximum absolute weighted covariate imbalance was SMD 0.12.",
+      "new": "Maximum absolute weighted covariate imbalance was standardized mean difference (SMD) 0.12.",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Results, exposure-definition sensitivities",
+      "old": "(Table 3; Figures 4A and 4B).",
+      "new": "(Table 3).",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Discussion, exposure definition",
+      "old": "The G1 gate selected the record-complete half of TEAM-candidate stays at 51.21%. This selection limits transportability.",
+      "new": "The full-cohort G1 proportion was 51.21%, triggering restriction to the 2,706-stay record-complete cohort (50.46% of TEAM-candidate stays). This restriction limits transportability.",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Discussion citation 1-2",
+      "old": "2",
+      "new": "1–2",
+      "category": "citation-range"
+    },
+    {
+      "location": "Discussion citation 1-2",
+      "old": "1",
+      "new": "",
+      "category": "citation-range"
+    },
+    {
+      "location": "Limitations, confounding",
+      "old": "First-day SOFA assigned cardiovascular score 3",
+      "new": "First-day Sequential Organ Failure Assessment (SOFA) assigned cardiovascular score 3",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Table 2, row 6",
+      "old": "CCW weighted linear strategy difference",
+      "new": "Clone-censor-weight weighted linear strategy difference",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Table 2, row 4",
+      "old": "D06 trigger met",
+      "new": "Dual-outcome trigger met",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Table 2, row 5",
+      "old": "D06 trigger met",
+      "new": "Dual-outcome trigger met",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Table 3, row 6",
+      "old": "Missed turning-days negative control",
+      "new": "Missed turning-days documentation diagnostic",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Table 3, row 7",
+      "old": "Missed oral-care negative control",
+      "new": "Missed oral-care documentation diagnostic",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Reference 2",
+      "old": "2026;:aaoag326.",
+      "new": "2026:aaoag326.",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Reference 31",
+      "old": "Li F, Thomas LE, Li F.",
+      "new": "Li F, Thomas LE.",
+      "category": "text-or-citation"
+    },
+    {
+      "location": "Reference 38",
+      "old": "2018;3(3):CD010754.",
+      "new": "2018;12(12):CD010754.",
+      "category": "text-or-citation"
+    }
+  ],
+  "media_sha256_preserved": {
+    "word/media/image2.png": "f96e5765600f09285581252d073b34fe008113ab199aa5cea6fa333726a53305",
+    "word/media/image1.png": "4cc204686535f4957e4bb0bd514187bad07e09aacce17f5a255a69259f551657",
+    "word/media/image8.png": "49174dea2ff942c148efc641584fd65f653ab974bdabaa6521bb38ee41a260b4",
+    "word/media/image7.png": "b41d106effb685e290f19af3baa921007686bbc5434eec22a6ddddf1186a9f5d",
+    "word/media/image6.png": "ab76e838a91d196b8cc61511c47a95860dbfac7b4a91c82dee1d25206931e7d0",
+    "word/media/image5.png": "92134d1c4449f7767c52aa8c25a95e596c76f7059460b78755d77e1d250935ad",
+    "word/media/image4.png": "2ef551e0d5b839a6c96045535a57dffb5b957099293d60406f0461c90770d55e",
+    "word/media/image3.png": "1305a5f313bab3aa3157d75691060e4576404ce8c667a95d38d392dc67563313"
+  }
+}

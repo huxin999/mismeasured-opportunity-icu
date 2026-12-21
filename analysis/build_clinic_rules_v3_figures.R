@@ -197,14 +197,15 @@ draw_cohort <- function() {
   }
   title("A  Cohort funnel", adj = 0, col.main = ink)
 
-  par(mar = c(3.8, 4.2, 3.0, 1.0))
+  par(mar = c(7.2, 4.2, 3.0, 1.0))
   base_par()
   plot(
     NA, xlim = c(1, 7), ylim = c(0, 100),
-    xlab = "ICU DAY", ylab = "Composition (%)",
+    xlab = "", ylab = "Composition (%)",
     xaxt = "n", bty = "l", main = "B  Four-state opportunity trajectory"
   )
   axis(1, at = 1:7)
+  mtext("ICU DAY", side = 1, line = 2.5)
   cum <- rep(0, 7)
   area_fills <- c(pal$sand, pal$gold, pal$rose, pal$green)
   for (j in 1:4) {
@@ -216,9 +217,12 @@ draw_cohort <- function() {
     )
   }
   legend(
-    "bottomleft",
+    "bottom",
+    inset = c(0, -0.40),
     legend = c("S0 ineligible", "S1 bed-level", "S2 no record", "S3 out-of-bed"),
-    fill = area_fills, border = NA, bty = "n", cex = 0.78, text.col = ink
+    fill = area_fills, border = NA, bty = "n", cex = 1.15,
+    text.col = ink, ncol = 2, xpd = TRUE,
+    x.intersp = 0.8, y.intersp = 0.95
   )
   mtext("Cohort assembly and daily candidate-state composition", outer = TRUE, col = ink, font = 2)
   layout(1)
@@ -269,17 +273,23 @@ export_plot("figure3_heatmap_and_mro_distribution", 11.5, 5.0, draw_opportunity)
 
 # Figure 4: full uncertainty, support and structured validation
 draw_definition_support_validation <- function() {
-  layout(matrix(c(1, 2, 3), nrow = 1), widths = c(1.12, 1, 1.05))
+  layout(
+    matrix(c(1, 2, 3, 3), nrow = 2, byrow = TRUE),
+    heights = c(1.08, 0.92)
+  )
+  par(oma = c(0.8, 0.5, 0.8, 0.5))
   base_par()
 
-  par(mar = c(4.7, 8.7, 3.2, 1.1))
+  # A: estimates and uncertainty; values occupy a dedicated right column.
+  par(mar = c(5.2, 8.0, 3.4, 6.6))
+  base_par()
   definition <- data.frame(
     label = c(
-      "Strict, full bootstrap",
-      "Two-part, full bootstrap",
-      "Care-documentation adj.",
-      "Origin ICU-day adj.",
-      "One-day grace"
+      "Strict,\nfull bootstrap",
+      "Two-part,\nfull bootstrap",
+      "Care-\ndocumentation\nadjusted",
+      "Origin ICU-day\nadjusted",
+      "One-day\ngrace"
     ),
     est = c(13.05, 13.50, 7.38, 13.53, 2.01),
     lo = c(8.25, 8.66, 3.65, 9.86, 0.64),
@@ -288,40 +298,50 @@ draw_definition_support_validation <- function() {
   )
   y <- rev(seq_len(nrow(definition)))
   plot(
-    NA, xlim = c(0, 20), ylim = c(0.5, 5.8), yaxt = "n", bty = "l",
+    NA, xlim = c(0, 20), ylim = c(0.55, 5.85), yaxt = "n", bty = "l",
     xlab = "Difference in acute-system-free days",
     ylab = "", main = "A  Estimates and uncertainty"
   )
-  axis(2, at = y, labels = definition$label, tick = FALSE, las = 1, cex.axis = 0.82)
-  segments(definition$lo, y, definition$hi, y, col = definition$fill, lwd = 3.2)
+  axis(
+    2, at = y, labels = definition$label, tick = FALSE, las = 1,
+    cex.axis = 1.02, line = 1.2
+  )
+  segments(
+    definition$lo, y, definition$hi, y,
+    col = definition$fill, lwd = 5.0, lend = "round"
+  )
   points(
     definition$est, y, pch = 21, bg = definition$fill,
-    col = white, cex = 1.4, lwd = 1.2
+    col = ink, cex = 1.65, lwd = 1.4
   )
+  par(xpd = NA)
   text(
-    definition$hi + 0.35, y,
+    21.0, y,
     labels = sprintf(
       "%.2f (%.2f-%.2f)",
       definition$est, definition$lo, definition$hi
     ),
-    cex = 0.68, col = ink
+    adj = 0, cex = 0.95, col = ink
   )
-  abline(v = 0, lty = 2, col = ink)
+  par(xpd = FALSE)
+  abline(v = 0, lty = 2, lwd = 1.2, col = ink)
   legend(
-    "bottomright",
+    "topright",
     legend = c("Full two-stage bootstrap", "Other 95% interval"),
-    pch = 21, pt.bg = c(pal$red, pal$slate),
-    col = white, bty = "n", cex = 0.68, text.col = ink, pt.cex = 1.0
+    pch = 21, pt.bg = c(pal$red, pal$slate), col = ink,
+    bty = "n", cex = 0.88, text.col = ink, pt.cex = 1.05,
+    y.intersp = 1.1
   )
 
-  par(mar = c(4.7, 4.7, 3.2, 1.2))
+  # B: estimate versus effective support.
+  par(mar = c(5.2, 4.9, 3.4, 1.2))
+  base_par()
   support <- data.frame(
     label = c("Strict", "Sedation", "Sedation+doc", "Care adj.", "Grace", "Selection"),
     ess = c(157.8, 140.5, 139.3, 157.8, 1044.8, 68.0),
     est = c(13.05, 13.18, 13.02, 7.38, 2.01, 13.57),
     fill = c(pal$red, pal$green, pal$teal, pal$gold, pal$rose, pal$cyan)
   )
-  bubble_border <- c(white, white, white, ink, white, ink)
   plot(
     NA, xlim = c(50, 1400), ylim = c(0, 19), log = "x", bty = "l",
     xlab = "Effective Strategy-A sample size (log scale)",
@@ -329,24 +349,32 @@ draw_definition_support_validation <- function() {
     main = "B  Estimate versus effective support"
   )
   points(
-    support$ess, support$est, pch = 21,
-    bg = support$fill, col = bubble_border,
-    cex = sqrt(support$ess) / 12, lwd = 1.2
+    support$ess, support$est, pch = 21, bg = support$fill,
+    col = ink, cex = sqrt(support$ess) / 10.8, lwd = 1.6
   )
-  label_x <- c(62, 145, 145, 220, 650, 78)
-  label_y <- c(14.8, 16.2, 10.4, 7.5, 2.8, 11.4)
-  text(label_x, label_y, labels = support$label, col = ink, cex = 0.68)
-  segments(label_x, label_y, support$ess, support$est, col = ink, lwd = 0.8)
-  abline(h = 0, lty = 2, col = ink)
+  label_x <- c(58, 125, 265, 280, 590, 57)
+  label_y <- c(14.6, 16.4, 10.4, 7.45, 3.0, 11.35)
+  text(
+    label_x, label_y, labels = support$label,
+    col = ink, cex = 0.94, adj = 0
+  )
+  segments(
+    label_x, label_y, support$ess, support$est,
+    col = ink, lwd = 1.0
+  )
+  abline(h = 0, lty = 2, lwd = 1.2, col = ink)
   legend(
     "topright",
     legend = c("68", "158", "1045"),
-    pch = 21, pt.bg = pal$blue, col = white,
-    pt.cex = sqrt(c(68, 158, 1045)) / 12,
-    title = "Effective n", bty = "n", cex = 0.66, text.col = ink
+    pch = 21, pt.bg = pal$blue, col = ink,
+    pt.cex = sqrt(c(68, 158, 1045)) / 10.8,
+    title = "Effective n", bty = "n", cex = 0.90, text.col = ink,
+    y.intersp = 1.15
   )
 
-  par(mar = c(4.7, 9.2, 3.2, 1.2))
+  # C: full structured validation across the full row.
+  par(mar = c(4.9, 10.2, 3.4, 2.0))
+  base_par()
   validation <- data.frame(
     label = c("Direct structured marker", "Broader mobility/function", "Order history or above"),
     s1 = c(13.8, 19.9, 43.7),
@@ -359,22 +387,45 @@ draw_definition_support_validation <- function() {
     xlab = "Candidate days with marker (%)",
     ylab = "", main = "C  Full structured validation"
   )
-  axis(2, at = yv, labels = validation$label, tick = FALSE, las = 1, cex.axis = 0.80)
-  segments(validation$s1, yv, validation$s3, yv, col = pal$sand, lwd = 4.2)
-  points(validation$s1, yv, pch = 21, bg = pal$blue, col = white, cex = 1.5)
-  points(validation$s3, yv, pch = 21, bg = pal$green, col = white, cex = 1.5)
-  text(validation$s1, yv - 0.25, labels = paste0(validation$s1, "%"), cex = 0.67, col = ink)
-  text(validation$s3, yv + 0.25, labels = paste0(validation$s3, "%"), cex = 0.67, col = ink)
-  text(51, yv, labels = validation$rr, cex = 0.70, col = ink)
+  axis(
+    2, at = yv, labels = validation$label, tick = FALSE, las = 1,
+    cex.axis = 1.02
+  )
+  segments(
+    validation$s1, yv, validation$s3, yv,
+    col = pal$sand, lwd = 9.0, lend = "round"
+  )
+  points(
+    validation$s1, yv, pch = 21, bg = pal$blue,
+    col = ink, cex = 1.8, lwd = 1.5
+  )
+  points(
+    validation$s3, yv, pch = 21, bg = pal$green,
+    col = ink, cex = 1.8, lwd = 1.5
+  )
+  text(
+    validation$s1, yv - 0.28, labels = paste0(validation$s1, "%"),
+    cex = 1.02, col = ink
+  )
+  text(
+    validation$s3, yv + 0.28, labels = paste0(validation$s3, "%"),
+    cex = 1.02, col = ink
+  )
+  mid <- (validation$s1 + validation$s3) / 2
+  text(
+    mid, yv, labels = validation$rr,
+    cex = 1.03, font = 2, col = ink
+  )
   legend(
-    "bottomright",
+    "topright",
     legend = c("S1", "S3"), pch = 21,
-    pt.bg = c(pal$blue, pal$green), col = white,
-    bty = "n", cex = 0.72, text.col = ink
+    pt.bg = c(pal$blue, pal$green), col = ink,
+    bty = "n", cex = 1.00, text.col = ink, horiz = TRUE,
+    pt.cex = 1.25
   )
   layout(1)
 }
-export_plot("figure4_lollipop_and_bubbles", 14.0, 5.6, draw_definition_support_validation)
+export_plot("figure4_lollipop_and_bubbles", 11.0, 8.3, draw_definition_support_validation)
 
 # Figure 5: robustness dumbbell plot
 rob <- data.frame(

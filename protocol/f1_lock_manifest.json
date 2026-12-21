@@ -1,0 +1,18 @@
+{
+  "status": "locked",
+  "locked_on": "2026-12-21",
+  "locked_by_user_request": true,
+  "document": "CLINIC_Manuscript_V3_Humanized.docx",
+  "document_sha256": "abf99fb8b64a69a391bcc6b038b10e8b065d52e64db092027c2f04f12ce83c55",
+  "figure": "Figure 1",
+  "word_media_member": "word/media/image3.png",
+  "word_relationship_target": "media/image3.png",
+  "image_sha256": "1305a5f313bab3aa3157d75691060e4576404ce8c667a95d38d392dc67563313",
+  "image_bytes": 725776,
+  "pixel_width": 3906,
+  "pixel_height": 1779,
+  "display_width_inches": 6.4694,
+  "display_height_inches": 2.9465,
+  "display_aspect_ratio": 2.195616,
+  "rule": "Never replace, regenerate, overwrite, or relink Figure 1 in CLINIC_Manuscript_V3_Humanized.docx unless the user explicitly requests a change."
+}

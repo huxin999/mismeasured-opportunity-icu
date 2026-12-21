@@ -2,7 +2,7 @@
 
 This repository contains the analysis code, R figure-generation scripts, aggregate outputs, locked analysis rules, and reviewer audits for:
 
-**Mismeasured Opportunity: How Exposure Definition Shapes Estimates of Documented ICU Rehabilitation and Days Outside Acute Care**
+**Mismeasured Opportunity: How Exposure Definition Shapes Estimates of Documented ICU Rehabilitation and Days Outside Observed Acute Care**
 
 ## Study summary
 
@@ -14,16 +14,17 @@ Full-cohort structured validation of all 3,699 candidate days evaluated predefin
 
 ## Repository contents
 
-- `analysis/`: Python analysis, sensitivity, correction, and audit scripts.
-- `analysis/*.R` and `analysis/build_clinic_v3_figures.R`: base-R figure generation.
+- `analysis/`: Python analysis, sensitivity, figure-synchronization, reviewer-revision, and audit scripts.
+- `analysis/build_clinic_rules_v3_figures.R`: current base-R generation script for all six manuscript figures.
 - `analysis/full_two_stage_bootstrap_v4.py`: 1,000-replicate bootstrap that refits the adherence model, regenerates clone weights and truncation limits, and refits the outcome models.
 - `analysis/validate_candidate_opportunity_full_cohort.py`: local full-cohort structured chart-validation pipeline; patient-level extracts remain excluded from Git.
-- `analysis/build_clinic_rules_v3_figures.R`: R 4.6.2 base-graphics script for all six V3 figures.
+- `analysis/reviewer1_revise_clinic_v3_humanized.py`, `analysis/reviewer2_revise_clinic_v3_humanized.py`, and `analysis/reviewer3_revise_clinic_v3_humanized.py`: deterministic text-only revision scripts for the three internal reviewer passes.
+- `analysis/sync_clinic_v3_github_hyperlinks.py`: inserts the public repository URL as clickable external hyperlinks in the Data availability and Code availability statements.
 - `analysis/combine_full_two_stage_bootstrap_v4.py`: deterministic combination of the four bootstrap partitions.
-- `protocol/`: locked analysis rule JSON.
+- `protocol/`: locked analysis rule JSON and the Figure 1 lock manifest.
 - `outputs/analysis/`: aggregate CSV/JSON results only.
 - `outputs/tables/`: manuscript table source data.
-- `outputs/audit/`: aggregate source-data and measurement audits.
+- `outputs/audit/`: aggregate source-data, measurement, DOI, and reviewer-revision audits.
 - `outputs/integrity/`: deterministic manuscript integrity audit.
 - `literature/`: bibliographic and claim-verification registers.
 - `manuscript/CLINIC_V3/`: palette and R diagnostics.
@@ -55,7 +56,7 @@ python -m venv .venv
 The manuscript figures were rendered with R 4.6.2 using base graphics only. No optional R packages are required.
 
 ```powershell
-& 'C:\Program Files\R\R-4.6.2\bin\Rscript.exe' analysis\build_clinic_v3_figures.R
+& 'C:\Program Files\R\R-4.6.2\bin\Rscript.exe' analysis\build_clinic_rules_v3_figures.R
 ```
 
 Targeted scripts rebuild only selected panels:
@@ -82,7 +83,19 @@ The exact aggregate outputs used for the manuscript are included. Reproduction o
 
 ## Interpretation boundary
 
-The largest and most consistent finding is the bed-level documentation gap within algorithm-defined candidate windows. The strict every-candidate-day strategy estimate is policy-specific and has limited support. The grace-strategy and care-documentation-adjusted analyses produce smaller estimates and should not be interpreted as equivalent treatment effects. Documentation cannot establish delivered care. DAOOH90 represents days outside the observed acute hospital system, not days at home. The study does not support a general claim that typical rehabilitation practice independently adds 13 acute-system-free days.
+The largest and most consistent finding is a gap in documented out-of-bed activity within algorithm-defined candidate windows: bed-level documentation predominates, while recorded out-of-bed activity is uncommon. The strict every-candidate-day strategy estimate is policy-specific and has limited support. The grace-strategy and care-documentation-adjusted analyses produce smaller estimates and should not be interpreted as equivalent treatment effects. Documentation cannot establish delivered care. DAOOH90 represents days outside the observed acute hospital system, not days at home. The study does not support a general claim that typical rehabilitation practice independently adds 13 acute-system-free days.
+
+The structured validation strongly supports S1–S3 discrimination but also shows direct discordant out-of-bed evidence on 13.8% of S1 days and a corresponding MRO sensitivity range of 77.7%–90.2%. The MIMIC-IV note module was unavailable in the local installation, so free-text PT/OT session notes and actual therapy attendance could not be adjudicated.
+
+## Public repository
+
+The public code and aggregate-results repository is:
+
+https://github.com/huxin999/mismeasured-opportunity-icu
+
+The Word and PDF manuscripts are not stored in the repository. The latest
+submission manuscript contains clickable links to this public repository in
+both the Data availability and Code availability statements.
 
 The structured validation strongly supports S1–S3 discrimination but also shows direct discordant out-of-bed evidence on 13.8% of S1 days and a corresponding MRO sensitivity range of 77.7%–90.2%. The MIMIC-IV note module was unavailable in the local installation, so free-text PT/OT session notes and actual therapy attendance could not be adjudicated.
 

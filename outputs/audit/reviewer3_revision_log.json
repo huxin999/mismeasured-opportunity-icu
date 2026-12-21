@@ -1,0 +1,58 @@
+{
+  "source": "D:\\1219ICU\\manuscript\\CLINIC_RULES_V3\\CLINIC_Manuscript_V3_Humanized_Reviewer2_Revised.docx",
+  "output": "D:\\1219ICU\\manuscript\\CLINIC_RULES_V3\\CLINIC_Manuscript_V3_Humanized_Reviewer3_Revised.docx",
+  "changes": [
+    {
+      "location": "Title",
+      "old": "Mismeasured Opportunity: How Exposure Definition Shapes Estimates of Documented ICU Rehabilitation and Days Outside Acute Care",
+      "new": "Mismeasured Opportunity: How Exposure Definition Shapes Estimates of Documented ICU Rehabilitation and Days Outside Observed Acute Care",
+      "category": "interpretation-and-framing"
+    },
+    {
+      "location": "Abstract, Conclusions",
+      "old": "Bed-level documentation was common within algorithm-defined candidate windows.",
+      "new": "Bed-level documentation predominated; documented out-of-bed activity was uncommon.",
+      "category": "interpretation-and-framing"
+    },
+    {
+      "location": "Introduction, hypotheses",
+      "old": "We hypothesized a measurable documentation gap.",
+      "new": "We hypothesized a measurable gap in documented out-of-bed activity.",
+      "category": "interpretation-and-framing"
+    },
+    {
+      "location": "Discussion, principal findings",
+      "old": "Direction was generally consistent across definitions.",
+      "new": "Policy-definition contrasts generally remained positive.",
+      "category": "interpretation-and-framing"
+    },
+    {
+      "location": "Discussion, exposure interpretation",
+      "old": "The exposure combined documentation and care processes.",
+      "new": "The measured exposure combined activity documentation with care processes.",
+      "category": "interpretation-and-framing"
+    },
+    {
+      "location": "Discussion, calibrated interpretation",
+      "old": "The consistent finding was a large documented opportunity gap.",
+      "new": "The consistent finding was a large gap in documented out-of-bed activity.",
+      "category": "interpretation-and-framing"
+    },
+    {
+      "location": "Conclusions",
+      "old": "Most documented algorithm-defined candidate days had bed-level records. The stable finding was a large documentation gap.",
+      "new": "Most documented algorithm-defined candidate days had bed-level records, leaving a large gap in documented out-of-bed activity.",
+      "category": "interpretation-and-framing"
+    }
+  ],
+  "media_sha256_preserved": {
+    "word/media/image2.png": "f96e5765600f09285581252d073b34fe008113ab199aa5cea6fa333726a53305",
+    "word/media/image1.png": "4cc204686535f4957e4bb0bd514187bad07e09aacce17f5a255a69259f551657",
+    "word/media/image8.png": "49174dea2ff942c148efc641584fd65f653ab974bdabaa6521bb38ee41a260b4",
+    "word/media/image7.png": "b41d106effb685e290f19af3baa921007686bbc5434eec22a6ddddf1186a9f5d",
+    "word/media/image6.png": "ab76e838a91d196b8cc61511c47a95860dbfac7b4a91c82dee1d25206931e7d0",
+    "word/media/image5.png": "92134d1c4449f7767c52aa8c25a95e596c76f7059460b78755d77e1d250935ad",
+    "word/media/image4.png": "2ef551e0d5b839a6c96045535a57dffb5b957099293d60406f0461c90770d55e",
+    "word/media/image3.png": "1305a5f313bab3aa3157d75691060e4576404ce8c667a95d38d392dc67563313"
+  }
+}
