@@ -17,7 +17,7 @@
           <mxGeometry x="920" y="0" width="380" height="130" as="geometry"/>
         </mxCell>
 
-        <mxCell id="node-d" value="&lt;b&gt;04  90-day outcomes&lt;/b&gt;&lt;br&gt;&lt;br&gt;Acute-system-free days&lt;br&gt;Index-only comparison&lt;br&gt;25.49-day nursing envelope" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#E29099;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontFamily=Helvetica;fontSize=15;" vertex="1" parent="1">
+        <mxCell id="node-d" value="&lt;b&gt;04  90-day outcomes&lt;/b&gt;&lt;br&gt;&lt;br&gt;Acute-system-free days&lt;br&gt;Index-discharge-only outcome&lt;br&gt;25.49-day nursing envelope" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#E29099;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontFamily=Helvetica;fontSize=15;" vertex="1" parent="1">
           <mxGeometry x="0" y="210" width="380" height="130" as="geometry"/>
         </mxCell>
 
@@ -29,7 +29,7 @@
           <mxGeometry x="920" y="210" width="380" height="130" as="geometry"/>
         </mxCell>
 
-        <mxCell id="node-g" value="&lt;b&gt;Calibrated interpretation&lt;/b&gt;&lt;br&gt;&lt;br&gt;Stable finding: bed-level documentation gap within algorithm-defined windows&lt;br&gt;Strict association: 13.05 days (8.25-16.50), limited support&lt;br&gt;One-day grace: 2.01 days; documentation is not delivered care" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#524079;strokeColor=#000000;strokeWidth=2;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=16;" vertex="1" parent="1">
+        <mxCell id="node-g" value="&lt;b&gt;Calibrated interpretation&lt;/b&gt;&lt;br&gt;&lt;br&gt;Stable finding: large gap in documented out-of-bed activity&lt;br&gt;Strict association: 13.05 days (8.25-16.50), limited support&lt;br&gt;One-day grace: 2.01 days; documentation is not delivered care" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#524079;strokeColor=#000000;strokeWidth=2;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="140" y="460" width="1020" height="130" as="geometry"/>
         </mxCell>
 

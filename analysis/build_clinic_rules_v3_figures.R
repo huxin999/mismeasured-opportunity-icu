@@ -52,30 +52,41 @@ base_par <- function() {
 
 # Figure 1: technical roadmap
 draw_roadmap <- function() {
-  par(mar = c(0.5, 0.5, 0.5, 0.5), family = "sans")
+  par(mar = c(0.08, 0.08, 0.08, 0.08), family = "sans")
   plot.new()
-  plot.window(xlim = c(0, 1), ylim = c(0, 1))
+  plot.window(xlim = c(0, 1), ylim = c(0, 1), xaxs = "i", yaxs = "i")
 
-  box_set <- function(x, y, w, h, title, body, fill, text_col = ink,
-                      title_cex = 1.0, body_cex = 0.80) {
-    rect(x, y, x + w, y + h, col = fill, border = ink, lwd = 1.5)
-    text(x + w / 2, y + h * 0.68, title, col = text_col,
+  rounded_rect <- function(x0, y0, x1, y1, rx = 0.016, ry = 0.028,
+                           fill, border = ink, lwd = 1.5) {
+    angles <- seq(0, pi / 2, length.out = 9)
+    xs <- c(
+      (x1 - rx) + rx * cos(angles),
+      (x0 + rx) - rx * sin(angles),
+      (x0 + rx) - rx * cos(angles),
+      (x1 - rx) + rx * sin(angles)
+    )
+    ys <- c(
+      (y1 - ry) + ry * sin(angles),
+      (y1 - ry) + ry * cos(angles),
+      (y0 + ry) - ry * sin(angles),
+      (y0 + ry) - ry * cos(angles)
+    )
+    polygon(xs, ys, col = fill, border = border, lwd = lwd)
+  }
+  box_set <- function(x, y0, w, h, title, body, fill, text_col = ink,
+                      title_cex = 1.06, body_cex = 0.80) {
+    rounded_rect(x, y0, x + w, y0 + h, fill = fill)
+    text(x + w / 2, y0 + h * 0.78, title, col = text_col,
          cex = title_cex, font = 2)
-    text(x + w / 2, y + h * 0.34, body, col = text_col, cex = body_cex)
+    text(x + w / 2, y0 + h * 0.38, body, col = text_col, cex = body_cex)
   }
   arrow_set <- function(x0, y0, x1, y1) {
-    arrows(x0, y0, x1, y1, length = 0.075, lwd = 1.7, col = ink)
+    arrows(x0, y0, x1, y1, length = 0.075, lwd = 1.6, col = ink)
   }
 
-  text(
-    0.5, 0.965,
-    "CLINIC V3 technical roadmap: validation, target-trial inference and interpretation",
-    col = ink, cex = 1.12, font = 2
-  )
-
   box_set(
-    0.025, 0.69, 0.295, 0.20,
-    "Data and cohort construction",
+    0.004, 0.790, 0.292, 0.206,
+    "01  Data and cohort construction",
     paste0(
       "MIMIC-IV v3.1\n",
       "31,119 -> 27,975 -> 5,363 candidate stays\n",
@@ -84,8 +95,8 @@ draw_roadmap <- function() {
     pal$blue, white
   )
   box_set(
-    0.3525, 0.69, 0.295, 0.20,
-    "Candidate-day documentation",
+    0.354, 0.790, 0.292, 0.206,
+    "02  Candidate-day documentation",
     paste0(
       "3,699 candidate days\n",
       "S0-S3; S2 kept separate\n",
@@ -94,8 +105,8 @@ draw_roadmap <- function() {
     pal$sage, ink
   )
   box_set(
-    0.68, 0.69, 0.295, 0.20,
-    "Full structured validation",
+    0.704, 0.790, 0.292, 0.206,
+    "03  Full structured validation",
     paste0(
       "All 3,699 days\n",
       "Direct marker: 13.8% vs 82.5%\n",
@@ -105,18 +116,18 @@ draw_roadmap <- function() {
   )
 
   box_set(
-    0.025, 0.39, 0.295, 0.19,
-    "90-day outcomes",
+    0.004, 0.438, 0.292, 0.206,
+    "04  90-day outcomes",
     paste0(
       "Acute-system-free days\n",
-      "Index-only comparison\n",
+      "Index-discharge-only outcome\n",
       "25.49-day nursing envelope"
     ),
     pal$pink, ink
   )
   box_set(
-    0.3525, 0.39, 0.295, 0.19,
-    "Uncertainty propagation",
+    0.354, 0.438, 0.292, 0.206,
+    "05  Uncertainty propagation",
     paste0(
       "1,000 full two-stage bootstraps\n",
       "Refit adherence, weights and models\n",
@@ -125,8 +136,8 @@ draw_roadmap <- function() {
     pal$lime, ink
   )
   box_set(
-    0.68, 0.39, 0.295, 0.19,
-    "Policy and sensitivity analyses",
+    0.704, 0.438, 0.292, 0.206,
+    "06  Policy and sensitivity analyses",
     paste0(
       "Strict versus one-day grace\n",
       "Care-documentation diagnostics\n",
@@ -136,26 +147,26 @@ draw_roadmap <- function() {
   )
 
   box_set(
-    0.14, 0.08, 0.72, 0.18,
+    0.110, 0.003, 0.780, 0.246,
     "Calibrated interpretation",
     paste0(
-      "Stable finding: bed-level documentation gap within algorithm-defined windows\n",
+      "Stable finding: large gap in documented out-of-bed activity\n",
       "Strict association: 13.05 days (8.25-16.50), limited support\n",
       "One-day grace: 2.01 days; documentation is not delivered care"
     ),
-    pal$violet, white, title_cex = 1.04, body_cex = 0.78
+    pal$violet, white, title_cex = 1.10, body_cex = 0.76
   )
 
-  arrow_set(0.320, 0.79, 0.3525, 0.79)
-  arrow_set(0.6475, 0.79, 0.68, 0.79)
-  arrow_set(0.1775, 0.69, 0.1775, 0.58)
-  arrow_set(0.50, 0.69, 0.50, 0.58)
-  arrow_set(0.8275, 0.69, 0.8275, 0.58)
-  arrow_set(0.320, 0.485, 0.3525, 0.485)
-  arrow_set(0.6475, 0.485, 0.68, 0.485)
-  arrow_set(0.50, 0.39, 0.50, 0.26)
+  arrow_set(0.296, 0.893, 0.354, 0.893)
+  arrow_set(0.646, 0.893, 0.704, 0.893)
+  arrow_set(0.150, 0.790, 0.150, 0.644)
+  arrow_set(0.500, 0.790, 0.500, 0.644)
+  arrow_set(0.850, 0.790, 0.850, 0.644)
+  arrow_set(0.296, 0.541, 0.354, 0.541)
+  arrow_set(0.646, 0.541, 0.704, 0.541)
+  arrow_set(0.500, 0.438, 0.500, 0.249)
 }
-export_plot("figure1_technical_roadmap", 13.0, 6.7, draw_roadmap)
+export_plot("figure1_technical_roadmap", 13.02, 5.93, draw_roadmap)
 
 # Figure 2: cohort funnel and stacked opportunity-state area
 daily <- data.frame(

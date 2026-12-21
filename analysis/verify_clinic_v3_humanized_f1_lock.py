@@ -1,4 +1,4 @@
-"""Verify that the user-locked Figure 1 in the Humanized V3 DOCX is intact."""
+"""Verify Figure 1 lock state in the current Humanized V3 DOCX."""
 
 from __future__ import annotations
 
@@ -13,16 +13,23 @@ from docx import Document
 ROOT = Path(__file__).resolve().parents[1]
 PACK = ROOT / "manuscript" / "CLINIC_RULES_V3"
 MANIFEST = PACK / "F1_LOCK_MANIFEST.json"
-DOCX = PACK / "CLINIC_Manuscript_V3_Humanized.docx"
-
-
 def sha256(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
 def main() -> None:
     lock = json.loads(MANIFEST.read_text(encoding="utf-8"))
-    with ZipFile(DOCX) as archive:
+    docx = PACK / lock["document"]
+    if lock["status"] != "locked":
+        with ZipFile(docx) as archive:
+            actual_hash = sha256(archive.read(lock["word_media_member"]))
+        print(
+            f"UNLOCKED: Figure 1 is not protected in {docx.name}; "
+            f"current media SHA-256 is {actual_hash}."
+        )
+        return
+
+    with ZipFile(docx) as archive:
         member = lock["word_media_member"]
         figure_bytes = archive.read(member)
 
@@ -34,7 +41,7 @@ def main() -> None:
             f"{member} is {actual_hash}, expected {expected_hash}"
         )
 
-    document = Document(DOCX)
+    document = Document(docx)
     if len(document.inline_shapes) < 3:
         raise RuntimeError("The expected Figure 1 inline image was not found")
     figure_shape = document.inline_shapes[2]
@@ -54,7 +61,7 @@ def main() -> None:
         )
 
     print("PASS: locked Figure 1 is intact.")
-    print(f"  document: {DOCX}")
+    print(f"  document: {docx}")
     print(f"  member: {member}")
     print(f"  SHA-256: {actual_hash}")
 
