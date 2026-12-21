@@ -10,14 +10,14 @@ The analysis uses MIMIC-IV v3.1 under its credentialed PhysioNet data-use agreem
 
 The final TEAM-candidate cohort contains 5,363 stays. The record-complete main subgroup contains 2,706 stays and 3,699 candidate days. The strict every-candidate-day documentation strategy yields a 13.05-day difference in observed acute-system-free days (full two-stage bootstrap 95% CI 8.25–16.50), but Strategy-A effective support is limited (n=157.8). A one-day grace strategy yields 2.01 days with substantially greater effective support.
 
-A structured chart-validation sample of 250 candidate days evaluated predefined independent mobility fields and hospital PT/OT orders. Same-day specific out-of-bed evidence was present on 37/180 S1 days (20.6%) and 54/67 S3 days (80.6%; RR 3.92, 95% CI 2.91–5.55). Composite support from those fields or a PT/OT order was present on 67/180 S1 days (37.2%) and 61/67 S3 days (91.0%; RR 2.45, 95% CI 2.02–3.07). This is structured chart validation, not free-text therapist-note adjudication.
+Full-cohort structured validation of all 3,699 candidate days evaluated predefined independent mobility fields and hospital PT/OT orders. Same-day direct out-of-bed evidence was present on 462/3,336 S1 days (13.8%) and 297/360 S3 days (82.5%; RR 5.96, 95% CI 5.40–6.59). Composite support from those fields, broader gait/function evidence, or a PT/OT order was present on 1,458/3,336 S1 days (43.7%) and 333/360 S3 days (92.5%; RR 2.12, 95% CI 2.01–2.23). Removing S1 days with discordant direct evidence reduced the observed MRO proportion from 90.2% to 77.7%. This is structured chart validation, not free-text therapist-note adjudication.
 
 ## Repository contents
 
 - `analysis/`: Python analysis, sensitivity, correction, and audit scripts.
 - `analysis/*.R` and `analysis/build_clinic_v3_figures.R`: base-R figure generation.
 - `analysis/full_two_stage_bootstrap_v4.py`: 1,000-replicate bootstrap that refits the adherence model, regenerates clone weights and truncation limits, and refits the outcome models.
-- `analysis/validate_candidate_opportunity_chart_review.py`: local structured chart-validation pipeline; patient-level extracts remain excluded from Git.
+- `analysis/validate_candidate_opportunity_full_cohort.py`: local full-cohort structured chart-validation pipeline; patient-level extracts remain excluded from Git.
 - `analysis/combine_full_two_stage_bootstrap_v4.py`: deterministic combination of the four bootstrap partitions.
 - `protocol/`: locked analysis rule JSON.
 - `outputs/analysis/`: aggregate CSV/JSON results only.
@@ -79,7 +79,7 @@ The exact aggregate outputs used for the manuscript are included. Reproduction o
 
 The largest and most consistent finding is the bed-level documentation gap within algorithm-defined candidate windows. The strict every-candidate-day strategy estimate is policy-specific and has limited support. The grace-strategy and care-documentation-adjusted analyses produce smaller estimates and should not be interpreted as equivalent treatment effects. Documentation cannot establish delivered care. DAOOH90 represents days outside the observed acute hospital system, not days at home. The study does not support a general claim that typical rehabilitation practice independently adds 13 acute-system-free days.
 
-The structured validation supports S1–S3 discrimination but also shows discordant mobility evidence on roughly one fifth of S1 days. The MIMIC-IV note module was unavailable in the local installation, so free-text PT/OT session notes and actual therapy attendance could not be adjudicated.
+The structured validation strongly supports S1–S3 discrimination but also shows direct discordant out-of-bed evidence on 13.8% of S1 days and a corresponding MRO sensitivity range of 77.7%–90.2%. The MIMIC-IV note module was unavailable in the local installation, so free-text PT/OT session notes and actual therapy attendance could not be adjudicated.
 
 ## Citation
 

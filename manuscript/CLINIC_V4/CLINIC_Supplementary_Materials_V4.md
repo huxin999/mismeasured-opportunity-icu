@@ -34,7 +34,7 @@ The continuous-outcome bias-factor contour describes combinations of unmeasured 
 
 ### Structured chart validation of candidate opportunity
 
-We sampled 250 candidate ICU days from the record-complete main cohort using a fixed seed: 180 S1, 67 S3, and all three S2 days. Validation used predefined independent structured fields: position (Sitting), RN daily mobility goal, ambulatory aid, gait/transferring ability, activity tolerance, and hospital PT/OT or activity orders. Same-day out-of-bed evidence required Sitting, an out-of-bed/transfer/standing/walking RN goal, an ambulatory aid, or non-bed-rest gait/transfer function. Composite chart support additionally allowed a PT/OT order on or before the day. Absence of support was interpreted as unconfirmed, not as proof that no clinical opportunity existed. The MIMIC-IV note module was not installed, so free-text PT/OT session notes and actual therapy attendance were not adjudicated.
+We evaluated all 3,699 candidate ICU days from the 2,706-stay record-complete main cohort: 3,336 S1, three S2, and 360 S3 days. Validation used predefined independent structured fields: position (Sitting), RN daily mobility goal, ambulatory aid, gait/transferring ability, activity tolerance, and hospital PT/OT or activity orders. Same-day out-of-bed evidence required Sitting, an out-of-bed/transfer/standing/walking RN goal, an ambulatory aid, or non-bed-rest gait/transfer function. Composite chart support additionally allowed a PT/OT order on or before the day. Absence of support was interpreted as unconfirmed, not as proof that no clinical opportunity existed. The MIMIC-IV note module was not installed, so free-text PT/OT session notes and actual therapy attendance were not adjudicated.
 
 ## Supplementary Table 1. Data fields, source tables, and analytic role
 
@@ -92,12 +92,12 @@ Note: The contour quantifies residual confounding under a binary unmeasured func
 
 ## Supplementary Table 5. Structured chart validation of candidate opportunity states
 
-| Measure | S1 (n = 180) | S3 (n = 67) | S3 vs S1 | Definition |
+| Measure | S1 (n = 3,336) | S3 (n = 360) | S3 vs S1 | Definition |
 |---|---|---|---|---|
-| Same-day specific out-of-bed evidence | 37/180 (20.6%; 15.0%–26.7%) | 54/67 (80.6%; 71.0%–89.6%) | RR 3.92 (2.91–5.55) | Sitting, out-of-bed/transfer/standing/walking goal, ambulatory aid, or non-bed-rest gait/transfer function |
-| Composite chart support | 67/180 (37.2%; 30.6%–44.4%) | 61/67 (91.0%; 83.6%–97.1%) | RR 2.45 (2.02–3.07) | Specific out-of-bed evidence or PT/OT order on or before the day |
-| PT/OT order on or before the day | 43/180 (23.9%) | 49/67 (73.1%) | Not calculated | Hospital POE Physical Therapy or Occupational Therapy order |
-| PT/OT order on the sampled day | 13/180 (7.2%) | 15/67 (22.4%) | Not calculated | POE order time within the ICU 24-hour bin |
-| Activity order on the sampled day | 71/180 (39.4%) | 20/67 (29.9%) | Not calculated | Generic Activity order; direction not encoded |
+| Same-day direct out-of-bed evidence | 462/3,336 (13.8%; 12.6%–15.1%) | 297/360 (82.5%; 78.3%–86.5%) | RR 5.96 (5.40–6.59) | Sitting, out-of-bed/transfer/standing/walking goal, or ambulatory aid |
+| Composite chart support | 1,458/3,336 (43.7%; 41.7%–45.6%) | 333/360 (92.5%; 89.6%–95.2%) | RR 2.12 (2.01–2.23) | Direct or broader gait/transfer evidence, or PT/OT order on or before the day |
+| PT/OT order on or before the day | 1,035/3,336 (31.0%) | 247/360 (68.6%) | Not calculated | Hospital POE Physical Therapy or Occupational Therapy order |
+| PT/OT order on the candidate day | 319/3,336 (9.6%) | 73/360 (20.3%) | Not calculated | POE order time within the ICU 24-hour bin |
+| MRO after removing discordant direct-evidence S1 days | 2,874/3,699 (77.7%) | Original MRO: 3,336/3,699 (90.2%) | Sensitivity bound | Discordant direct-evidence S1 days removed; absence of evidence not relabeled |
 
-Note: Proportions use cluster bootstrap 95% confidence intervals. Activity tolerance was recorded on all sampled days and was therefore excluded from composite support. The three S2 days yielded no precise estimate. Structured evidence does not establish that a therapy session was delivered; free-text PT/OT notes were unavailable.
+Note: Proportions use cluster bootstrap 95% confidence intervals. Activity-tolerance documentation was non-specific and was therefore excluded from composite support. The three S2 days yielded no precise estimate. Structured evidence does not establish that a therapy session was delivered; free-text PT/OT notes were unavailable.

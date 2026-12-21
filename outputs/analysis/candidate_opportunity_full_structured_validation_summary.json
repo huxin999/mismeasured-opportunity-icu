@@ -1,0 +1,193 @@
+{
+  "generated_at_utc": "2026-12-21T11:22:25.937954+00:00",
+  "validation_scope": "all main-analysis candidate days",
+  "candidate_days": 3699,
+  "candidate_stays": 2706,
+  "by_state": {
+    "S1": {
+      "n": 3336,
+      "direct_oob_evidence": {
+        "n": 462,
+        "proportion": 0.13848920863309352,
+        "cluster_bootstrap_95_ci": [
+          0.12613315028323818,
+          0.15124446276814255
+        ]
+      },
+      "specific_oob_evidence": {
+        "n": 664,
+        "proportion": 0.19904076738609114,
+        "cluster_bootstrap_95_ci": [
+          0.18499098783233017,
+          0.21303242246201495
+        ]
+      },
+      "composite_chart_support": {
+        "n": 1458,
+        "proportion": 0.4370503597122302,
+        "cluster_bootstrap_95_ci": [
+          0.417161417869059,
+          0.4561053523224673
+        ]
+      },
+      "pt_ot_on_or_before": {
+        "n": 1035,
+        "proportion": 0.3102517985611511,
+        "cluster_bootstrap_95_ci": [
+          0.29066252309563345,
+          0.33029299736543
+        ]
+      },
+      "pt_ot_same_day": {
+        "n": 319,
+        "proportion": 0.09562350119904077,
+        "cluster_bootstrap_95_ci": [
+          0.08531464227289669,
+          0.1057108588189665
+        ]
+      }
+    },
+    "S2": {
+      "n": 3,
+      "direct_oob_evidence": {
+        "n": 0,
+        "proportion": 0.0,
+        "cluster_bootstrap_95_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "specific_oob_evidence": {
+        "n": 0,
+        "proportion": 0.0,
+        "cluster_bootstrap_95_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "composite_chart_support": {
+        "n": 2,
+        "proportion": 0.6666666666666666,
+        "cluster_bootstrap_95_ci": [
+          0.0,
+          1.0
+        ]
+      },
+      "pt_ot_on_or_before": {
+        "n": 2,
+        "proportion": 0.6666666666666666,
+        "cluster_bootstrap_95_ci": [
+          0.0,
+          1.0
+        ]
+      },
+      "pt_ot_same_day": {
+        "n": 0,
+        "proportion": 0.0,
+        "cluster_bootstrap_95_ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "S3": {
+      "n": 360,
+      "direct_oob_evidence": {
+        "n": 297,
+        "proportion": 0.825,
+        "cluster_bootstrap_95_ci": [
+          0.7829611022682054,
+          0.86465020623107
+        ]
+      },
+      "specific_oob_evidence": {
+        "n": 302,
+        "proportion": 0.8388888888888889,
+        "cluster_bootstrap_95_ci": [
+          0.7983419610938298,
+          0.8774373259052924
+        ]
+      },
+      "composite_chart_support": {
+        "n": 333,
+        "proportion": 0.925,
+        "cluster_bootstrap_95_ci": [
+          0.895872754084365,
+          0.9518481426804453
+        ]
+      },
+      "pt_ot_on_or_before": {
+        "n": 247,
+        "proportion": 0.6861111111111111,
+        "cluster_bootstrap_95_ci": [
+          0.6350787814720792,
+          0.7361149267399267
+        ]
+      },
+      "pt_ot_same_day": {
+        "n": 73,
+        "proportion": 0.20277777777777778,
+        "cluster_bootstrap_95_ci": [
+          0.16292134831460675,
+          0.24581121330905273
+        ]
+      }
+    }
+  },
+  "S3_vs_S1": {
+    "direct_oob_evidence": {
+      "risk_s1": 0.13848920863309352,
+      "risk_s3": 0.825,
+      "risk_difference": 0.6865107913669064,
+      "risk_ratio": 5.957142857142856,
+      "risk_difference_95_ci": [
+        0.6434378575419355,
+        0.7267290141360672
+      ],
+      "risk_ratio_95_ci": [
+        5.395404539424116,
+        6.588151919365539
+      ]
+    },
+    "specific_oob_evidence": {
+      "risk_s1": 0.19904076738609114,
+      "risk_s3": 0.8388888888888889,
+      "risk_difference": 0.6398481215027978,
+      "risk_ratio": 4.214658634538153,
+      "risk_difference_95_ci": [
+        0.5981136879493663,
+        0.6800233120690173
+      ],
+      "risk_ratio_95_ci": [
+        3.8874738677498373,
+        4.579203157891996
+      ]
+    },
+    "composite_chart_support": {
+      "risk_s1": 0.4370503597122302,
+      "risk_s3": 0.925,
+      "risk_difference": 0.4879496402877698,
+      "risk_ratio": 2.1164609053497943,
+      "risk_difference_95_ci": [
+        0.4533386787070423,
+        0.5189981473974729
+      ],
+      "risk_ratio_95_ci": [
+        2.005361387070722,
+        2.2305166015242355
+      ]
+    }
+  },
+  "opportunity_burden_sensitivity": {
+    "eligible_days": 3699,
+    "original_s1_days": 3336,
+    "original_mro_proportion": 0.9018653690186537,
+    "discordant_direct_oob_s1_days": 462,
+    "mro_after_removing_direct_oob_s1_days": 2874,
+    "mro_after_removing_direct_oob_proportion": 0.7769667477696675,
+    "discordant_specific_oob_s1_days": 664,
+    "mro_after_removing_specific_oob_s1_days": 2672,
+    "mro_after_removing_specific_oob_proportion": 0.7223573938902406,
+    "interpretation": "These are sensitivity bounds after removing discordant S1 days. Absence of independent evidence was not reclassified as non-opportunity."
+  }
+}
