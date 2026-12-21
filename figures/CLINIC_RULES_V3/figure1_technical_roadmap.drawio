@@ -1,0 +1,59 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="CLINIC-V3" version="24.0.0" type="device">
+  <diagram id="clinic-v4-figure1" name="Figure 1 Technical roadmap">
+    <mxGraphModel dx="1200" dy="660" grid="1" gridSize="10" page="1" pageWidth="1200" pageHeight="660" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="CLINIC V3 technical roadmap" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#000000;fontSize=22;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry relative="0" as="geometry" x="70" y="15" width="1050" height="40" />
+        </mxCell>
+        <mxCell id="cohort" value="&lt;b&gt;Data and cohort&#10;31,119 -&amp;gt; 27,975&#10;5,363 candidate -&amp;gt; 2,706 complete&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#D9CC97;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontFamily=Helvetica;fontSize=14;" parent="1" vertex="1">
+          <mxGeometry relative="0" as="geometry" x="50" y="90" width="320" height="115" />
+        </mxCell>
+        <mxCell id="states" value="&lt;b&gt;Candidate-day states&#10;3,699 days; S0-S3&#10;No clinician-confirmed session&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#A7BB81;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontFamily=Helvetica;fontSize=14;" parent="1" vertex="1">
+          <mxGeometry relative="0" as="geometry" x="440" y="90" width="320" height="115" />
+        </mxCell>
+        <mxCell id="validation" value="&lt;b&gt;Full structured validation&#10;Direct marker: 13.8% vs 82.5%&#10;MRO sensitivity: 90.2% -&amp;gt; 77.7%&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#F8E288;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontFamily=Helvetica;fontSize=14;" parent="1" vertex="1">
+          <mxGeometry relative="0" as="geometry" x="830" y="90" width="320" height="115" />
+        </mxCell>
+        <mxCell id="outcomes" value="&lt;b&gt;90-day outcomes&#10;Acute-system; index-only&#10;25.49-day nursing envelope&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#E29099;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontFamily=Helvetica;fontSize=14;" parent="1" vertex="1">
+          <mxGeometry relative="0" as="geometry" x="50" y="290" width="320" height="115" />
+        </mxCell>
+        <mxCell id="bootstrap" value="&lt;b&gt;Uncertainty propagation&#10;1,000 full two-stage bootstraps&#10;Refit weights and models&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#CAE462;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontFamily=Helvetica;fontSize=14;" parent="1" vertex="1">
+          <mxGeometry relative="0" as="geometry" x="440" y="290" width="320" height="115" />
+        </mxCell>
+        <mxCell id="policy" value="&lt;b&gt;Policy sensitivity&#10;Strict vs one-day grace&#10;Care-documentation diagnostics&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#E37632;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontFamily=Helvetica;fontSize=14;" parent="1" vertex="1">
+          <mxGeometry relative="0" as="geometry" x="830" y="290" width="320" height="115" />
+        </mxCell>
+        <mxCell id="interpret" value="&lt;b&gt;Calibrated interpretation&#10;Documentation gap + strategy-dependent association&#10;Not delivered-care effect or general 13-day benefit&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#3283A6;strokeColor=#000000;strokeWidth=2;fontColor=#FFFFFF;fontFamily=Helvetica;fontSize=14;" parent="1" vertex="1">
+          <mxGeometry relative="0" as="geometry" x="150" y="500" width="900" height="110" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=2;" parent="1" edge="1" source="cohort" target="states">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=2;" parent="1" edge="1" source="states" target="validation">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=2;" parent="1" edge="1" source="cohort" target="outcomes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=2;" parent="1" edge="1" source="states" target="bootstrap">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=2;" parent="1" edge="1" source="validation" target="policy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=2;" parent="1" edge="1" source="outcomes" target="bootstrap">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=2;" parent="1" edge="1" source="bootstrap" target="policy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=2;" parent="1" edge="1" source="bootstrap" target="interpret">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

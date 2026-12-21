@@ -18,6 +18,7 @@ Full-cohort structured validation of all 3,699 candidate days evaluated predefin
 - `analysis/*.R` and `analysis/build_clinic_v3_figures.R`: base-R figure generation.
 - `analysis/full_two_stage_bootstrap_v4.py`: 1,000-replicate bootstrap that refits the adherence model, regenerates clone weights and truncation limits, and refits the outcome models.
 - `analysis/validate_candidate_opportunity_full_cohort.py`: local full-cohort structured chart-validation pipeline; patient-level extracts remain excluded from Git.
+- `analysis/build_clinic_rules_v3_figures.R`: R 4.6.2 base-graphics script for all six V3 figures.
 - `analysis/combine_full_two_stage_bootstrap_v4.py`: deterministic combination of the four bootstrap partitions.
 - `protocol/`: locked analysis rule JSON.
 - `outputs/analysis/`: aggregate CSV/JSON results only.
@@ -27,6 +28,7 @@ Full-cohort structured validation of all 3,699 candidate days evaluated predefin
 - `literature/`: bibliographic and claim-verification registers.
 - `manuscript/CLINIC_V3/`: palette and R diagnostics.
 - `manuscript/CLINIC_V4/figures/`: Figure 1 and Figure 4 source files.
+- `figures/CLINIC_RULES_V3/`: six V3 PNG/PDF figures, Figure 1/4 draw.io sources, and the 18-color palette.
 
 The complete manuscript text and supplementary Word documents are intentionally
 excluded from this public repository.
