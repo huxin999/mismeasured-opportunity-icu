@@ -1,0 +1,366 @@
+{
+  "generated_at_utc": "2026-12-21T11:12:48.961399Z",
+  "seed": 20261221,
+  "sample_unit": "candidate ICU day",
+  "sample_size": 250,
+  "sample_by_state": {
+    "S1": 180,
+    "S3": 67,
+    "S2": 3
+  },
+  "limitation": "Structured chart validation only. The MIMIC-IV note module was not installed, so actual PT/OT session notes were unavailable.",
+  "definitions": {
+    "specific_oob_evidence": "Same ICU-day independent structured evidence of Sitting, an out-of-bed/transfer/standing/walking RN goal, an ambulatory aid, or non-bed-rest gait/transfer ability.",
+    "composite_chart_support": "Specific out-of-bed evidence or a PT/OT order on or before the day.",
+    "unconfirmed_candidate": "No specific out-of-bed evidence and no PT/OT order on or before the day; this is absence of corroboration, not proof of a false positive.",
+    "broad_chart_supported": "Specific out-of-bed evidence, PT/OT order on or before the day, or same-day activity-tolerance documentation. Retained only as a non-specific exploratory flag because activity tolerance was recorded on virtually every sampled day.",
+    "bedrest_only_without_support": "Bed-rest/immobile documentation without specific out-of-bed evidence or a PT/OT order."
+  },
+  "by_state": {
+    "S1": {
+      "n": 180,
+      "specific_oob_evidence": {
+        "n": 37,
+        "proportion": 0.20555555555555555,
+        "wilson_95_ci": [
+          0.1529702227235919,
+          0.27044601494135795
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.15,
+          0.26666666666666666
+        ]
+      },
+      "composite_chart_support": {
+        "n": 67,
+        "proportion": 0.37222222222222223,
+        "wilson_95_ci": [
+          0.30496481784076596,
+          0.44481958718364617
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.3055555555555556,
+          0.4444444444444444
+        ]
+      },
+      "unconfirmed_candidate": {
+        "n": 113,
+        "proportion": 0.6277777777777778,
+        "wilson_95_ci": [
+          0.5551804128163538,
+          0.695035182159234
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.5555555555555556,
+          0.6944444444444444
+        ]
+      },
+      "broad_chart_supported": {
+        "n": 180,
+        "proportion": 1.0,
+        "wilson_95_ci": [
+          0.9791045020783868,
+          1.0
+        ],
+        "cluster_bootstrap_95_ci": [
+          1.0,
+          1.0
+        ]
+      },
+      "pt_ot_on_or_before": {
+        "n": 43,
+        "proportion": 0.2388888888888889,
+        "wilson_95_ci": [
+          0.18246595274706467,
+          0.30622391838977764
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.17777777777777778,
+          0.3055555555555556
+        ]
+      },
+      "pt_ot_same_day": {
+        "n": 13,
+        "proportion": 0.07222222222222222,
+        "wilson_95_ci": [
+          0.042689740056337105,
+          0.11963196372104293
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.03888888888888889,
+          0.1111111111111111
+        ]
+      },
+      "activity_order_same_day": {
+        "n": 71,
+        "proportion": 0.39444444444444443,
+        "wilson_95_ci": [
+          0.32596824258285667,
+          0.46733191808948377
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.32222222222222224,
+          0.4666666666666667
+        ]
+      },
+      "bedrest_only_without_support": {
+        "n": 106,
+        "proportion": 0.5888888888888889,
+        "wilson_95_ci": [
+          0.515882202785973,
+          0.6581808198057403
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.5111111111111111,
+          0.6555555555555556
+        ]
+      }
+    },
+    "S2": {
+      "n": 3,
+      "specific_oob_evidence": {
+        "n": 0,
+        "proportion": 0.0,
+        "wilson_95_ci": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "composite_chart_support": {
+        "n": 2,
+        "proportion": 0.6666666666666666,
+        "wilson_95_ci": [
+          0.2076596008020477,
+          0.9385080552796037
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.0,
+          1.0
+        ]
+      },
+      "unconfirmed_candidate": {
+        "n": 1,
+        "proportion": 0.3333333333333333,
+        "wilson_95_ci": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.0,
+          1.0
+        ]
+      },
+      "broad_chart_supported": {
+        "n": 3,
+        "proportion": 1.0,
+        "wilson_95_ci": [
+          0.4385029682449546,
+          1.0
+        ],
+        "cluster_bootstrap_95_ci": [
+          1.0,
+          1.0
+        ]
+      },
+      "pt_ot_on_or_before": {
+        "n": 2,
+        "proportion": 0.6666666666666666,
+        "wilson_95_ci": [
+          0.2076596008020477,
+          0.9385080552796037
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.0,
+          1.0
+        ]
+      },
+      "pt_ot_same_day": {
+        "n": 0,
+        "proportion": 0.0,
+        "wilson_95_ci": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "activity_order_same_day": {
+        "n": 1,
+        "proportion": 0.3333333333333333,
+        "wilson_95_ci": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.0,
+          1.0
+        ]
+      },
+      "bedrest_only_without_support": {
+        "n": 1,
+        "proportion": 0.3333333333333333,
+        "wilson_95_ci": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "S3": {
+      "n": 67,
+      "specific_oob_evidence": {
+        "n": 54,
+        "proportion": 0.8059701492537313,
+        "wilson_95_ci": [
+          0.695808877745558,
+          0.8829482608358841
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.7100836120401338,
+          0.8955223880597015
+        ]
+      },
+      "composite_chart_support": {
+        "n": 61,
+        "proportion": 0.9104477611940298,
+        "wilson_95_ci": [
+          0.8180724780033378,
+          0.9583090493620113
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.835820895522388,
+          0.9705988917306052
+        ]
+      },
+      "unconfirmed_candidate": {
+        "n": 6,
+        "proportion": 0.08955223880597014,
+        "wilson_95_ci": [
+          0.04169095063798864,
+          0.18192752199666207
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.029401108269394714,
+          0.16417910447761194
+        ]
+      },
+      "broad_chart_supported": {
+        "n": 67,
+        "proportion": 1.0,
+        "wilson_95_ci": [
+          0.9457738606086981,
+          0.9999999999999998
+        ],
+        "cluster_bootstrap_95_ci": [
+          1.0,
+          1.0
+        ]
+      },
+      "pt_ot_on_or_before": {
+        "n": 49,
+        "proportion": 0.7313432835820896,
+        "wilson_95_ci": [
+          0.6148189100033433,
+          0.822777950875308
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.6176470588235294,
+          0.8358812554872692
+        ]
+      },
+      "pt_ot_same_day": {
+        "n": 15,
+        "proportion": 0.22388059701492538,
+        "wilson_95_ci": [
+          0.14063731129193663,
+          0.3370696612077375
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.1323529411764706,
+          0.3283582089552239
+        ]
+      },
+      "activity_order_same_day": {
+        "n": 20,
+        "proportion": 0.29850746268656714,
+        "wilson_95_ci": [
+          0.20231511276602715,
+          0.41655213743643765
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.19402985074626866,
+          0.4117647058823529
+        ]
+      },
+      "bedrest_only_without_support": {
+        "n": 6,
+        "proportion": 0.08955223880597014,
+        "wilson_95_ci": [
+          0.04169095063798864,
+          0.18192752199666207
+        ],
+        "cluster_bootstrap_95_ci": [
+          0.029401108269394714,
+          0.16417910447761194
+        ]
+      }
+    }
+  },
+  "weighted_all_candidate_days": {
+    "specific_oob_evidence": {
+      "estimate": 0.2638233541672551,
+      "unweighted_n": 91
+    },
+    "composite_chart_support": {
+      "estimate": 0.42484307309088515,
+      "unweighted_n": 130
+    },
+    "unconfirmed_candidate": {
+      "estimate": 0.5751569269091149,
+      "unweighted_n": 120
+    },
+    "bedrest_only_without_support": {
+      "estimate": 0.5400843847806117,
+      "unweighted_n": 113
+    }
+  },
+  "S3_vs_S1": {
+    "specific_oob_evidence": {
+      "risk_s1": 0.20555555555555555,
+      "risk_s3": 0.8059701492537313,
+      "risk_difference": 0.6004145936981757,
+      "risk_ratio": 3.9209358612343688,
+      "risk_difference_95_ci": [
+        0.48456216054496914,
+        0.7065673526307855
+      ],
+      "risk_ratio_95_ci": [
+        2.9089715162885894,
+        5.5519480519480515
+      ]
+    },
+    "composite_chart_support": {
+      "risk_s1": 0.37222222222222223,
+      "risk_s3": 0.9104477611940298,
+      "risk_difference": 0.5382255389718076,
+      "risk_ratio": 2.4459790599242592,
+      "risk_difference_95_ci": [
+        0.4375854700854701,
+        0.6359090909090908
+      ],
+      "risk_ratio_95_ci": [
+        2.01888378419999,
+        3.070362473347548
+      ]
+    }
+  }
+}

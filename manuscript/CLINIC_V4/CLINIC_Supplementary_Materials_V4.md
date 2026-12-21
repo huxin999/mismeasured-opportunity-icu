@@ -32,6 +32,10 @@ Missed turning and missed oral care were compared with DAOOH90 as diagnostic car
 
 The continuous-outcome bias-factor contour describes combinations of unmeasured baseline-function imbalance and function–outcome association that could eliminate the 13.05-day strict-strategy point estimate. It does not estimate the distribution of either quantity. The one-day grace strategy is a different, more permissive sustained strategy and is not a replacement definition of the locked primary estimand.
 
+### Structured chart validation of candidate opportunity
+
+We sampled 250 candidate ICU days from the record-complete main cohort using a fixed seed: 180 S1, 67 S3, and all three S2 days. Validation used predefined independent structured fields: position (Sitting), RN daily mobility goal, ambulatory aid, gait/transferring ability, activity tolerance, and hospital PT/OT or activity orders. Same-day out-of-bed evidence required Sitting, an out-of-bed/transfer/standing/walking RN goal, an ambulatory aid, or non-bed-rest gait/transfer function. Composite chart support additionally allowed a PT/OT order on or before the day. Absence of support was interpreted as unconfirmed, not as proof that no clinical opportunity existed. The MIMIC-IV note module was not installed, so free-text PT/OT session notes and actual therapy attendance were not adjudicated.
+
 ## Supplementary Table 1. Data fields, source tables, and analytic role
 
 | Measure | Source field | Definition | Analytic role |
@@ -85,3 +89,15 @@ Note: Effective sample sizes use the Kish weight formula. Strategy-A clone count
 | 50 percentage points | 26.10 days |
 
 Note: The contour quantifies residual confounding under a binary unmeasured function variable and homogeneous day effects. Values show required combinations rather than observed confounder estimates. The analysis does not independently validate the opportunity construct or estimate implementation feasibility.
+
+## Supplementary Table 5. Structured chart validation of candidate opportunity states
+
+| Measure | S1 (n = 180) | S3 (n = 67) | S3 vs S1 | Definition |
+|---|---|---|---|---|
+| Same-day specific out-of-bed evidence | 37/180 (20.6%; 15.0%–26.7%) | 54/67 (80.6%; 71.0%–89.6%) | RR 3.92 (2.91–5.55) | Sitting, out-of-bed/transfer/standing/walking goal, ambulatory aid, or non-bed-rest gait/transfer function |
+| Composite chart support | 67/180 (37.2%; 30.6%–44.4%) | 61/67 (91.0%; 83.6%–97.1%) | RR 2.45 (2.02–3.07) | Specific out-of-bed evidence or PT/OT order on or before the day |
+| PT/OT order on or before the day | 43/180 (23.9%) | 49/67 (73.1%) | Not calculated | Hospital POE Physical Therapy or Occupational Therapy order |
+| PT/OT order on the sampled day | 13/180 (7.2%) | 15/67 (22.4%) | Not calculated | POE order time within the ICU 24-hour bin |
+| Activity order on the sampled day | 71/180 (39.4%) | 20/67 (29.9%) | Not calculated | Generic Activity order; direction not encoded |
+
+Note: Proportions use cluster bootstrap 95% confidence intervals. Activity tolerance was recorded on all sampled days and was therefore excluded from composite support. The three S2 days yielded no precise estimate. Structured evidence does not establish that a therapy session was delivered; free-text PT/OT notes were unavailable.

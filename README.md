@@ -10,11 +10,14 @@ The analysis uses MIMIC-IV v3.1 under its credentialed PhysioNet data-use agreem
 
 The final TEAM-candidate cohort contains 5,363 stays. The record-complete main subgroup contains 2,706 stays and 3,699 candidate days. The strict every-candidate-day documentation strategy yields a 13.05-day difference in observed acute-system-free days (full two-stage bootstrap 95% CI 8.25–16.50), but Strategy-A effective support is limited (n=157.8). A one-day grace strategy yields 2.01 days with substantially greater effective support.
 
+A structured chart-validation sample of 250 candidate days evaluated predefined independent mobility fields and hospital PT/OT orders. Same-day specific out-of-bed evidence was present on 37/180 S1 days (20.6%) and 54/67 S3 days (80.6%; RR 3.92, 95% CI 2.91–5.55). Composite support from those fields or a PT/OT order was present on 67/180 S1 days (37.2%) and 61/67 S3 days (91.0%; RR 2.45, 95% CI 2.02–3.07). This is structured chart validation, not free-text therapist-note adjudication.
+
 ## Repository contents
 
 - `analysis/`: Python analysis, sensitivity, correction, and audit scripts.
 - `analysis/*.R` and `analysis/build_clinic_v3_figures.R`: base-R figure generation.
 - `analysis/full_two_stage_bootstrap_v4.py`: 1,000-replicate bootstrap that refits the adherence model, regenerates clone weights and truncation limits, and refits the outcome models.
+- `analysis/validate_candidate_opportunity_chart_review.py`: local structured chart-validation pipeline; patient-level extracts remain excluded from Git.
 - `analysis/combine_full_two_stage_bootstrap_v4.py`: deterministic combination of the four bootstrap partitions.
 - `protocol/`: locked analysis rule JSON.
 - `outputs/analysis/`: aggregate CSV/JSON results only.
@@ -27,7 +30,7 @@ The final TEAM-candidate cohort contains 5,363 stays. The record-complete main s
 
 ## Data access boundary
 
-Credentialed patient-level MIMIC-IV records are not included. Raw data, derived patient-level parquet files, prediction caches, and local database paths are excluded by `.gitignore`. Users must obtain MIMIC-IV v3.1 directly through PhysioNet and comply with its data-use agreement.
+Credentialed patient-level MIMIC-IV records are not included. Raw data, derived patient-level parquet files, validation samples, annotation extracts, prediction caches, and local database paths are excluded by `.gitignore`. Users must obtain MIMIC-IV v3.1 directly through PhysioNet and comply with its data-use agreement.
 
 The code expects the local MIMIC-IV v3.1 layout described in `data/README.md`. Local Windows paths may need modification on other systems.
 
@@ -75,6 +78,8 @@ The exact aggregate outputs used for the manuscript are included. Reproduction o
 ## Interpretation boundary
 
 The largest and most consistent finding is the bed-level documentation gap within algorithm-defined candidate windows. The strict every-candidate-day strategy estimate is policy-specific and has limited support. The grace-strategy and care-documentation-adjusted analyses produce smaller estimates and should not be interpreted as equivalent treatment effects. Documentation cannot establish delivered care. DAOOH90 represents days outside the observed acute hospital system, not days at home. The study does not support a general claim that typical rehabilitation practice independently adds 13 acute-system-free days.
+
+The structured validation supports S1–S3 discrimination but also shows discordant mobility evidence on roughly one fifth of S1 days. The MIMIC-IV note module was unavailable in the local installation, so free-text PT/OT session notes and actual therapy attendance could not be adjudicated.
 
 ## Citation
 
