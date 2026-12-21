@@ -490,10 +490,10 @@ export_plot("figure5_robustness_dumbbell", 11.5, 8.2, draw_robust)
 
 # Figure 6: diverging diagnostic bars and dilution area
 draw_diagnostics <- function() {
-  layout(matrix(c(1, 2), nrow = 1), widths = c(1, 1))
+  layout(matrix(c(1, 2), nrow = 1), widths = c(1.12, 1))
   base_par()
 
-  par(mar = c(4.3, 5, 3, 1))
+  par(mar = c(4.3, 7.2, 3, 1))
   vals <- c(-3.05, 1.32)
   lows <- c(-4.02, -2.44)
   highs <- c(-2.07, 5.08)
