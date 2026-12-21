@@ -431,7 +431,7 @@ export_plot("figure4_lollipop_and_bubbles", 11.0, 8.3, draw_definition_support_v
 rob <- data.frame(
   label = c(
     "Primary", "+ prior-day sedation", "+ sedation/documentation",
-    "Care-documentation adjusted", "One-day grace", "Selection standardized",
+    "Care-documentation\nadjusted", "One-day grace", "Selection standardized",
     "Earlier calendar eras", "Later calendar eras"
   ),
   est = c(13.05, 13.18, 13.02, 7.38, 2.01, 13.57, 10.66, 12.94),
@@ -440,25 +440,42 @@ rob <- data.frame(
   fill = c(pal$red, pal$green, pal$teal, pal$orange, pal$purple, pal$rose, pal$slate, pal$blue)
 )
 draw_robust <- function() {
-  par(family = "sans", col.axis = ink, col.lab = ink, col.main = ink,
-      mar = c(4.0, 13.0, 2.8, 6.0))
+  par(
+    family = "sans", col.axis = ink, col.lab = ink, col.main = ink,
+    mar = c(5.6, 12.0, 3.5, 8.5),
+    cex.axis = 0.95, cex.lab = 1.05, cex.main = 1.25
+  )
   y <- rev(seq_len(nrow(rob)))
   plot(
-    NA, xlim = c(0, 30), ylim = c(0.5, nrow(rob) + 0.5), yaxt = "n", bty = "l",
+    NA, xlim = c(0, 30), ylim = c(0.55, nrow(rob) + 0.55), yaxt = "n", bty = "l",
     xlab = "Difference in acute-system-free days", ylab = "",
     main = "Robustness dumbbell plot"
   )
-  axis(2, at = y, labels = rob$label, tick = FALSE, las = 1)
-  segments(rob$lo, y, rob$hi, y, col = rob$fill, lwd = 3.2)
-  points(rob$est, y, pch = 21, bg = rob$fill, col = white, cex = 1.45)
-  text(
-    rob$hi + 0.5, y,
-    labels = sprintf("%.2f (%.2f-%.2f)", rob$est, rob$lo, rob$hi),
-    cex = 0.73, col = ink
+  for (guide in seq(1.5, nrow(rob) - 0.5, by = 1)) {
+    abline(
+      h = guide, col = adjustcolor(pal$sand, alpha.f = 0.42),
+      lty = 3, lwd = 1.0
+    )
+  }
+  abline(v = 13.05, lty = 2, lwd = 1.3, col = ink)
+  axis(
+    2, at = y, labels = rob$label, tick = FALSE, las = 1,
+    cex.axis = 1.0, line = 0.8
   )
-  abline(v = 13.05, lty = 2, col = ink)
+  segments(rob$lo, y, rob$hi, y, col = rob$fill, lwd = 5.0, lend = "round")
+  points(
+    rob$est, y, pch = 21, bg = rob$fill, col = ink,
+    cex = 1.65, lwd = 1.4
+  )
+  par(xpd = NA)
+  text(
+    31.0, y,
+    labels = sprintf("%.2f (%.2f-%.2f)", rob$est, rob$lo, rob$hi),
+    adj = 0, cex = 0.95, col = ink
+  )
+  par(xpd = FALSE)
 }
-export_plot("figure5_robustness_dumbbell", 9.8, 5.3, draw_robust)
+export_plot("figure5_robustness_dumbbell", 11.5, 8.2, draw_robust)
 
 # Figure 6: diverging diagnostic bars and dilution area
 draw_diagnostics <- function() {
