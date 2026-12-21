@@ -34,7 +34,7 @@ The continuous-outcome bias-factor contour describes combinations of unmeasured 
 
 ### Structured chart validation of candidate opportunity
 
-We evaluated all 3,699 candidate ICU days from the 2,706-stay record-complete main cohort: 3,336 S1, three S2, and 360 S3 days. Validation used predefined independent structured fields: position (Sitting), RN daily mobility goal, ambulatory aid, gait/transferring ability, activity tolerance, and hospital PT/OT or activity orders. Same-day out-of-bed evidence required Sitting, an out-of-bed/transfer/standing/walking RN goal, an ambulatory aid, or non-bed-rest gait/transfer function. Composite chart support additionally allowed a PT/OT order on or before the day. Absence of support was interpreted as unconfirmed, not as proof that no clinical opportunity existed. The MIMIC-IV note module was not installed, so free-text PT/OT session notes and actual therapy attendance were not adjudicated.
+We evaluated all 3,699 candidate ICU days from the 2,706-stay record-complete main cohort: 3,336 S1, three S2, and 360 S3 days. Validation used predefined independent structured fields: position (Sitting), RN daily mobility goal, ambulatory aid, gait/transferring ability, activity tolerance, and hospital PT/OT or activity orders. The direct structured out-of-bed marker required Sitting, an out-of-bed/transfer/standing/walking RN goal, or an ambulatory aid. The broader mobility/function marker additionally allowed non-bed-rest gait/transfer function. Composite support allowed cumulative PT/OT order history on or before the day; this history did not establish that the order remained active that day. Absence of support was interpreted as unconfirmed, not as proof that no clinical opportunity existed. The MIMIC-IV note module was not installed, so free-text PT/OT session notes and actual therapy attendance were not adjudicated.
 
 ## Supplementary Table 1. Data fields, source tables, and analytic role
 
@@ -94,10 +94,10 @@ Note: The contour quantifies residual confounding under a binary unmeasured func
 
 | Measure | S1 (n = 3,336) | S3 (n = 360) | S3 vs S1 | Definition |
 |---|---|---|---|---|
-| Same-day direct out-of-bed evidence | 462/3,336 (13.8%; 12.6%–15.1%) | 297/360 (82.5%; 78.3%–86.5%) | RR 5.96 (5.40–6.59) | Sitting, out-of-bed/transfer/standing/walking goal, or ambulatory aid |
-| Composite chart support | 1,458/3,336 (43.7%; 41.7%–45.6%) | 333/360 (92.5%; 89.6%–95.2%) | RR 2.12 (2.01–2.23) | Direct or broader gait/transfer evidence, or PT/OT order on or before the day |
-| PT/OT order on or before the day | 1,035/3,336 (31.0%) | 247/360 (68.6%) | Not calculated | Hospital POE Physical Therapy or Occupational Therapy order |
-| PT/OT order on the candidate day | 319/3,336 (9.6%) | 73/360 (20.3%) | Not calculated | POE order time within the ICU 24-hour bin |
+| Same-day direct structured marker | 462/3,336 (13.8%; 12.6%–15.1%) | 297/360 (82.5%; 78.3%–86.5%) | RR 5.96 (5.40–6.59) | Sitting, out-of-bed/transfer/standing/walking goal, or ambulatory aid |
+| Composite structured support | 1,458/3,336 (43.7%; 41.7%–45.6%) | 333/360 (92.5%; 89.6%–95.2%) | RR 2.12 (2.01–2.23) | Direct marker, broader gait/transfer marker, or cumulative PT/OT order history |
+| Cumulative PT/OT order history | 1,035/3,336 (31.0%) | 247/360 (68.6%) | Not calculated | POE Physical/Occupational Therapy order on or before the day; active status not established |
+| PT/OT order recorded on the candidate day | 319/3,336 (9.6%) | 73/360 (20.3%) | Not calculated | POE order time within the ICU 24-hour bin |
 | MRO after removing discordant direct-evidence S1 days | 2,874/3,699 (77.7%) | Original MRO: 3,336/3,699 (90.2%) | Sensitivity bound | Discordant direct-evidence S1 days removed; absence of evidence not relabeled |
 
 Note: Proportions use cluster bootstrap 95% confidence intervals. Activity-tolerance documentation was non-specific and was therefore excluded from composite support. The three S2 days yielded no precise estimate. Structured evidence does not establish that a therapy session was delivered; free-text PT/OT notes were unavailable.
