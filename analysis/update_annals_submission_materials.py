@@ -116,7 +116,7 @@ def update_title_page(source: Path, target_name: str, anonymous: bool) -> Path:
         updated = updated.replace(
             "Abstract: 229 words. Main text: 3,572 words (Introduction through "
             "Conclusions). Tables: 3.",
-            "Abstract: 250 words. Main text: 3,790 words (Introduction through "
+            "Abstract: 250 words. Main text: 3,760 words (Introduction through "
             "Conclusions). Tables: 4.",
         )
         if updated != text:
