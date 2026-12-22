@@ -1,0 +1,32 @@
+{
+  "generated_at_utc": "2026-12-22T13:32:00.816455+00:00",
+  "status": "POST_HOC_COMPONENT_LEVEL_SOFA_SENSITIVITY",
+  "all_component_complete_stays": 1921,
+  "all_component_complete_stay_fraction": 0.7099039172209904,
+  "current_approximate_sofa": {
+    "estimate_days": 13.050322599289636,
+    "cluster_ci_low": 9.23226887771437,
+    "cluster_ci_high": 16.868376320864904,
+    "strategy_a_effective_n": 157.82978722793013,
+    "max_weight": 66.69820041726506,
+    "weight_sum": 7371.266369546142
+  },
+  "component_sofa_median_fill_with_missing_flags": {
+    "estimate_days": 12.680653319529867,
+    "cluster_ci_low": 9.074494893991222,
+    "cluster_ci_high": 16.286811745068512,
+    "strategy_a_effective_n": 157.82978722793013,
+    "max_weight": 66.69820041726506,
+    "weight_sum": 7371.266369546142
+  },
+  "component_sofa_complete_records_only": {
+    "clone_rows": 2893,
+    "estimate_days": 12.607129697253894,
+    "cluster_ci_low": 8.152257925626163,
+    "cluster_ci_high": 17.062001468881625,
+    "strategy_a_effective_n": 98.82910936001646,
+    "max_weight": 66.69820041726506,
+    "weight_sum": 5249.2369375201215
+  },
+  "interpretation": "Component-level models are post hoc diagnostics because respiration and liver components are incomplete."
+}

@@ -1,0 +1,87 @@
+{
+  "generated_at_utc": "2026-12-22T13:32:03.416733+00:00",
+  "status": "POST_HOC_STRUCTURED_MARKER_MISCLASSIFICATION_SCENARIOS",
+  "candidate_days": {
+    "S1": 3336,
+    "S2": 3,
+    "S3": 360,
+    "total": 3699
+  },
+  "direct_marker_discordant_S1_days": 462,
+  "broader_marker_discordant_S1_days": 664,
+  "scenarios": [
+    {
+      "scenario": "none",
+      "fraction_S1_reclassified_to_out_of_bed": 0.0,
+      "reclassified_days": 0.0,
+      "corrected_MRO_days": 3336.0,
+      "historical_MRO_proportion": 0.902676399026764,
+      "historical_MRO_percent": 90.2676399026764
+    },
+    {
+      "scenario": "5pct_S1_reclassified",
+      "fraction_S1_reclassified_to_out_of_bed": 0.05,
+      "reclassified_days": 166.8,
+      "corrected_MRO_days": 3169.2,
+      "historical_MRO_proportion": 0.8575831305758312,
+      "historical_MRO_percent": 85.75831305758312
+    },
+    {
+      "scenario": "10pct_S1_reclassified",
+      "fraction_S1_reclassified_to_out_of_bed": 0.1,
+      "reclassified_days": 333.6,
+      "corrected_MRO_days": 3002.4,
+      "historical_MRO_proportion": 0.8124898621248986,
+      "historical_MRO_percent": 81.24898621248985
+    },
+    {
+      "scenario": "direct_marker_discordant",
+      "fraction_S1_reclassified_to_out_of_bed": 0.13848920863309352,
+      "reclassified_days": 462.0,
+      "corrected_MRO_days": 2874.0,
+      "historical_MRO_proportion": 0.7777777777777778,
+      "historical_MRO_percent": 77.77777777777779
+    },
+    {
+      "scenario": "broader_marker_discordant",
+      "fraction_S1_reclassified_to_out_of_bed": 0.19904076738609114,
+      "reclassified_days": 664.0,
+      "corrected_MRO_days": 2672.0,
+      "historical_MRO_proportion": 0.7231684238983509,
+      "historical_MRO_percent": 72.31684238983509
+    },
+    {
+      "scenario": "20pct_S1_reclassified",
+      "fraction_S1_reclassified_to_out_of_bed": 0.2,
+      "reclassified_days": 667.2,
+      "corrected_MRO_days": 2668.8,
+      "historical_MRO_proportion": 0.7223033252230333,
+      "historical_MRO_percent": 72.23033252230333
+    },
+    {
+      "scenario": "30pct_S1_reclassified",
+      "fraction_S1_reclassified_to_out_of_bed": 0.3,
+      "reclassified_days": 1000.8,
+      "corrected_MRO_days": 2335.2,
+      "historical_MRO_proportion": 0.6321167883211678,
+      "historical_MRO_percent": 63.21167883211678
+    },
+    {
+      "scenario": "50pct_S1_reclassified",
+      "fraction_S1_reclassified_to_out_of_bed": 0.5,
+      "reclassified_days": 1668.0,
+      "corrected_MRO_days": 1668.0,
+      "historical_MRO_proportion": 0.45174371451743717,
+      "historical_MRO_percent": 45.17437145174372
+    },
+    {
+      "scenario": "all_S1_reclassified",
+      "fraction_S1_reclassified_to_out_of_bed": 1.0,
+      "reclassified_days": 3336.0,
+      "corrected_MRO_days": 0.0,
+      "historical_MRO_proportion": 0.0008110300081103001,
+      "historical_MRO_percent": 0.08110300081103002
+    }
+  ],
+  "interpretation": "Scenario analysis; the structured markers are not validated gold-standard measures of delivered care."
+}

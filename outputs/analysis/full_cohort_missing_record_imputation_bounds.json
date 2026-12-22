@@ -1,0 +1,39 @@
+{
+  "generated_at_utc": "2026-12-22T13:32:00.436435+00:00",
+  "status": "POST_HOC_FULL_COHORT_MISSING_RECORD_MECHANISM",
+  "full_candidate_days": 7217,
+  "recorded_days": 3696,
+  "missing_record_days": 3521,
+  "observed_states_recorded": {
+    "S1": 3336,
+    "S3": 360,
+    "observed_out_of_bed_fraction": 0.09740259740259741,
+    "observed_mro_fraction": 0.9025974025974026
+  },
+  "observed_recorded_fraction_full": 0.5121241513094084,
+  "missing_model_probability_S3": {
+    "mean": 0.10115009617345151,
+    "min": 0.001,
+    "median": 0.06144678934941397,
+    "max": 0.6259626504044656
+  },
+  "mar_multiple_imputation_bernoulli_500": {
+    "mean_full_out_of_bed_fraction": 0.0993410004156852,
+    "predictive_interval_2.5": 0.09491478453651102,
+    "predictive_interval_97.5": 0.10364417347928502,
+    "mean_full_mro_fraction": 0.9006589995843148,
+    "mro_interval_2.5": 0.896355826520715,
+    "mro_interval_97.5": 0.905085215463489,
+    "assumption": "Missing activity records are imputed under MAR from observed baseline variables and ICU day."
+  },
+  "worst_case_bounds": {
+    "all_missing_days_S1": {
+      "full_out_of_bed_fraction": 0.049882222530137174,
+      "full_mro_fraction": 0.9501177774698628
+    },
+    "all_missing_days_S3": {
+      "full_out_of_bed_fraction": 0.5377580712207288,
+      "full_mro_fraction": 0.46224192877927117
+    }
+  }
+}

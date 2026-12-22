@@ -1,0 +1,39 @@
+{
+  "generated_at_utc": "2026-12-22T13:32:03.402147+00:00",
+  "status": "POST_HOC_CARE_INTENSITY_AND_TRAJECTORY_STRESS_TEST",
+  "models": {
+    "primary": {
+      "estimate_days": 13.050322599289636,
+      "cluster_ci_low": 9.23226887771437,
+      "cluster_ci_high": 16.868376320864904,
+      "strategy_a_effective_n": 157.82978722793013,
+      "max_weight": 66.69820041726506,
+      "weight_sum": 7371.266369546142
+    },
+    "care_intensity": {
+      "estimate_days": 6.680894676410256,
+      "cluster_ci_low": 2.879753325594393,
+      "cluster_ci_high": 10.482036027226119,
+      "strategy_a_effective_n": 157.82978722793013,
+      "max_weight": 66.69820041726506,
+      "weight_sum": 7371.266369546142
+    },
+    "clinical_trajectory": {
+      "estimate_days": 3.5017281222396823,
+      "cluster_ci_low": -0.3326814982341251,
+      "cluster_ci_high": 7.33613774271349,
+      "strategy_a_effective_n": 157.82978722793013,
+      "max_weight": 66.69820041726506,
+      "weight_sum": 7371.266369546142
+    },
+    "combined_care_and_trajectory": {
+      "estimate_days": 2.244422555349103,
+      "cluster_ci_low": -1.645683950939382,
+      "cluster_ci_high": 6.134529061637588,
+      "strategy_a_effective_n": 157.82978722793013,
+      "max_weight": 66.69820041726506,
+      "weight_sum": 7371.266369546142
+    }
+  },
+  "interpretation": "Post-baseline care and trajectory measures are diagnostic stress tests and may cause overadjustment, collider control or additional positivity loss."
+}

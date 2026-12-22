@@ -1,0 +1,547 @@
+{
+  "generated_at_utc": "2026-12-22T13:31:55.584271+00:00",
+  "status": "POST_HOC_METHODOLOGICAL_STRENGTHENING_ANALYSES_COMPLETE",
+  "weight_stability": {
+    "generated_at_utc": "2026-12-22T13:31:58.659875+00:00",
+    "status": "POST_HOC_WEIGHT_STABILITY_AND_TRUNCATION_DIAGNOSTICS",
+    "raw_weight_summary": {
+      "n": 341,
+      "sum": 3746.3739396316705,
+      "mean": 10.986433840562084,
+      "median": 6.264140226364777,
+      "q95": 37.525909517922756,
+      "q99": 66.69820041726506,
+      "max": 100.0,
+      "effective_n": 144.51838798388115
+    },
+    "current_truncated_weight_summary": {
+      "n": 341,
+      "sum": 3672.2663695461424,
+      "mean": 10.769109588111855,
+      "median": 6.264140226364777,
+      "q95": 37.525909517922756,
+      "q99": 60.87315183751024,
+      "max": 66.69820041726506,
+      "effective_n": 157.82978722793013
+    },
+    "stable_raw_weight_summary": {
+      "n": 341,
+      "sum": 344.81471114517876,
+      "mean": 1.0111868362028702,
+      "median": 0.6261351134997782,
+      "q95": 3.2100063646883537,
+      "q99": 5.251063148872113,
+      "max": 8.084244637385686,
+      "effective_n": 153.17528077181265
+    },
+    "adherence_model_support": {
+      "denominator_probability_min": 0.01,
+      "denominator_probability_q05": 0.016420065630910332,
+      "denominator_probability_q95": 0.31960377188285394,
+      "denominator_probability_max": 0.7333100139249641
+    },
+    "scenarios": {
+      "unstabilized_1_99": {
+        "estimate_days": 13.050322599289636,
+        "cluster_ci_low": 9.23226887771437,
+        "cluster_ci_high": 16.868376320864904,
+        "strategy_a_effective_n": 157.82978722793013,
+        "max_weight": 66.69820041726506,
+        "weight_sum": 7371.266369546142,
+        "n": 341,
+        "sum": 3672.2663695461424,
+        "mean": 10.769109588111855,
+        "median": 6.264140226364777,
+        "q95": 37.525909517922756,
+        "q99": 60.87315183751024,
+        "max": 66.69820041726506,
+        "effective_n": 157.82978722793013
+      },
+      "unstabilized_2.5_97.5": {
+        "estimate_days": 12.964846262182377,
+        "cluster_ci_low": 9.201348113152521,
+        "cluster_ci_high": 16.728344411212234,
+        "strategy_a_effective_n": 173.55503722237526,
+        "max_weight": 42.82490020552765,
+        "weight_sum": 7252.338482966715,
+        "n": 341,
+        "sum": 3553.3384829667148,
+        "mean": 10.420347457380394,
+        "median": 6.264140226364777,
+        "q95": 37.525909517922756,
+        "q99": 42.82490020552765,
+        "max": 42.82490020552765,
+        "effective_n": 173.55503722237526
+      },
+      "unstabilized_5_95": {
+        "estimate_days": 12.948512637595268,
+        "cluster_ci_low": 9.210669003338944,
+        "cluster_ci_high": 16.68635627185159,
+        "strategy_a_effective_n": 181.0351335396691,
+        "max_weight": 37.525909517922756,
+        "weight_sum": 7183.526544401986,
+        "n": 341,
+        "sum": 3484.526544401986,
+        "mean": 10.218552916134856,
+        "median": 6.264140226364777,
+        "q95": 37.525909517922756,
+        "q99": 37.525909517922756,
+        "max": 37.525909517922756,
+        "effective_n": 181.0351335396691
+      },
+      "unstabilized_cap_10": {
+        "estimate_days": 11.769211739223401,
+        "cluster_ci_low": 8.607052969690368,
+        "cluster_ci_high": 14.931370508756434,
+        "strategy_a_effective_n": 274.67146312254437,
+        "max_weight": 10.0,
+        "weight_sum": 5895.10999312533,
+        "n": 341,
+        "sum": 2196.1099931253298,
+        "mean": 6.440205258432052,
+        "median": 6.264140226364777,
+        "q95": 10.0,
+        "q99": 10.0,
+        "max": 10.0,
+        "effective_n": 274.67146312254437
+      },
+      "unstabilized_cap_20": {
+        "estimate_days": 12.468980751955504,
+        "cluster_ci_low": 8.947251005195746,
+        "cluster_ci_high": 15.990710498715263,
+        "strategy_a_effective_n": 223.00725037522898,
+        "max_weight": 20.0,
+        "weight_sum": 6689.531333871183,
+        "n": 341,
+        "sum": 2990.531333871183,
+        "mean": 8.769886609592913,
+        "median": 6.264140226364777,
+        "q95": 20.0,
+        "q99": 20.0,
+        "max": 20.0,
+        "effective_n": 223.00725037522898
+      },
+      "unstabilized_cap_50": {
+        "estimate_days": 12.999008177011723,
+        "cluster_ci_low": 9.22184595091974,
+        "cluster_ci_high": 16.776170403103706,
+        "strategy_a_effective_n": 167.67642445972513,
+        "max_weight": 50.0,
+        "weight_sum": 7301.583843315837,
+        "n": 341,
+        "sum": 3602.583843315838,
+        "mean": 10.564762003858762,
+        "median": 6.264140226364777,
+        "q95": 37.525909517922756,
+        "q99": 50.0,
+        "max": 50.0,
+        "effective_n": 167.67642445972513
+      },
+      "stabilized_raw": {
+        "estimate_days": 13.8449124492865,
+        "cluster_ci_low": 9.366813895087876,
+        "cluster_ci_high": 18.323011003485124,
+        "strategy_a_effective_n": 153.17528077181265,
+        "max_weight": 8.084244637385686,
+        "weight_sum": 4043.814711145179,
+        "n": 341,
+        "sum": 344.81471114517876,
+        "mean": 1.0111868362028702,
+        "median": 0.6261351134997782,
+        "q95": 3.2100063646883537,
+        "q99": 5.251063148872113,
+        "max": 8.084244637385686,
+        "effective_n": 153.17528077181265
+      },
+      "stabilized_1_99": {
+        "estimate_days": 13.621879316040499,
+        "cluster_ci_low": 9.47303012616851,
+        "cluster_ci_high": 17.770728505912487,
+        "strategy_a_effective_n": 169.753133200776,
+        "max_weight": 5.251063148872113,
+        "weight_sum": 4035.6450986736327,
+        "n": 341,
+        "sum": 336.6450986736328,
+        "mean": 0.9872290283684246,
+        "median": 0.6261351134997782,
+        "q95": 3.2100063646883537,
+        "q99": 5.205191517339819,
+        "max": 5.251063148872113,
+        "effective_n": 169.753133200776
+      }
+    },
+    "clone_membership_overlap_diagnostic": {
+      "membership_probability_min": 0.01,
+      "membership_probability_q05": 0.01773247486522016,
+      "membership_probability_median": 0.05711169347190219,
+      "membership_probability_q95": 0.2564309724972532,
+      "membership_probability_max": 0.6020640660460694,
+      "fraction_0.1_to_0.9": 0.25866336633663367,
+      "fraction_0.2_to_0.8": 0.0900990099009901,
+      "estimate_days": 10.025133260846246,
+      "cluster_ci_low": 7.1871123401345045,
+      "cluster_ci_high": 12.863154181557988,
+      "strategy_a_effective_n": 146.42570674075958,
+      "max_weight": 65.9990080180385,
+      "weight_sum": 3674.2497277641505,
+      "interpretation": "Diagnostic of support between constructed clone groups; not a causal treatment propensity-score estimator."
+    }
+  },
+  "selection_weights": {
+    "generated_at_utc": "2026-12-22T13:31:59.899266+00:00",
+    "status": "POST_HOC_SELECTION_WEIGHT_AND_OVERLAP_DIAGNOSTICS",
+    "selection_probability_all": {
+      "min": 0.01,
+      "q01": 0.03905696278676313,
+      "q05": 0.04764025612861591,
+      "median": 0.4433236994053619,
+      "q95": 0.99,
+      "q99": 0.99,
+      "max": 0.99,
+      "fraction_0.1_to_0.9": 0.2906955062465038
+    },
+    "selection_probability_selected": {
+      "min": 0.03329123046466047,
+      "q01": 0.0603659351172715,
+      "median": 0.99,
+      "q99": 0.99,
+      "max": 0.99
+    },
+    "raw_selection_weight_selected": {
+      "n": 2706,
+      "sum": 2642.6192844662737,
+      "mean": 0.9765777104457775,
+      "median": 0.5096649885014606,
+      "q95": 4.523529458953872,
+      "q99": 8.358498850106166,
+      "max": 15.156193735526202,
+      "effective_n": 828.6098450605376
+    },
+    "scenarios": {
+      "stabilized_1_99": {
+        "selection_weight_summary": {
+          "n": 341,
+          "sum": 341.87038369599577,
+          "mean": 1.0025524448562926,
+          "median": 0.5096649885014606,
+          "q95": 4.84383362499191,
+          "q99": 8.274929953067554,
+          "max": 8.358498850106166,
+          "effective_n": 113.59681323528795
+        },
+        "estimate_days": 13.573133829776197,
+        "cluster_ci_low": 8.96113508251246,
+        "cluster_ci_high": 18.185132577039933,
+        "strategy_a_effective_n": 67.99648179050521,
+        "max_weight": 262.5691083621173,
+        "weight_sum": 7032.0758438360135
+      },
+      "stabilized_2.5_97.5": {
+        "selection_weight_summary": {
+          "n": 341,
+          "sum": 330.49789319034045,
+          "mean": 0.9692020328162476,
+          "median": 0.5096649885014606,
+          "q95": 4.84383362499191,
+          "q99": 6.394390829480492,
+          "max": 6.394390829480492,
+          "effective_n": 126.48646061390359
+        },
+        "estimate_days": 13.315812658065115,
+        "cluster_ci_low": 8.718846517227998,
+        "cluster_ci_high": 17.91277879890223,
+        "strategy_a_effective_n": 80.95310645258202,
+        "max_weight": 200.86974093371643,
+        "weight_sum": 6787.124548840428
+      },
+      "stabilized_5_95": {
+        "selection_weight_summary": {
+          "n": 341,
+          "sum": 307.21280250759014,
+          "mean": 0.9009173094064227,
+          "median": 0.5096649885014606,
+          "q95": 4.523529458953872,
+          "q99": 4.523529458953872,
+          "max": 4.523529458953872,
+          "effective_n": 152.75994065884157
+        },
+        "estimate_days": 13.366480170756931,
+        "cluster_ci_low": 8.97474047135305,
+        "cluster_ci_high": 17.758219870160815,
+        "strategy_a_effective_n": 103.84131891640067,
+        "max_weight": 142.09957050747252,
+        "weight_sum": 6292.376280506991
+      },
+      "cap_1.5": {
+        "selection_weight_summary": {
+          "n": 341,
+          "sum": 236.82970889919,
+          "mean": 0.6945152753641936,
+          "median": 0.5096649885014606,
+          "q95": 1.5,
+          "q99": 1.5,
+          "max": 1.5,
+          "effective_n": 283.25443381790376
+        },
+        "estimate_days": 13.385199751245175,
+        "cluster_ci_low": 9.519370689370621,
+        "cluster_ci_high": 17.251028813119728,
+        "strategy_a_effective_n": 148.61687713721372,
+        "max_weight": 57.680081079899836,
+        "weight_sum": 5002.99909653514
+      },
+      "cap_2.0": {
+        "selection_weight_summary": {
+          "n": 341,
+          "sum": 248.82970889919,
+          "mean": 0.7297058911999706,
+          "median": 0.5096649885014606,
+          "q95": 2.0,
+          "q99": 2.0,
+          "max": 2.0,
+          "effective_n": 257.9693416872845
+        },
+        "estimate_days": 13.418094689512987,
+        "cluster_ci_low": 9.464012274818275,
+        "cluster_ci_high": 17.3721771042077,
+        "strategy_a_effective_n": 143.86430642080447,
+        "max_weight": 62.826857566363664,
+        "weight_sum": 5232.130903188133
+      },
+      "cap_3.0": {
+        "selection_weight_summary": {
+          "n": 341,
+          "sum": 272.82970889919,
+          "mean": 0.800087122871525,
+          "median": 0.5096649885014606,
+          "q95": 3.0,
+          "q99": 3.0,
+          "max": 3.0,
+          "effective_n": 206.75883087275267
+        },
+        "estimate_days": 13.482758299055293,
+        "cluster_ci_low": 9.337186393677197,
+        "cluster_ci_high": 17.62833020443339,
+        "strategy_a_effective_n": 128.3294628773727,
+        "max_weight": 94.2402863495455,
+        "weight_sum": 5684.834912767725
+      }
+    },
+    "selected_overlap_weight_diagnostic": {
+      "weight_summary": {
+        "n": 2706,
+        "sum": 439.30686483918544,
+        "mean": 0.1623454785067204,
+        "median": 0.010000000000000009,
+        "q95": 0.8884565133765591,
+        "q99": 0.9396340648827285,
+        "max": 0.9667087695353396,
+        "effective_n": 690.6035874152789
+      },
+      "estimate_days": 13.64793276360176,
+      "cluster_ci_low": 8.106661380888816,
+      "cluster_ci_high": 19.189204146314705,
+      "strategy_a_effective_n": 57.64515738684494,
+      "max_weight": 29.54741287027412,
+      "weight_sum": 1218.923744928481,
+      "interpretation": "Restricts inference toward selected records with overlapping selection propensity; diagnostic only."
+    }
+  },
+  "missing_records": {
+    "generated_at_utc": "2026-12-22T13:32:00.436435+00:00",
+    "status": "POST_HOC_FULL_COHORT_MISSING_RECORD_MECHANISM",
+    "full_candidate_days": 7217,
+    "recorded_days": 3696,
+    "missing_record_days": 3521,
+    "observed_states_recorded": {
+      "S1": 3336,
+      "S3": 360,
+      "observed_out_of_bed_fraction": 0.09740259740259741,
+      "observed_mro_fraction": 0.9025974025974026
+    },
+    "observed_recorded_fraction_full": 0.5121241513094084,
+    "missing_model_probability_S3": {
+      "mean": 0.10115009617345151,
+      "min": 0.001,
+      "median": 0.06144678934941397,
+      "max": 0.6259626504044656
+    },
+    "mar_multiple_imputation_bernoulli_500": {
+      "mean_full_out_of_bed_fraction": 0.0993410004156852,
+      "predictive_interval_2.5": 0.09491478453651102,
+      "predictive_interval_97.5": 0.10364417347928502,
+      "mean_full_mro_fraction": 0.9006589995843148,
+      "mro_interval_2.5": 0.896355826520715,
+      "mro_interval_97.5": 0.905085215463489,
+      "assumption": "Missing activity records are imputed under MAR from observed baseline variables and ICU day."
+    },
+    "worst_case_bounds": {
+      "all_missing_days_S1": {
+        "full_out_of_bed_fraction": 0.049882222530137174,
+        "full_mro_fraction": 0.9501177774698628
+      },
+      "all_missing_days_S3": {
+        "full_out_of_bed_fraction": 0.5377580712207288,
+        "full_mro_fraction": 0.46224192877927117
+      }
+    }
+  },
+  "refined_sofa": {
+    "generated_at_utc": "2026-12-22T13:32:00.816455+00:00",
+    "status": "POST_HOC_COMPONENT_LEVEL_SOFA_SENSITIVITY",
+    "all_component_complete_stays": 1921,
+    "all_component_complete_stay_fraction": 0.7099039172209904,
+    "current_approximate_sofa": {
+      "estimate_days": 13.050322599289636,
+      "cluster_ci_low": 9.23226887771437,
+      "cluster_ci_high": 16.868376320864904,
+      "strategy_a_effective_n": 157.82978722793013,
+      "max_weight": 66.69820041726506,
+      "weight_sum": 7371.266369546142
+    },
+    "component_sofa_median_fill_with_missing_flags": {
+      "estimate_days": 12.680653319529867,
+      "cluster_ci_low": 9.074494893991222,
+      "cluster_ci_high": 16.286811745068512,
+      "strategy_a_effective_n": 157.82978722793013,
+      "max_weight": 66.69820041726506,
+      "weight_sum": 7371.266369546142
+    },
+    "component_sofa_complete_records_only": {
+      "clone_rows": 2893,
+      "estimate_days": 12.607129697253894,
+      "cluster_ci_low": 8.152257925626163,
+      "cluster_ci_high": 17.062001468881625,
+      "strategy_a_effective_n": 98.82910936001646,
+      "max_weight": 66.69820041726506,
+      "weight_sum": 5249.2369375201215
+    },
+    "interpretation": "Component-level models are post hoc diagnostics because respiration and liver components are incomplete."
+  },
+  "care_trajectory": {
+    "generated_at_utc": "2026-12-22T13:32:03.402147+00:00",
+    "status": "POST_HOC_CARE_INTENSITY_AND_TRAJECTORY_STRESS_TEST",
+    "models": {
+      "primary": {
+        "estimate_days": 13.050322599289636,
+        "cluster_ci_low": 9.23226887771437,
+        "cluster_ci_high": 16.868376320864904,
+        "strategy_a_effective_n": 157.82978722793013,
+        "max_weight": 66.69820041726506,
+        "weight_sum": 7371.266369546142
+      },
+      "care_intensity": {
+        "estimate_days": 6.680894676410256,
+        "cluster_ci_low": 2.879753325594393,
+        "cluster_ci_high": 10.482036027226119,
+        "strategy_a_effective_n": 157.82978722793013,
+        "max_weight": 66.69820041726506,
+        "weight_sum": 7371.266369546142
+      },
+      "clinical_trajectory": {
+        "estimate_days": 3.5017281222396823,
+        "cluster_ci_low": -0.3326814982341251,
+        "cluster_ci_high": 7.33613774271349,
+        "strategy_a_effective_n": 157.82978722793013,
+        "max_weight": 66.69820041726506,
+        "weight_sum": 7371.266369546142
+      },
+      "combined_care_and_trajectory": {
+        "estimate_days": 2.244422555349103,
+        "cluster_ci_low": -1.645683950939382,
+        "cluster_ci_high": 6.134529061637588,
+        "strategy_a_effective_n": 157.82978722793013,
+        "max_weight": 66.69820041726506,
+        "weight_sum": 7371.266369546142
+      }
+    },
+    "interpretation": "Post-baseline care and trajectory measures are diagnostic stress tests and may cause overadjustment, collider control or additional positivity loss."
+  },
+  "structured_marker_bias": {
+    "generated_at_utc": "2026-12-22T13:32:03.416733+00:00",
+    "status": "POST_HOC_STRUCTURED_MARKER_MISCLASSIFICATION_SCENARIOS",
+    "candidate_days": {
+      "S1": 3336,
+      "S2": 3,
+      "S3": 360,
+      "total": 3699
+    },
+    "direct_marker_discordant_S1_days": 462,
+    "broader_marker_discordant_S1_days": 664,
+    "scenarios": [
+      {
+        "scenario": "none",
+        "fraction_S1_reclassified_to_out_of_bed": 0.0,
+        "reclassified_days": 0.0,
+        "corrected_MRO_days": 3336.0,
+        "historical_MRO_proportion": 0.902676399026764,
+        "historical_MRO_percent": 90.2676399026764
+      },
+      {
+        "scenario": "5pct_S1_reclassified",
+        "fraction_S1_reclassified_to_out_of_bed": 0.05,
+        "reclassified_days": 166.8,
+        "corrected_MRO_days": 3169.2,
+        "historical_MRO_proportion": 0.8575831305758312,
+        "historical_MRO_percent": 85.75831305758312
+      },
+      {
+        "scenario": "10pct_S1_reclassified",
+        "fraction_S1_reclassified_to_out_of_bed": 0.1,
+        "reclassified_days": 333.6,
+        "corrected_MRO_days": 3002.4,
+        "historical_MRO_proportion": 0.8124898621248986,
+        "historical_MRO_percent": 81.24898621248985
+      },
+      {
+        "scenario": "direct_marker_discordant",
+        "fraction_S1_reclassified_to_out_of_bed": 0.13848920863309352,
+        "reclassified_days": 462.0,
+        "corrected_MRO_days": 2874.0,
+        "historical_MRO_proportion": 0.7777777777777778,
+        "historical_MRO_percent": 77.77777777777779
+      },
+      {
+        "scenario": "broader_marker_discordant",
+        "fraction_S1_reclassified_to_out_of_bed": 0.19904076738609114,
+        "reclassified_days": 664.0,
+        "corrected_MRO_days": 2672.0,
+        "historical_MRO_proportion": 0.7231684238983509,
+        "historical_MRO_percent": 72.31684238983509
+      },
+      {
+        "scenario": "20pct_S1_reclassified",
+        "fraction_S1_reclassified_to_out_of_bed": 0.2,
+        "reclassified_days": 667.2,
+        "corrected_MRO_days": 2668.8,
+        "historical_MRO_proportion": 0.7223033252230333,
+        "historical_MRO_percent": 72.23033252230333
+      },
+      {
+        "scenario": "30pct_S1_reclassified",
+        "fraction_S1_reclassified_to_out_of_bed": 0.3,
+        "reclassified_days": 1000.8,
+        "corrected_MRO_days": 2335.2,
+        "historical_MRO_proportion": 0.6321167883211678,
+        "historical_MRO_percent": 63.21167883211678
+      },
+      {
+        "scenario": "50pct_S1_reclassified",
+        "fraction_S1_reclassified_to_out_of_bed": 0.5,
+        "reclassified_days": 1668.0,
+        "corrected_MRO_days": 1668.0,
+        "historical_MRO_proportion": 0.45174371451743717,
+        "historical_MRO_percent": 45.17437145174372
+      },
+      {
+        "scenario": "all_S1_reclassified",
+        "fraction_S1_reclassified_to_out_of_bed": 1.0,
+        "reclassified_days": 3336.0,
+        "corrected_MRO_days": 0.0,
+        "historical_MRO_proportion": 0.0008110300081103001,
+        "historical_MRO_percent": 0.08110300081103002
+      }
+    ],
+    "interpretation": "Scenario analysis; the structured markers are not validated gold-standard measures of delivered care."
+  }
+}

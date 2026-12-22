@@ -1,0 +1,12 @@
+﻿domain,analysis,result,uncertainty_or_bounds
+Missing records,Full-cohort candidate days,7217,3696 recorded; 3521 missing
+Missing records,MAR-imputed full-cohort MRO,0.9006589995843148,0.896355826520715-0.905085215463489
+Missing records,Worst-case full-cohort MRO bounds,0.462-0.950,All missing as S3 or S1
+SOFA,Current approximate SOFA,13.050322599289636,9.23226887771437-16.868376320864904
+SOFA,"Component SOFA, median fill and flags",12.680653319529867,9.074494893991222-16.286811745068512
+SOFA,"Component SOFA, complete records",12.607129697253894,8.152257925626163-17.062001468881625
+Post-baseline stress,Care intensity,6.680894676410256,2.879753325594393-10.482036027226119
+Post-baseline stress,Clinical trajectory,3.5017281222396823,-0.3326814982341251-7.33613774271349
+Post-baseline stress,Combined care and trajectory,2.244422555349103,-1.645683950939382-6.134529061637588
+Structured-marker scenario,Direct marker discordance reclassified,0.13848920863309352,Corrected MRO 0.777
+Structured-marker scenario,Broader marker discordance reclassified,0.19904076738609114,Corrected MRO 0.722
