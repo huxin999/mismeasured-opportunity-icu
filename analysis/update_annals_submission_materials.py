@@ -116,8 +116,20 @@ def update_title_page(source: Path, target_name: str, anonymous: bool) -> Path:
         updated = updated.replace(
             "Abstract: 229 words. Main text: 3,572 words (Introduction through "
             "Conclusions). Tables: 3.",
-            "Abstract: 250 words. Main text: 3,760 words (Introduction through "
+            "Abstract: 250 words. Main text: 3,986 words (Introduction through "
             "Conclusions). Tables: 4.",
+        )
+        updated = updated.replace(
+            "Supplementary material: 1 Word file containing 4 supplementary tables.",
+            "Supplementary material: 1 Word file containing 6 supplementary tables.",
+        )
+        updated = updated.replace(
+            "are publicly available at "
+            "https://github.com/huxin999/mismeasured-opportunity-icu",
+            "are available from the corresponding author upon reasonable request "
+            "and will be deposited publicly at "
+            "https://github.com/huxin999/mismeasured-opportunity-icu after "
+            "institutional approval and acceptance",
         )
         if updated != text:
             replace_text(paragraph, text, updated)

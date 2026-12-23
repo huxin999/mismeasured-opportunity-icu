@@ -9,7 +9,7 @@
         <mxCell id="title" value="Robustness dumbbell plot" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=27;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
           <mxGeometry x="40" y="26" width="700" height="38" as="geometry"/>
         </mxCell>
-        <mxCell id="subtitle" value="Each dumbbell shows the point estimate and 95% confidence interval; the dashed line marks the primary estimate (13.05 days)." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+        <mxCell id="subtitle" value="Each dumbbell shows the point estimate and 95% confidence interval; the dashed line marks the strict-policy reference estimate (13.05 days)." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
           <mxGeometry x="40" y="67" width="1200" height="28" as="geometry"/>
         </mxCell>
 
@@ -46,7 +46,7 @@
         <mxCell id="row-guide-7" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#D9CC97;strokeWidth=1;dashed=1;dashPattern=2 5;opacity=38;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="420" y="597.5" as="sourcePoint"/><mxPoint x="1320" y="597.5" as="targetPoint"/></mxGeometry></mxCell>
 
         <!-- Row 1: Primary. -->
-        <mxCell id="label-0" value="Primary" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="45" y="156" width="345" height="38" as="geometry"/></mxCell>
+        <mxCell id="label-0" value="Strict-policy reference" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="45" y="156" width="345" height="38" as="geometry"/></mxCell>
         <mxCell id="interval-0" value="" style="rounded=1;arcSize=50;html=1;fillColor=#AA3844;strokeColor=none;" vertex="1" parent="1"><mxGeometry x="667.5" y="169" width="247.5" height="12" as="geometry"/></mxCell>
         <mxCell id="point-0" value="" style="ellipse;html=1;fillColor=#AA3844;strokeColor=#FFFFFF;strokeWidth=3;" vertex="1" parent="1"><mxGeometry x="798.5" y="162" width="26" height="26" as="geometry"/></mxCell>
         <mxCell id="value-0" value="13.05 (8.25–16.50)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=16;fontStyle=1;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="927" y="156" width="230" height="38" as="geometry"/></mxCell>

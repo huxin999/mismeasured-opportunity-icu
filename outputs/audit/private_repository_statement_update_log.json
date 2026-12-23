@@ -1,0 +1,7 @@
+{
+  "updated_at_utc": "2026-12-23T12:21:10.539643+00:00",
+  "document": "D:\\1219ICU\\manuscript\\CLINIC_RULES_V3\\CLINIC_Manuscript_V3_Humanized_Final_GitHub_Synced.docx",
+  "repository_status": "private",
+  "data_statement": "Non-sensitive aggregate results, figure source data, and a reproduction guide are available from the corresponding author upon reasonable request and will be deposited publicly at https://github.com/huxin999/mismeasured-opportunity-icu following institutional approval and acceptance. Credentialed patient-level MIMIC-IV records are not redistributed.",
+  "code_statement": "The analysis code, R figure-generation scripts, tests, configuration, audit scripts, and aggregate results are available from the corresponding author upon reasonable request and will be deposited publicly at https://github.com/huxin999/mismeasured-opportunity-icu following institutional approval and acceptance."
+}

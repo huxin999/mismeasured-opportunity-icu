@@ -151,8 +151,8 @@ draw_roadmap <- function() {
     "Calibrated interpretation",
     paste0(
       "Stable finding: large gap in documented out-of-bed activity\n",
-      "Strict association: 13.05 days (8.25-16.50), limited support\n",
-      "One-day grace: 2.01 days; documentation is not delivered care"
+      "Policy estimates: 2.01-13.05 days; sensitive to definition and support\n",
+      "Documentation is not delivered care"
     ),
     pal$violet, white, title_cex = 1.10, body_cex = 0.76
   )
@@ -441,7 +441,7 @@ export_plot("figure4_lollipop_and_bubbles", 11.0, 8.3, draw_definition_support_v
 # Figure 5: robustness dumbbell plot
 rob <- data.frame(
   label = c(
-    "Primary", "+ prior-day sedation", "+ sedation/documentation",
+    "Strict-policy reference", "+ prior-day sedation", "+ sedation/documentation",
     "Care-documentation\nadjusted", "One-day grace", "Selection standardized",
     "Earlier calendar eras", "Later calendar eras"
   ),
