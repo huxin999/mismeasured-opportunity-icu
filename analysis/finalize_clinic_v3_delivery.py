@@ -89,6 +89,52 @@ def verify_bmc_figure_separation() -> None:
         raise RuntimeError("Author review copy should use the submission wording")
 
 
+def verify_annals_figure_separation() -> None:
+    annals = PACK / "submission_Annals_of_Intensive_Care"
+    submission = annals / "Main_Manuscript.docx"
+    review = annals / "Author_Review_Copy" / "Main_Manuscript_With_Figures.docx"
+    figure_names = [
+        "figure1_technical_roadmap.png",
+        "figure2_funnel_and_area.png",
+        "figure3_heatmap_and_mro_distribution.png",
+        "figure4_lollipop_and_bubbles.png",
+        "figure5_robustness_dumbbell.png",
+        "figure6_negative_controls_and_dilution.png",
+    ]
+    figure_hashes = {
+        sha256_file(PACK / "figures" / name) for name in figure_names
+    }
+    submission_text = "\n".join(
+        paragraph.text for paragraph in Document(submission).paragraphs
+    )
+    review_text = "\n".join(
+        paragraph.text for paragraph in Document(review).paragraphs
+    )
+    if "Figure legends" not in submission_text:
+        raise RuntimeError("Annals submission manuscript lacks Figure legends heading")
+    if sum(
+        submission_text.count(f"Figure {number}.") for number in range(1, 7)
+    ) != 6:
+        raise RuntimeError("Annals submission manuscript lacks six figure legends")
+    if not all((annals / "Figures" / f"Figure{i}.pdf").exists() for i in range(1, 7)):
+        raise RuntimeError("Annals vector figure PDF set is incomplete")
+
+    def media_hashes(path: Path) -> set[str]:
+        with zipfile.ZipFile(path) as archive:
+            return {
+                sha256_bytes(archive.read(name))
+                for name in archive.namelist()
+                if name.startswith("word/media/")
+            }
+
+    if media_hashes(submission) & figure_hashes:
+        raise RuntimeError("Annals submission manuscript still embeds a main figure")
+    if not figure_hashes.issubset(media_hashes(review)):
+        raise RuntimeError("Annals author review manuscript is missing an embedded figure")
+    if "Figure legends" not in review_text:
+        raise RuntimeError("Annals author review copy uses the wrong figure heading")
+
+
 def update_f1_manifest() -> dict:
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     with zipfile.ZipFile(FINAL_DOCX) as archive:
@@ -182,18 +228,8 @@ def annals_entries() -> list[tuple[Path, str]]:
     ]
     entries = [(directory / name, name) for name in names]
     entries.extend(
-        (
-            directory / "Figures" / filename,
-            f"Figures/{filename}",
-        )
-        for filename in [
-            "figure1_technical_roadmap.png",
-            "figure2_funnel_and_area.png",
-            "figure3_heatmap_and_mro_distribution.png",
-            "figure4_lollipop_and_bubbles.png",
-            "figure5_robustness_dumbbell.png",
-            "figure6_negative_controls_and_dilution.png",
-        ]
+        (directory / "Figures" / f"Figure{i}.pdf", f"Figures/Figure{i}.pdf")
+        for i in range(1, 7)
     )
     compliance = sorted(
         path
@@ -228,14 +264,7 @@ def main() -> None:
         PACK / "submission_Annals_of_Intensive_Care" / "Main_Manuscript.docx"
     )
     verify_bmc_figure_separation()
-    if sha256_file(FINAL_DOCX) != sha256_file(
-        PACK / "submission_Annals_of_Intensive_Care" / "Main_Manuscript.docx"
-    ):
-        raise RuntimeError("Annals main manuscript is not the current final DOCX")
-    if sha256_file(FINAL_PDF) != sha256_file(
-        PACK / "submission_Annals_of_Intensive_Care" / "Main_Manuscript.pdf"
-    ):
-        raise RuntimeError("Annals main PDF is not the current final PDF")
+    verify_annals_figure_separation()
 
     manifest = update_f1_manifest()
     output = {
@@ -271,10 +300,18 @@ def main() -> None:
             for filename, entries in output.items()
         },
         "repository_status_expected": "private",
+        "primary_target_journal": "Annals of Intensive Care",
         "bmc_figure_submission": {
             "submission_manuscript_embedded_main_figures": 0,
             "submission_manuscript_figure_legends": 6,
             "separate_figure_pdfs": 6,
+            "author_review_copy_embedded_main_figures": 6,
+            "author_review_copy_in_submission_archive": False,
+        },
+        "annals_figure_submission": {
+            "submission_manuscript_embedded_main_figures": 0,
+            "submission_manuscript_figure_legends": 6,
+            "separate_vector_figure_pdfs": 6,
             "author_review_copy_embedded_main_figures": 6,
             "author_review_copy_in_submission_archive": False,
         },
