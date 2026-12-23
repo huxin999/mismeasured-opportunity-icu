@@ -20,6 +20,8 @@ SOURCE_PDF = PACK / "CLINIC_Manuscript_V3_Humanized_Final_GitHub_Synced.pdf"
 SOURCE_TITLE = PACK / "submission_Annals_of_Intensive_Care" / "Title_Page_Identified_Final.docx"
 OUT = PACK / "submission_BMC_Anesthesiology"
 FIGURES = OUT / "Figures"
+REVIEW = OUT / "Author_Review_Copy"
+REVIEW_MANUSCRIPT = REVIEW / "BMC_Manuscript_With_Figures.docx"
 
 TITLE = (
     "Mismeasured Opportunity: How Exposure Definition Shapes Estimates of "
@@ -117,6 +119,80 @@ def build_manuscript() -> Path:
     )
     document.save(target)
     return target
+
+
+def create_author_review_copy(manuscript: Path) -> Path:
+    """Preserve the embedded-figure version for reading only."""
+    REVIEW.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(manuscript, REVIEW_MANUSCRIPT)
+    review_document = Document(REVIEW_MANUSCRIPT)
+    heading = next(
+        paragraph
+        for paragraph in review_document.paragraphs
+        if paragraph.text.strip() == "Figures"
+    )
+    if not heading.runs:
+        heading.add_run("Figure legends")
+    else:
+        heading.runs[0].text = "Figure legends"
+        for run in heading.runs[1:]:
+            run.text = ""
+    review_document.save(REVIEW_MANUSCRIPT)
+    return REVIEW_MANUSCRIPT
+
+
+def remove_figures_from_submission_manuscript(manuscript: Path) -> Path:
+    """Keep figure captions in the main file and remove six figure bodies."""
+    document = Document(manuscript)
+    paragraphs = list(document.paragraphs)
+    heading_index = next(
+        index
+        for index, paragraph in enumerate(paragraphs)
+        if paragraph.text.strip() == "Figures"
+    )
+    acknowledgement_index = next(
+        index
+        for index, paragraph in enumerate(paragraphs)
+        if paragraph.text.strip() == "Acknowledgements"
+    )
+    if acknowledgement_index <= heading_index:
+        raise RuntimeError("Unexpected BMC manuscript section order")
+
+    relationships_to_drop: set[str] = set()
+    removed = 0
+    for paragraph in paragraphs[heading_index + 1 : acknowledgement_index]:
+        blips = paragraph._p.xpath(".//a:blip")
+        if not blips:
+            continue
+        for blip in blips:
+            relationship_id = blip.get(
+                "{http://schemas.openxmlformats.org/officeDocument/2006/"
+                "relationships}embed"
+            )
+            if relationship_id:
+                relationships_to_drop.add(relationship_id)
+        element = paragraph._element
+        element.getparent().remove(element)
+        removed += 1
+
+    if removed != 6 or len(relationships_to_drop) != 6:
+        raise RuntimeError(
+            "Expected six embedded manuscript figures, "
+            f"found {removed} paragraphs and {len(relationships_to_drop)} relationships"
+        )
+
+    heading = paragraphs[heading_index]
+    if not heading.runs:
+        heading.add_run("Figure legends")
+    else:
+        heading.runs[0].text = "Figure legends"
+        for run in heading.runs[1:]:
+            run.text = ""
+
+    for relationship_id in relationships_to_drop:
+        document.part.drop_rel(relationship_id)
+    document.save(manuscript)
+    return manuscript
 
 
 def build_title_page() -> Path:
@@ -279,6 +355,8 @@ def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     FIGURES.mkdir(parents=True, exist_ok=True)
     manuscript = build_manuscript()
+    review_manuscript = create_author_review_copy(manuscript)
+    remove_figures_from_submission_manuscript(manuscript)
     title_page = build_title_page()
     cover = build_cover_letter()
     strobe = build_strobe_checklist()
@@ -296,6 +374,7 @@ def main() -> None:
     for i, name in enumerate(figure_names, 1):
         shutil.copy2(PACK / "figures" / name, FIGURES / f"Figure{i}.pdf")
     print(manuscript)
+    print(review_manuscript)
     print(title_page)
     print(cover)
     print(strobe)
