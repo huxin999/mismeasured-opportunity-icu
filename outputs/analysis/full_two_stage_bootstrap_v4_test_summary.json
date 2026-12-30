@@ -1,0 +1,55 @@
+{
+  "generated_at_utc": "2026-12-21T10:36:09.184260+00:00",
+  "status": "COMPLETE_FULL_TWO_STAGE_REWEIGHTED_PATIENT_CLUSTER_BOOTSTRAP",
+  "bootstrap_unit": "stay_id",
+  "bootstrap_replicates": 2,
+  "seed": 20261220,
+  "weights_reestimated": true,
+  "truncation_reestimated": true,
+  "adherence_model_reestimated": true,
+  "linear_ccw": {
+    "bootstrap_mean_days": 12.142700220308043,
+    "bootstrap_sd_days": 1.3045386983718033,
+    "ci_95": [
+      11.266374468366017,
+      13.019025972250068
+    ]
+  },
+  "two_part": {
+    "difference_ci_95": [
+      12.256967956081334,
+      12.753837711701129
+    ],
+    "nonzero_prevalence_component_ci_95": [
+      7.007724042473071,
+      7.428271101733177
+    ],
+    "conditional_intensity_component_ci_95": [
+      5.249243913608271,
+      5.325566609967959
+    ]
+  },
+  "sequential_trial_corroboration": {
+    "strategy_a_risk_ci_95": [
+      0.9093137289811085,
+      0.9331317694411839
+    ],
+    "strategy_b_risk_ci_95": [
+      0.7967568055904368,
+      0.815449814273486
+    ],
+    "risk_difference_ci_95": [
+      0.11255692339067164,
+      0.11768195516769803
+    ],
+    "risk_ratio_ci_95": [
+      1.1412669267306308,
+      1.144313500346245
+    ]
+  },
+  "first_replicate_weight_diagnostics": {
+    "q01": 1.3805338486645566,
+    "q99": 71.95932994318525,
+    "strategy_a_effective_n": 131.99949401276692
+  }
+}

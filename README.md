@@ -2,7 +2,7 @@
 
 This repository contains the analysis code, R figure-generation scripts, aggregate outputs, locked analysis rules, and reviewer audits for:
 
-**Mismeasured Opportunity: How Exposure Definition Shapes Estimates of Documented ICU Rehabilitation and Days Outside Observed Acute Care**
+**How Exposure Definitions Affect Estimates of Missed ICU Rehabilitation Opportunities: Development and Cross-Field Validation of a Computable EHR Phenotype**
 
 ## Study summary
 
@@ -96,8 +96,6 @@ https://github.com/huxin999/mismeasured-opportunity-icu
 The Word and PDF manuscripts are not stored in the repository. The latest
 submission manuscript contains clickable links to this public repository in
 both the Data availability and Code availability statements.
-
-The structured validation strongly supports S1–S3 discrimination but also shows direct discordant out-of-bed evidence on 13.8% of S1 days and a corresponding MRO sensitivity range of 77.7%–90.2%. The MIMIC-IV note module was unavailable in the local installation, so free-text PT/OT session notes and actual therapy attendance could not be adjudicated.
 
 ## Citation
 
