@@ -1,0 +1,99 @@
+{
+  "seed": 20261226,
+  "bootstrap_replicates": 10000,
+  "resampling_unit": "stay_id, retaining all candidate days within resampled stays",
+  "population": "Record-complete main-analysis candidate days; S2 excluded as an indeterminate state for binary state discrimination",
+  "reference_interpretation": "Structured cross-field marker, not a clinical gold standard",
+  "results": [
+    {
+      "marker": "direct_oob_evidence",
+      "analytic_days": 3696,
+      "analytic_stays": 2706,
+      "cells": {
+        "tp_S3_marker_positive": 297,
+        "fn_S3_marker_negative": 63,
+        "fp_S1_marker_positive": 462,
+        "tn_S1_marker_negative": 2874
+      },
+      "point_estimates": {
+        "sensitivity": 0.825,
+        "specificity": 0.8615107913669064,
+        "ppv": 0.391304347826087,
+        "npv": 0.9785495403472931,
+        "agreement": 0.8579545454545454,
+        "kappa": 0.4593998234774932
+      },
+      "cluster_bootstrap_95_ci": {
+        "sensitivity": [
+          0.785522601507016,
+          0.8646425089372765
+        ],
+        "specificity": [
+          0.8491313326789076,
+          0.8737463574469228
+        ],
+        "ppv": [
+          0.35561348781937013,
+          0.4274818538177317
+        ],
+        "npv": [
+          0.9731773146905274,
+          0.9837288135593221
+        ],
+        "agreement": [
+          0.8462161324584033,
+          0.8697088970769913
+        ],
+        "kappa": [
+          0.42060348090133637,
+          0.4978812433882395
+        ]
+      }
+    },
+    {
+      "marker": "composite_chart_support",
+      "analytic_days": 3696,
+      "analytic_stays": 2706,
+      "cells": {
+        "tp_S3_marker_positive": 333,
+        "fn_S3_marker_negative": 27,
+        "fp_S1_marker_positive": 1458,
+        "tn_S1_marker_negative": 1878
+      },
+      "point_estimates": {
+        "sensitivity": 0.925,
+        "specificity": 0.5629496402877698,
+        "ppv": 0.18592964824120603,
+        "npv": 0.9858267716535433,
+        "agreement": 0.5982142857142857,
+        "kappa": 0.17596315994292389
+      },
+      "cluster_bootstrap_95_ci": {
+        "sensitivity": [
+          0.8967237181597544,
+          0.9514071976616734
+        ],
+        "specificity": [
+          0.5432801902981846,
+          0.582240529946963
+        ],
+        "ppv": [
+          0.1675761251129348,
+          0.20494209355961346
+        ],
+        "npv": [
+          0.9803295683321568,
+          0.9909411641841388
+        ],
+        "agreement": [
+          0.5800375370542379,
+          0.6161261130299971
+        ],
+        "kappa": [
+          0.15571053356753867,
+          0.19677307314024828
+        ]
+      }
+    }
+  ]
+}
