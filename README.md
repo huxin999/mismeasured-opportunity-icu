@@ -2,7 +2,7 @@
 
 This repository contains the analysis code, R figure-generation scripts, aggregate outputs, locked analysis rules, and reviewer audits for:
 
-**Estimated Missed ICU Rehabilitation Opportunities Depend Strongly on EHR Exposure Definitions: A Cross-Field Validation Study**
+**How Exposure Definitions Affect Estimates of Missed ICU Rehabilitation Opportunities: A Cross-Field Validation Study**
 
 ## Study summary
 

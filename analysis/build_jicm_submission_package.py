@@ -33,8 +33,8 @@ UPLOAD = MANUSCRIPT / "JICM_Submission_Upload_Files"
 FIGURES = PACKAGE / "Figures"
 
 TITLE = (
-    "Estimated Missed ICU Rehabilitation Opportunities Depend Strongly on "
-    "EHR Exposure Definitions: A Cross-Field Validation Study"
+    "How Exposure Definitions Affect Estimates of Missed ICU Rehabilitation "
+    "Opportunities: A Cross-Field Validation Study"
 )
 RUNNING_TITLE = "EHR Definitions and Missed ICU Rehabilitation"
 KEYWORDS = (
