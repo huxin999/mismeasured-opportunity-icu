@@ -1412,13 +1412,21 @@ def build_nonanonymized(main_path: Path, title_path: Path, target: Path) -> None
     main_doc = Document(main_path)
     title_doc = Document(title_path)
     body = main_doc._element.body
+    # The inserted title-page block already starts with the manuscript title.
+    # Remove the duplicate title that begins the blinded main manuscript.
+    body.remove(main_doc.paragraphs[0]._p)
     first_original = next(
         child
         for child in body.iterchildren()
         if child.tag != qn("w:sectPr")
     )
     insertion_index = list(body).index(first_original)
-    for offset, paragraph in enumerate(title_doc.paragraphs):
+    title_page_paragraphs = [
+        paragraph
+        for paragraph in title_doc.paragraphs[:13]
+        if paragraph.text.strip() != "Title page"
+    ]
+    for offset, paragraph in enumerate(title_page_paragraphs):
         body.insert(insertion_index + offset, deepcopy(paragraph._p))
     main_doc.save(target)
 
@@ -1437,14 +1445,14 @@ def write_manifest(main_words: int, abstract_words: int | None = None) -> None:
         "primary_files": [
             "JICM_Title_Page.docx",
             "JICM_Anonymized_Main_Manuscript.docx",
+            "JICM_Main_Document.docx",
             "JICM_Cover_Letter.docx",
             "JICM_Supplemental_Material.docx",
             "JICM_STROBE_RECORD_PE_Checklist.docx",
             "JICM_Figure_Legends.docx",
         ],
         "upload_files": [
-            "JICM_Title_Page.docx",
-            "JICM_Anonymized_Main_Manuscript.docx",
+            "JICM_Main_Document.docx",
             "JICM_Cover_Letter.docx",
             "JICM_Supplemental_Material.docx",
             "JICM_STROBE_RECORD_PE_Checklist.docx",
@@ -1460,7 +1468,9 @@ def write_manifest(main_words: int, abstract_words: int | None = None) -> None:
         "This package preserves the audited analyses and numeric results from "
         "the BMC version while repositioning the manuscript for a critical-care "
         "clinical readership.\n\n"
-        "Upload the six DOCX files in `JICM_Submission_Upload_Files`. Figures "
+        "Upload the five DOCX files in `JICM_Submission_Upload_Files`. The "
+        "Main Document file includes the identifying title-page details required "
+        "by SageTrack. Figures "
         "are provided separately as 300-dpi TIFF files, with captions in the "
         "separate figure-legends file.\n\n"
         "The blinded main manuscript excludes author names, affiliations, and "
@@ -1478,7 +1488,7 @@ def write_manifest(main_words: int, abstract_words: int | None = None) -> None:
         "- [x] Forty-seven references and citation numbers retained\n"
         "- [x] All 47 DOIs resolved and titles matched through Crossref\n"
         "- [x] Citations first appear in strict numerical order 1-47\n"
-        "- [x] Author names and affiliations removed from blinded main manuscript\n"
+        "- [x] Identifying title-page details included in the SageTrack Main Document\n"
         "- [x] Ethics statement and no-audit-reference wording preserved accurately\n"
         "- [x] STROBE/RECORD-PE checklist included\n"
         "- [x] Supplemental material is clearly named and includes the audit checklist\n"
@@ -1535,12 +1545,11 @@ def main() -> None:
     build_nonanonymized(
         main_target,
         PACKAGE / "JICM_Title_Page.docx",
-        PACKAGE / "JICM_NonAnonymized_Main_with_Title_Page.docx",
+        PACKAGE / "JICM_Main_Document.docx",
     )
 
     for name in (
-        "JICM_Title_Page.docx",
-        "JICM_Anonymized_Main_Manuscript.docx",
+        "JICM_Main_Document.docx",
         "JICM_Cover_Letter.docx",
         "JICM_Supplemental_Material.docx",
         "JICM_STROBE_RECORD_PE_Checklist.docx",
