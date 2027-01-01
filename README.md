@@ -2,7 +2,7 @@
 
 This repository contains the analysis code, R figure-generation scripts, aggregate outputs, locked analysis rules, and reviewer audits for:
 
-**How Exposure Definitions Affect Estimates of Missed ICU Rehabilitation Opportunities: Development and Cross-Field Validation of a Computable EHR Phenotype**
+**Estimated Missed ICU Rehabilitation Opportunities Depend Strongly on EHR Exposure Definitions: A Cross-Field Validation Study**
 
 ## Study summary
 
@@ -20,11 +20,15 @@ Full-cohort structured validation of all 3,699 candidate days evaluated predefin
 - `analysis/validate_candidate_opportunity_full_cohort.py`: local full-cohort structured chart-validation pipeline; patient-level extracts remain excluded from Git.
 - `analysis/reviewer1_revise_clinic_v3_humanized.py`, `analysis/reviewer2_revise_clinic_v3_humanized.py`, and `analysis/reviewer3_revise_clinic_v3_humanized.py`: deterministic text-only revision scripts for the three internal reviewer passes.
 - `analysis/sync_clinic_v3_github_hyperlinks.py`: inserts the public repository URL as clickable external hyperlinks in the Data availability and Code availability statements.
+- `analysis/build_jicm_submission_package.py`: rebuilds the Journal of Intensive Care Medicine submission files, including the blinded main manuscript, title page, AMA references, Statements and Declarations section, 300-dpi TIFF figure conversion, and separate figure legends. The private submission DOCX source files are intentionally not stored in this public repository.
+- `analysis/audit_jicm_references.py`: verifies the 47 journal references, DOI resolution, title matching, and first-appearance citation order through Crossref.
 - `analysis/combine_full_two_stage_bootstrap_v4.py`: deterministic combination of the four bootstrap partitions.
 - `protocol/`: locked analysis rule JSON and the Figure 1 lock manifest.
 - `outputs/analysis/`: aggregate CSV/JSON results only.
 - `outputs/tables/`: manuscript table source data.
 - `outputs/audit/`: aggregate source-data, measurement, DOI, and reviewer-revision audits.
+- `outputs/audit/JICM_Reference_Audit_Report.json`: machine-readable Crossref audit for the 47 references.
+- `outputs/audit/JICM_Official_Compliance_Audit.md`: final Journal of Intensive Care Medicine format and reporting checklist.
 - `outputs/integrity/`: deterministic manuscript integrity audit.
 - `literature/`: bibliographic and claim-verification registers.
 - `manuscript/CLINIC_V3/`: palette and R diagnostics.
@@ -65,6 +69,23 @@ Targeted scripts rebuild only selected panels:
 - `rebuild_clinic_v3_figs_4_5_6.R`
 
 R session and graphics-capability records are stored in `manuscript/CLINIC_V3/`.
+
+## Journal of Intensive Care Medicine submission toolchain
+
+The statistical and R figure code is fully represented in the existing
+`analysis/` and `outputs/` directories. The JICM packaging scripts document the
+final journal-format transformation:
+
+```powershell
+.\.venv\Scripts\python.exe analysis\audit_jicm_references.py
+.\.venv\Scripts\python.exe analysis\build_jicm_submission_package.py
+```
+
+The package builder uses Python, `python-docx`, Pillow, Poppler
+(`pdftocairo`), and LibreOffice. It does not rerun any statistical model and
+does not change reported estimates. Submission DOCX files are generated
+locally from audited private source files and are intentionally excluded from
+Git.
 
 ## Reproducibility and audits
 
