@@ -18,6 +18,7 @@ from pathlib import Path
 
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.opc.constants import RELATIONSHIP_TYPE as RT
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Pt
@@ -174,6 +175,7 @@ DATA_AVAILABILITY = (
     "outputs are available at "
     "https://github.com/huxin999/mismeasured-opportunity-icu."
 )
+GITHUB_URL = "https://github.com/huxin999/mismeasured-opportunity-icu"
 AI_DECLARATION = (
     "During this work, the authors used OpenAI Codex to support code development, "
     "analysis documentation, language editing, and reference consistency checks. "
@@ -496,6 +498,49 @@ def remove_unused_image_relationships(document: Document) -> None:
     for rel_id, relationship in list(document.part.rels.items()):
         if relationship.reltype.endswith("/image") and rel_id not in used_ids:
             document.part.drop_rel(rel_id)
+
+
+def make_github_hyperlinks(document: Document) -> None:
+    """Convert plain repository URLs in manuscript statements to OOXML links."""
+    for paragraph in document.paragraphs:
+        if GITHUB_URL not in paragraph.text:
+            continue
+        text = paragraph.text
+        prefix, suffix = text.split(GITHUB_URL, 1)
+        clear_content(paragraph)
+        if prefix:
+            prefix_run = paragraph.add_run(prefix)
+            set_run_font(prefix_run)
+
+        relationship_id = document.part.relate_to(
+            GITHUB_URL,
+            RT.HYPERLINK,
+            is_external=True,
+        )
+        hyperlink = OxmlElement("w:hyperlink")
+        hyperlink.set(qn("r:id"), relationship_id)
+        link_run = OxmlElement("w:r")
+        run_properties = OxmlElement("w:rPr")
+        fonts = OxmlElement("w:rFonts")
+        fonts.set(qn("w:ascii"), "Times New Roman")
+        fonts.set(qn("w:hAnsi"), "Times New Roman")
+        size = OxmlElement("w:sz")
+        size.set(qn("w:val"), "24")
+        color = OxmlElement("w:color")
+        color.set(qn("w:val"), "0563C1")
+        underline = OxmlElement("w:u")
+        underline.set(qn("w:val"), "single")
+        run_properties.extend([fonts, color, size, underline])
+        text_element = OxmlElement("w:t")
+        text_element.set(qn("xml:space"), "preserve")
+        text_element.text = GITHUB_URL
+        link_run.extend([run_properties, text_element])
+        hyperlink.append(link_run)
+        paragraph._p.append(hyperlink)
+
+        if suffix:
+            suffix_run = paragraph.add_run(suffix)
+            set_run_font(suffix_run)
 
 
 def standardize_reference_journal_names(document: Document) -> None:
@@ -1089,6 +1134,7 @@ def revise_main(source: Path, target: Path) -> Document:
     format_ama_references(document)
     format_main_for_review(document)
     remove_unused_image_relationships(document)
+    make_github_hyperlinks(document)
     document.save(target)
     return document
 
@@ -1220,6 +1266,7 @@ def revise_title_page(
     append_text(document, "Author Contributions", style=heading_style, heading=True)
     append_text(document, contribution_text, style=body_style)
     append_statement_block(document, heading_style, body_style)
+    make_github_hyperlinks(document)
 
     document.core_properties.title = TITLE
     document.core_properties.author = ""
