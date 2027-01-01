@@ -475,6 +475,11 @@ def add_continuous_line_numbers(document: Document) -> None:
 
 def format_main_for_review(document: Document) -> None:
     add_page_number_footer(document)
+    for table in document.tables:
+        for row in table.rows:
+            row_properties = row._tr.get_or_add_trPr()
+            if row_properties.find(qn("w:cantSplit")) is None:
+                row_properties.append(OxmlElement("w:cantSplit"))
     for paragraph in document.paragraphs:
         if not paragraph.text.strip():
             continue
